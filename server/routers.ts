@@ -522,7 +522,8 @@ Guidelines:
           (input.language === "es" ? `\n🗣 Spanish speaker: came through the Spanish site, call back in Spanish` : "") +
           (svcTags.conflict ? `\n⚠️ Picked "${escapeHtml(input.service ?? "")}" but the message reads like ${svcTags.mentioned.map((t) => t.replace(" lead", "")).join(" + ")}. Tagged both.` : "") +
           (input.promoTag ? `\n🏷 ${escapeHtml(input.promoTag)}` : "") +
-          (input.message?.trim() ? `\n💬 ${escapeHtml(input.message.trim().slice(0, 300))}` : "") +
+          // What they typed in the message box, quoted in full, so the owner reads it here and not in the GHL note.
+          (input.message?.trim() ? `\n\n💬 <b>Their message:</b>\n<i>"${escapeHtml(input.message.trim().length > 1200 ? `${input.message.trim().slice(0, 1200)}…` : input.message.trim())}"</i>` : "\n\n💬 No message typed.") +
           journeyLine +
           (contactId ? `\n\nIn GHL: https://app.gohighlevel.com/v2/location/${GHL_LOCATION_ID}/contacts/detail/${contactId}` : `\n\n⚠️ <b>NOT saved in GHL</b> (${escapeHtml(crmError ?? "unknown error")}). Add this lead by hand.`)
         );
