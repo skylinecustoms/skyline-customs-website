@@ -1,9 +1,133 @@
 {
   "source": "Google Business Profile API",
   "rating": 5,
-  "total": 156,
-  "syncedAt": "2026-11-11T01:11:08.974Z",
+  "total": 163,
+  "syncedAt": "2026-11-30T05:26:29.514Z",
   "reviews": [
+    {
+      "id": "AbFvOqmzNB2dauwbOX0yrYNuI0YgN8pJ3eA_gLiqZ1PdqH_OtsxOmdbBGb0jZ4lsTLiLUDlSWnusfQ",
+      "author": "Mark Teskey",
+      "rating": 5,
+      "text": "They worked absolute magic on my 2006 Corvette convertible!!  Highly recommend Skyline Customs!!",
+      "time": 1795884296,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocJo7Fs844owb_-2W1CrUSbl5eiKRceqn1Q9ZU2VB7rSS058eA=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "Mark, we’re delighted that you love how your 2006 Corvette convertible turned out. Hearing you’d recommend Skyline Customs is a wonderful compliment, and we truly appreciate your support!",
+        "time": 1795884960
+      },
+      "photos": [
+        {
+          "src": "/images/reviews/mark-teskey-2026-11-28-1-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "mid": "/images/reviews/mark-teskey-2026-11-28-1-640.webp",
+          "thumb": "/images/reviews/mark-teskey-2026-11-28-1-320.webp",
+          "uploaded": "2026-11-28T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "AbFvOqkacslCdtDoerCYlnaV1bq_BPdK_Bh4CvomXNldqOp2cH5pc3VdDZa1Nd_jMAmRmCdVAT45VA",
+      "author": "David Anderson",
+      "rating": 5,
+      "text": "Fast turnaround, good communication, quality work",
+      "time": 1795811309,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocK63bOxR5pLr8mOZqHb525Kf5H_GyDB1z049T9V75LQH_7e0w=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "David, thank you for the five stars. We’re pleased the quick turnaround, clear communication, and quality of our work made a strong impression. We appreciate you sharing your experience with us.",
+        "time": 1795811956
+      }
+    },
+    {
+      "id": "AbFvOqm52KuPkD5XcV4F8CJr1xYWRLdnV6eknfTAzbVaUXCkT4s3xUoV196CCCiGM1XUSkUd-VRa5Q",
+      "author": "Connell Lee",
+      "rating": 5,
+      "text": "Had window tint and a ceramic coating done on my Dodge Charger R/T at Skyline Customs and I couldn't be happier. The paint is deep, glossy, and water just beads right off. The tint is clean with no bubbles or gaps. Great communication, I got to inspect everything before paying, and the work looks fantastic. Highly recommend!",
+      "time": 1795713995,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocLcJPpDUxuh4MKLyopMchMB26J6SORvezQoBid_oueDcVXo3Q=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "Connell, we appreciate you choosing us for your Charger R/T. It’s great to hear the coating’s shine and water beading, along with the crisp tint, exceeded your expectations. We’re glad the communication and final inspection made the experience even better. Thank you for recommending Skyline Customs!",
+        "time": 1795714663
+      },
+      "photos": [
+        {
+          "src": "/images/reviews/connell-lee-2026-11-26-1-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "mid": "/images/reviews/connell-lee-2026-11-26-1-640.webp",
+          "thumb": "/images/reviews/connell-lee-2026-11-26-1-320.webp",
+          "uploaded": "2026-11-26T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "AbFvOqn63PO6pTDwks7joM3OlUKkpgATi3NY2l480SWaZ3ZmEnOtd395E2lm3nu5vyivQxe2nqRSdg",
+      "author": "Corey K",
+      "rating": 5,
+      "text": "Had full car window tint and ceramic coating done. The owner Mo let me know there were some defects in the tint when I picked the car up but he discounted the original amount paid and offered to have all tint reinstalled without defect. Great customer service and upholding high standards. Everything came out great in the end!",
+      "time": 1795699841,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocJ1tKw-cOaN99G36eZ4rNX0vkKxN8sdpPGBq0SGXu0jW02WvQ=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "Corey, we’re glad you’re happy with how the tint and ceramic coating turned out. We appreciate your recognition of our communication and commitment to high standards, and thank you for sharing your experience with us.",
+        "time": 1795700500
+      },
+      "photos": [
+        {
+          "src": "/images/reviews/corey-k-2026-11-26-1-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "mid": "/images/reviews/corey-k-2026-11-26-1-640.webp",
+          "thumb": "/images/reviews/corey-k-2026-11-26-1-320.webp",
+          "uploaded": "2026-11-26T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "AbFvOqk9w9js1k4l8J2rLTtuVC3H5kP9NfeawQz9Gvb57lxt2JYAyNzRBi3eqa0rlo11CT1zeNBOcA",
+      "author": "Steve",
+      "rating": 5,
+      "text": "I had a Full Front PPF and Ceramic Coating on my new car a couple of weeks ago. Skyline Customs did a great job and I really like the free inspection after two weeks to make sure everything was done right and I was satisfied. Mohamed was great to work with and customer service was fantastic",
+      "time": 1795657023,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocLQKqCezinn7Q2mt_CJSJ5ZdAJNCqKhlY5IuDRh65SVUsUhSg=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "Steve, we appreciate you trusting us with your new car. We’re glad you’re happy with the Full Front PPF and Ceramic Coating, and that the two-week inspection gave you added confidence in the work. We’ll be sure to share your kind words with Mohamed and the team. Thank you for choosing Skyline Customs!",
+        "time": 1795657666
+      }
+    },
+    {
+      "id": "AbFvOqncSjKqNPOCTpFZ4_uq2bxS0YguMylW1Hsokc31XDf_eFOi6Ul6zzwnHryonmGjJy9yJh1P7Q",
+      "author": "Mark G",
+      "rating": 5,
+      "text": "I saw the Skyline Customs add, and having bought a new Toyota Tundra a week earlier, I was intrigued. I researched the ratings, and comments, and saw they were all 5 star. Havjng had the ceramic coating treatment, i can say it is definitely worth 5 stars. They didn't push to up sell me, but they fid show me the other work they were doing. They also removed a dealer sticker i didn't want. And didn't charge for that either. It was truely a customer centric experience, the truck looks great, and I highly recommend the work done.",
+      "time": 1795303034,
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjUD0d9YKLhWqJDLVBQVm8MkmmY3s1tzPdyJca_B5npQTKSZL3M1=s120-c-rp-mo-ba12-br100",
+      "reply": {
+        "text": "Mark, thank you for sharing such a thoughtful review. We’re pleased your Tundra looks great and that the experience felt centered on what you wanted, from the ceramic coating to removing the dealer sticker. We appreciate your recommendation and your trust in Skyline Customs.",
+        "time": 1795303686
+      },
+      "photos": [
+        {
+          "src": "/images/reviews/mark-g-2026-11-21-1-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "mid": "/images/reviews/mark-g-2026-11-21-1-640.webp",
+          "thumb": "/images/reviews/mark-g-2026-11-21-1-320.webp",
+          "uploaded": "2026-11-21T23:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "AbFvOql22u3SRY4s31Yee1I2zyimZJb3n8sQ2oOYdmGl0unYJRA8x_I2oM-zNdNSvFTBzmIUqDqo_A",
+      "author": "Shonuff Stovall",
+      "rating": 5,
+      "text": "Skyline is amazing. Great customer service and the ceramic coating looks amazing! Great price even better service!",
+      "time": 1794506856,
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocLFdiV94q3p4dzB-bUxkxPnBILIEXeRk62t5crK2zwxBqv2qg=s120-c-rp-mo-br100",
+      "reply": {
+        "text": "Shonuff, we’re grateful you chose Skyline. It’s wonderful to hear you were pleased with the customer service and how your ceramic coating turned out. Thanks for sharing your experience and kind words about the value.",
+        "time": 1794507802
+      }
+    },
     {
       "id": "AbFvOqlMu4TzHyRASbBbaTTlHhYxVXQKdNlzSZl57lmbmgR3y9_nPoigIFaWuZXDUUwm7PhdEZuE",
       "author": "Tanya Boudreaux",
@@ -113,7 +237,7 @@
         {
           "src": "/images/reviews/steven-kim-2026-10-17-1-1000.webp",
           "width": 1000,
-          "height": 831,
+          "height": 646,
           "mid": "/images/reviews/steven-kim-2026-10-17-1-640.webp",
           "thumb": "/images/reviews/steven-kim-2026-10-17-1-320.webp",
           "uploaded": "2026-10-17T17:00:00Z"
@@ -121,7 +245,7 @@
         {
           "src": "/images/reviews/steven-kim-2026-10-17-2-1000.webp",
           "width": 1000,
-          "height": 646,
+          "height": 875,
           "mid": "/images/reviews/steven-kim-2026-10-17-2-640.webp",
           "thumb": "/images/reviews/steven-kim-2026-10-17-2-320.webp",
           "uploaded": "2026-10-17T17:00:00Z"
@@ -129,7 +253,7 @@
         {
           "src": "/images/reviews/steven-kim-2026-10-17-3-1000.webp",
           "width": 1000,
-          "height": 875,
+          "height": 831,
           "mid": "/images/reviews/steven-kim-2026-10-17-3-640.webp",
           "thumb": "/images/reviews/steven-kim-2026-10-17-3-320.webp",
           "uploaded": "2026-10-17T17:00:00Z"
@@ -768,7 +892,7 @@
       "rating": 5,
       "text": "Excellent Job. Definitely coming back for more.",
       "time": 1779311305,
-      "photo": "https://lh3.googleusercontent.com/a/ACg8ocINSb-HENoKxUevSX5RYwTn0s9bRb7k2dw2gTEukDhvb4zJIT4=s120-c-rp-mo-br100",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocINSb-HENoKxUevSX5RYwTn0s9bRb7k2dw2gTEukDhvb4zJIT4=s120-c-rp-mo-ba12-br100",
       "reply": {
         "text": "Thank you for the wonderful review, Charan! We’re delighted you enjoyed the service and look forward to welcoming you back soon for more.",
         "time": 1779324400
@@ -902,7 +1026,25 @@
       "reply": {
         "text": "Thanks, Ant! We're thrilled you love the tint and that it's helping keep the heat out. Our team takes pride in quality installs and we appreciate the strong recommendation. If you need any adjustments or have questions about care, feel free to stop by.",
         "time": 1777468796
-      }
+      },
+      "photos": [
+        {
+          "src": "/images/reviews/ant-jay-2026-04-29-1-1000.webp",
+          "width": 746,
+          "height": 1600,
+          "mid": "/images/reviews/ant-jay-2026-04-29-1-640.webp",
+          "thumb": "/images/reviews/ant-jay-2026-04-29-1-320.webp",
+          "uploaded": "2026-04-29T10:00:00Z"
+        },
+        {
+          "src": "/images/reviews/ant-jay-2026-04-29-2-1000.webp",
+          "width": 746,
+          "height": 1600,
+          "mid": "/images/reviews/ant-jay-2026-04-29-2-640.webp",
+          "thumb": "/images/reviews/ant-jay-2026-04-29-2-320.webp",
+          "uploaded": "2026-04-29T10:00:00Z"
+        }
+      ]
     },
     {
       "id": "AbFvOqlcJdhS6cO2tYJuHzwI8Xb55PjGr92FUo2x9xom4aGZ7YRkSIoH7bovzsADaxyIw4mbDr_m",
