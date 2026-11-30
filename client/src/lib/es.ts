@@ -208,7 +208,7 @@ export const ES_UI: EsUi = {
 export const ES_PROMO: EsPromo = {
   path: "/es/promo",
   enPath: "/promo",
-  title: "Especial de Acción de Gracias: PPF Frontal Completo + Cerámico Gratis | Chantilly, VA",
+  title: "Especial de Acción de Gracias: PPF Frontal + Cerámico Gratis | Chantilly, VA",
   description: "Del 1 al 30 de noviembre de 2026: PPF frontal completo STEK DYNOshield con recubrimiento cerámico gratis en todo el carro. Cupos limitados.",
   eyebrow: "Especial de Acción de Gracias · 1 al 30 de noviembre de 2026",
   h1: ["PPF FRONTAL COMPLETO", "+ CERÁMICO GRATIS EN TODO EL CARRO"],

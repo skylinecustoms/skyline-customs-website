@@ -112,7 +112,12 @@ if (fixes.wait.length) console.log(`  Re-run later: ${fixes.wait.join(", ")}`);
 if (args.has("--push")) {
   const urls = [...fixes.push, ...fixes.link].map((p) => `${SITE}${p}`);
   if (urls.length) {
-    const { notifySearchEngines } = await import("./lib/search-ping.mjs");
-    await notifySearchEngines(urls);
+    // IndexNow from here (its key is public); Google through the server, which holds the service-account key.
+    const { pingIndexNow } = await import("./lib/search-ping.mjs");
+    await pingIndexNow(urls);
+    const j = await (await fetch(`${SITE}/api/seo/index-push?run=1&max=${urls.length + 20}`)).json();
+    if (j.ran) console.log(`Google Indexing API: ${j.summary.submitted} submitted, ${j.summary.failed} failed, ${j.summary.pending} still pending${j.summary.note ? ` (${j.summary.note})` : ""}`);
+    else console.log(`Google push skipped: ran within the last 10 minutes${j.last ? ` (last: ${j.last.submitted} submitted at ${j.last.at})` : ""}`);
+    for (const l of j.log ?? []) console.log(`  ${l}`);
   }
 }

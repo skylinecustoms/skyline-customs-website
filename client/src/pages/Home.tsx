@@ -487,12 +487,12 @@ export default function Home() {
           <div className="space-y-4 text-zinc-400 leading-relaxed">
             <p>
               Skyline Customs is a paint protection film, ceramic coating and window tint shop at 4215 Walney Rd, Suite 1A &amp; B,
-              Chantilly, VA 20151, just off Route 28. Most of our work is <Link href="/services/ppf" className="text-white hover:text-brand-orange">full front PPF</Link>:
+              Chantilly, VA 20151, just off Route 28. Most of our work is <Link href="/services/ppf" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">full front PPF</Link>:
               STEK DYNOshield film on the full hood, bumper, fenders, mirrors and headlights, with a 12-year manufacturer warranty.
             </p>
             <p>
-              We also install <Link href="/services/ceramic-coating" className="text-white hover:text-brand-orange">Gtechniq ceramic coatings</Link> (5 and 7 year) with paint
-              correction, and <Link href="/services/window-tinting" className="text-white hover:text-brand-orange">GeoShield ceramic window tint</Link> metered to Virginia's legal limits.
+              We also install <Link href="/services/ceramic-coating" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">Gtechniq ceramic coatings</Link> (5 and 7 year) with paint
+              correction, and <Link href="/services/window-tinting" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">GeoShield ceramic window tint</Link> metered to Virginia's legal limits.
               Drivers come from Centreville, South Riding, Herndon, Fairfax, Reston, Ashburn and Tysons. We're open Monday to Friday, 9 AM to 6 PM,
               and rated 5.0 on Google.
             </p>

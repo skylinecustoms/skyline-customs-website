@@ -204,6 +204,25 @@ async function startServer() {
     catch (err) { res.status(502).json({ error: (err as Error).message }); }
   });
 
+  // Push the not-indexed pages to Google now (same sweep the scheduler runs each day; at most once per 10 minutes).
+  app.get("/api/seo/index-push", async (req, res) => {
+    const { runIndexingSweep, lastIndexingSweep } = await import("../searchIndexing");
+    res.setHeader("Cache-Control", "no-store");
+    if (!mayRefresh("push", req.query.run)) return res.json({ ran: false, last: lastIndexingSweep() });
+    const lines: string[] = [];
+    try { res.json({ ran: true, summary: await runIndexingSweep({ max: Math.min(200, Number(req.query.max) || 60), log: (m) => lines.push(m) }), log: lines.slice(-40) }); }
+    catch (err) { res.status(502).json({ error: (err as Error).message, log: lines.slice(-40) }); }
+  });
+
+  // Search Console performance: pages, queries, local pairs, low-CTR pages, striking-distance queries.
+  app.get("/api/seo/search", async (req, res) => {
+    const { getSearchReport } = await import("../seoSearch");
+    res.setHeader("Cache-Control", "no-store");
+    const days = Math.min(90, Math.max(7, Number(req.query.days) || 28));
+    try { res.json(await getSearchReport(mayRefresh("search", req.query.refresh), days)); }
+    catch (err) { res.status(502).json({ error: (err as Error).message }); }
+  });
+
   // GA4 behavior: landing pages, devices, where leads happen, form funnel, hours, cities.
   app.get("/api/seo/behavior", async (req, res) => {
     const { getBehavior } = await import("../seoBehavior");

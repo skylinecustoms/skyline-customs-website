@@ -42,6 +42,18 @@ export function fitDescription(description: string): string {
 }
 
 /**
+ * Search descriptions for pages whose excerpt runs past 160 characters as a single
+ * sentence, so fitDescription cannot shorten it. The page's own excerpt stays as it is.
+ */
+export const SEO_DESCRIPTIONS: Record<string, string> = {
+  "/blog/how-long-does-ppf-last-northern-virginia": "How long PPF lasts in Northern Virginia, what shortens its life, when to replace it, and how Skyline Customs in Chantilly makes it last longer.",
+  "/blog/ppf-vs-ceramic-coating-chantilly-va": "PPF or ceramic coating: which protects a car better in Northern Virginia? Skyline Customs in Chantilly, VA explains the difference so you choose right.",
+  "/blog/self-healing-ppf-northern-virginia": "How self-healing paint protection film erases light scratches on its own, and why Northern Virginia drivers choose it at Skyline Customs in Chantilly.",
+  "/blog/best-window-tint-virginia-summer": "Why ceramic window tint beats a Northern Virginia summer, how dyed and carbon film compare, which windows matter most, and what Virginia law allows.",
+  "/blog/how-to-wash-and-care-for-ppf": "How to care for PPF: the cure period, the right wash method, what never to do, and how self-healing works, from the installers at Skyline Customs.",
+};
+
+/**
  * Shorter search titles for pages whose headline is too long for Google (about 65 characters).
  * The page's own headline stays as it is.
  */

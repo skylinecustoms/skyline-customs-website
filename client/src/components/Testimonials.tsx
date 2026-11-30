@@ -162,7 +162,7 @@ export function ReviewPhotos({ review, className = "", maxThumbs = 4, fill = fal
           ))}
         </div>
       )}
-      <p className="text-zinc-500 text-[11px] mt-1.5">{n === 1 ? "Photo" : `${n} photos`} from {review.name}'s Google review</p>
+      <p className="text-zinc-400 text-[11px] mt-1.5">{n === 1 ? "Photo" : `${n} photos`} from {review.name}'s Google review</p>
       {open !== null && <PhotoViewer name={review.name} photos={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />}
     </div>
   );

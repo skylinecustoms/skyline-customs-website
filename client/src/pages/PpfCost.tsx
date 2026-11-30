@@ -238,7 +238,7 @@ export default function PpfCost() {
                 { href: "/services/ppf", label: "PPF packages and process" },
                 { href: "/ppf-vs-ceramic-coating", label: "PPF vs ceramic coating" },
                 { href: "/blog/how-long-does-ppf-last-northern-virginia", label: "How long PPF lasts" },
-                { href: "/ppf-chantilly-va", label: "PPF in Chantilly" },
+                { href: "/services/ppf", label: "PPF in Chantilly" },
                 { href: "/get-a-quote?service=ppf", label: "Get a quote" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="border border-zinc-700 hover:border-[#E85D04] text-zinc-300 hover:text-white text-sm px-4 py-2 transition-colors">{l.label}</Link>

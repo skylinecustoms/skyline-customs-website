@@ -23,7 +23,7 @@ import { BODY_TYPE_PAGES } from "../../client/src/lib/bodyTypePages";
 import { FULL_FRONT_GUIDE } from "../../client/src/lib/fullFrontGuide";
 import { EXOTIC_CERAMIC } from "../../client/src/lib/exoticCeramic";
 import { CERAMIC_GUIDE } from "../../client/src/lib/ceramicGuide";
-import { SEO_TITLES, fitDescription, fitTitle } from "../../shared/seoFit";
+import { SEO_DESCRIPTIONS, SEO_TITLES, fitDescription, fitTitle } from "../../shared/seoFit";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const SITE_NAME = "Skyline Customs";
@@ -576,7 +576,8 @@ export const STATIC_META: Record<string, PageMeta> = {
  */
 export async function resolveMetaForPath(urlPath: string): Promise<PageMeta> {
   const meta = await resolveRawMeta(urlPath);
-  return { ...meta, title: fitTitle(SEO_TITLES[meta.canonical.replace(BASE_URL, "")] ?? meta.title), description: fitDescription(meta.description) };
+  const path = meta.canonical.replace(BASE_URL, "");
+  return { ...meta, title: fitTitle(SEO_TITLES[path] ?? meta.title), description: fitDescription(SEO_DESCRIPTIONS[path] ?? meta.description) };
 }
 
 async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
@@ -592,7 +593,7 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
         return {
           ...STATIC_META["/promo"],
           title: `${promo.title}: Full Front PPF Deal in Chantilly, VA`,
-          description: `${deal}. Limited spots${promo.endDate ? `, ends ${promo.endDate}` : ""}. STEK DYNOshield full front PPF, 12-year warranty, at Skyline Customs in Chantilly, VA.`,
+          description: `${deal}. Limited spots${promo.endDate ? `, ends ${promo.endDate}` : ""}. STEK DYNOshield, 12-year warranty. Skyline Customs, Chantilly, VA.`,
         };
       }
     } catch { /* fall back to the static entry */ }
@@ -608,7 +609,7 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
         const deal = (p.tagline ?? "").replace(/\s+/g, " ").replace(/\s*[—-]\s*Spots Are Limited\.?$/i, "").trim();
         return {
           title: withBrand(`${p.title} (Ended): Full Front PPF Deal in Chantilly, VA`),
-          description: `${deal ? `${deal}. ` : ""}This special has ended; see this month's full front PPF deal at Skyline Customs in Chantilly, VA.`,
+          description: `${p.title}${p.startDate ? ` (${p.startDate.replace(/ \d{1,2},/, "")})` : ""}: ${deal ? `${deal.toLowerCase()}. ` : ""}Ended; see this month's full front PPF deal at Skyline Customs in Chantilly, VA.`,
           canonical: `${BASE_URL}/${pastSpecial[1]}`,
         };
       }

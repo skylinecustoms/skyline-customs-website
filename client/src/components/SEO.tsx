@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { trackPageView } from "@/lib/analytics";
-import { SEO_TITLES, fitDescription as fitDesc, fitTitle } from "@shared/seoFit";
+import { SEO_DESCRIPTIONS, SEO_TITLES, fitDescription as fitDesc, fitTitle } from "@shared/seoFit";
 
 /*
  * SKYLINE CUSTOMS — SEO Component
@@ -39,7 +39,7 @@ export default function SEO({ title, description: rawDescription, canonical, ogI
     : BASE_URL;
   const seoTitle = SEO_TITLES[canonicalUrl.replace(BASE_URL, "")] ?? title;
   const fullTitle = fitTitle(seoTitle.includes("Skyline") || seoTitle.length > 47 ? seoTitle : `${seoTitle} | ${SITE_NAME}`);
-  const description = fitDesc(rawDescription);
+  const description = fitDesc(SEO_DESCRIPTIONS[canonicalUrl.replace(BASE_URL, "")] ?? rawDescription);
   const imageUrl = ogImage ? absoluteUrl(ogImage) : DEFAULT_OG_IMAGE;
 
   useEffect(() => {

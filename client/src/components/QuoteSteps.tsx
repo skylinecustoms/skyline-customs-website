@@ -320,7 +320,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
           return (
             <li key={label} className="flex-1" aria-current={here ? "step" : undefined}>
               <div className={`h-1.5 rounded-full ${step >= n ? "bg-[#E85D04]" : "bg-zinc-800"}`} />
-              <p className={`mt-2 text-xs font-bold tracking-[0.15em] uppercase whitespace-nowrap flex items-center gap-1 ${here ? "text-white" : done ? "text-[#E85D04]" : "text-zinc-500"}`}>
+              <p className={`mt-2 text-xs font-bold tracking-[0.15em] uppercase whitespace-nowrap flex items-center gap-1 ${here ? "text-white" : done ? "text-[#E85D04]" : "text-zinc-400"}`}>
                 {done ? <Check className="w-3.5 h-3.5" /> : <span>{i + 1}.</span>} {label}
               </p>
             </li>
