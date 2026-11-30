@@ -48,7 +48,7 @@ export function fitDescription(description: string): string {
 export const SEO_DESCRIPTIONS: Record<string, string> = {
   "/get-a-quote": "Free full front PPF, ceramic coating, or window tint quote from Skyline Customs in Chantilly, VA. Send the year, make, and model; most quotes are answered within the hour.",
   "/contact": "Skyline Customs, 4215 Walney Rd Suite 1A & B, Chantilly, VA 20151, one turn off Route 28. Call or text (703) 775-4383 for a free PPF, ceramic, or tint quote.",
-  "/about": "Skyline Customs is a STEK-certified full front PPF, ceramic coating, and window tint shop in Chantilly, VA with 140+ five-star Google reviews. Meet the team.",
+  "/about": "Skyline Customs is a STEK-certified full front PPF, ceramic coating, and window tint shop in Chantilly, VA with 160+ five-star Google reviews. Meet the team.",
   "/blog/how-long-does-ppf-last-northern-virginia": "How long PPF lasts in Northern Virginia, what shortens its life, when to replace it, and how Skyline Customs in Chantilly makes it last longer.",
   "/blog/ppf-vs-ceramic-coating-chantilly-va": "PPF or ceramic coating: which protects a car better in Northern Virginia? Skyline Customs in Chantilly, VA explains the difference so you choose right.",
   "/blog/self-healing-ppf-northern-virginia": "How self-healing paint protection film erases light scratches on its own, and why Northern Virginia drivers choose it at Skyline Customs in Chantilly.",

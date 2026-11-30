@@ -75,7 +75,7 @@ export default function NearMeBlock({ service }: { service: ServiceKey }) {
               </div>
               <div className="bg-[#0D0D0D] p-5">
                 <dt className="flex items-center gap-2 text-[#E85D04] text-xs font-bold tracking-widest uppercase mb-2"><Star className="w-4 h-4" /> Reviews</dt>
-                <dd className="text-white text-sm leading-relaxed">5.0 stars, 140+ Google reviews<br /><Link href="/reviews" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Read them</Link></dd>
+                <dd className="text-white text-sm leading-relaxed">5.0 stars, 160+ Google reviews<br /><Link href="/reviews" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Read them</Link></dd>
               </div>
             </dl>
 

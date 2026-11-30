@@ -104,7 +104,7 @@ export default function CeramicPromo() {
             "description": `System X ceramic coating on the paint, ${WARRANTY} transferable warranty, installed at Skyline Customs in Chantilly, VA. Regular price ${WAS_TXT}.`,
             "image": [`${BASE_URL}${HERO}`],
             "brand": { "@type": "Brand", "name": "System X" },
-            "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "146", "bestRating": "5" },
+            "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "163", "bestRating": "5" },
             "offers": { "@type": "Offer", "name": `${PRICE_TXT} System X ceramic coating, regular ${WAS_TXT}`, "priceCurrency": "USD", "price": String(PRICE), "availability": "https://schema.org/LimitedAvailability", "itemCondition": "https://schema.org/NewCondition", "url": canonical, "seller": { "@type": "AutoBodyShop", "name": "Skyline Customs", "telephone": "+1-703-775-4383", "address": { "@type": "PostalAddress", "streetAddress": "4215 Walney Rd Suite 1A & B", "addressLocality": "Chantilly", "addressRegion": "VA", "postalCode": "20151", "addressCountry": "US" } } },
           },
           { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": FAQS.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })) },
@@ -137,7 +137,7 @@ export default function CeramicPromo() {
                 <div className="flex items-center gap-0.5">{[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-[#E85D04] text-[#E85D04]" />)}</div>
                 <span className="text-zinc-300 text-sm font-semibold">5.0</span>
                 <span className="text-zinc-400 text-sm">&middot;</span>
-                <span className="text-zinc-400 text-sm">140+ Google reviews &middot; 700+ five-star reviews across all platforms</span>
+                <span className="text-zinc-400 text-sm">160+ Google reviews &middot; 700+ five-star reviews across all platforms</span>
               </div>
               <a href="#included" className="flex items-center gap-4 border border-[#E85D04]/50 bg-[#E85D04]/10 text-white px-5 py-4 max-w-lg hover:bg-[#E85D04]/20 transition-colors">
                 <Droplets className="w-8 h-8 shrink-0 text-[#E85D04]" strokeWidth={1.75} />

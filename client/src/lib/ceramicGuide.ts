@@ -180,7 +180,7 @@ export const CERAMIC_GUIDE = {
           "Get both if the car commutes and you plan to keep it. Film on the front, coating over everything. It is what most of our customers in Fairfax, Loudoun, and Prince William choose.",
           "Skip the coating if the car is leaving in a few months, or if waxing it every few weeks is the point. A coating pays off over years.",
         ] },
-        { type: "p", text: "Skyline Customs is at 4215 Walney Rd in Chantilly, off Route 28 near Dulles, with 140+ five-star Google reviews. If you are not sure which fits, send the year, make, and model and a line on how you drive and park through the [free quote form](/get-a-quote?service=ceramic). We reply with the package we recommend and the first open date, usually within the hour. A fully refundable 20% deposit reserves the date, and Klarna, Afterpay, and Affirm plans are available for the balance. Check [this month's ceramic special](/promo-ceramic) before you book." },
+        { type: "p", text: "Skyline Customs is at 4215 Walney Rd in Chantilly, off Route 28 near Dulles, with 160+ five-star Google reviews. If you are not sure which fits, send the year, make, and model and a line on how you drive and park through the [free quote form](/get-a-quote?service=ceramic). We reply with the package we recommend and the first open date, usually within the hour. A fully refundable 20% deposit reserves the date, and Klarna, Afterpay, and Affirm plans are available for the balance. Check [this month's ceramic special](/promo-ceramic) before you book." },
       ],
     },
   ] as GuideSection[],

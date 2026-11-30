@@ -195,7 +195,7 @@ export default function ServiceTint() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "5",
-            "reviewCount": "146",
+            "reviewCount": "163",
             "bestRating": "5",
             "worstRating": "1"
           }

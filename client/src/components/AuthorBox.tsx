@@ -21,7 +21,7 @@ export default function AuthorBox({ dateModified }: { dateModified?: string }) {
         <h3 className="text-white text-xl font-bold mt-1" style={{ fontFamily: "'Oswald', sans-serif" }}>The Skyline Customs Install Team</h3>
         <p className="text-white/60 text-sm leading-relaxed mt-3">
           Written and reviewed by the installers at Skyline Customs in Chantilly, VA, the paint protection division of Skyline Auto Body.
-          We are {CERTIFICATIONS.map((c) => c.short).join(", ")} installers with 140+ five-star Google reviews, and everything in this
+          We are {CERTIFICATIONS.map((c) => c.short).join(", ")} installers with 160+ five-star Google reviews, and everything in this
           article comes from work done in our own bay, not a manufacturer brochure.
         </p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-xs">

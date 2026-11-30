@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "window-tinting-near-me-chantilly-va",
     title: "Window Tinting Near Me: Why Chantilly, VA Drivers Choose Skyline Customs",
-    excerpt: "Searching \"window tinting near me\" in Chantilly, VA? What separates ceramic tint that lasts from a bargain job, and why 140+ drivers left us five stars.",
+    excerpt: "Searching \"window tinting near me\" in Chantilly, VA? What separates ceramic tint that lasts from a bargain job, and why 160+ drivers left us five stars.",
     date: "April 23, 2026",
     updated: "September 19, 2026",
     readTime: "6 min read",

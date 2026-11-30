@@ -69,7 +69,7 @@ function variantPreload(photoUrl: string): Partial<PageMeta> {
 export const STATIC_META: Record<string, PageMeta> = {
   "/": {
     title: `${SITE_NAME} | Full Front PPF, Ceramic & Tint in Chantilly, VA`,
-    description: "Northern Virginia's full front PPF specialists. STEK DYNOshield, 12-year warranty, 140+ five-star reviews in Chantilly, VA. See this month's special and get a free quote.",
+    description: "Northern Virginia's full front PPF specialists. STEK DYNOshield, 12-year warranty, 160+ five-star reviews in Chantilly, VA. See this month's special and get a free quote.",
     canonical: `${BASE_URL}/`,
   },
   "/services": {
@@ -79,7 +79,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/services/ppf": {
     title: "Full Front PPF in Chantilly, VA | Paint Protection Film Near You | STEK",
-    description: "Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield, 12-year warranty. 140+ five-star reviews. Partial and extended options. Free quotes.",
+    description: "Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield, 12-year warranty. 160+ five-star reviews. Partial and extended options. Free quotes.",
     canonical: `${BASE_URL}/services/ppf`,
   },
   "/ppf-cost": {
@@ -89,7 +89,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/services/ceramic-coating": {
     title: "Ceramic Coating in Chantilly, VA | Northern Virginia Coating Shop",
-    description: "Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 140+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes.",
+    description: "Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes.",
     canonical: `${BASE_URL}/services/ceramic-coating`,
   },
   "/services/window-tinting": {
@@ -179,7 +179,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/about": {
     title: `About Us | ${SITE_NAME}`,
-    description: "Learn about Skyline Customs — Northern Virginia's top-rated automotive protection shop in Chantilly, VA. 140+ five-star reviews.",
+    description: "Learn about Skyline Customs — Northern Virginia's top-rated automotive protection shop in Chantilly, VA. 160+ five-star reviews.",
     canonical: `${BASE_URL}/about`,
   },
   "/contact": {
@@ -696,7 +696,7 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
   // Default fallback
   return {
     title: `${SITE_NAME} | PPF, Ceramic Coating & Window Tinting — Chantilly, VA`,
-    description: "Northern Virginia's premier PPF, ceramic coating, window tinting shop. 140+ five-star reviews in Chantilly, VA.",
+    description: "Northern Virginia's premier PPF, ceramic coating, window tinting shop. 160+ five-star reviews in Chantilly, VA.",
     canonical: `${BASE_URL}${cleanPath}`,
   };
 }

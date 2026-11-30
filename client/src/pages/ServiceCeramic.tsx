@@ -189,7 +189,7 @@ export default function ServiceCeramic() {
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
         title="Ceramic Coating in Chantilly, VA | Northern Virginia Coating Shop"
-        description="Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 140+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes."
+        description="Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes."
         canonical="https://www.skylinecustomshop.com/services/ceramic-coating"
         jsonLd={[
           {
@@ -235,7 +235,7 @@ export default function ServiceCeramic() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "5",
-            "reviewCount": "146",
+            "reviewCount": "163",
             "bestRating": "5",
             "worstRating": "1"
           }

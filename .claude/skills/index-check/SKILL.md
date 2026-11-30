@@ -58,6 +58,6 @@ pushes the URLs, and reports in plain language.
 
 No prices outside each promo's own banner, no full-body PPF wording, three
 PPF packages only, STEK DYNOshield 12-year, Gtechniq Light 5-year and Ultra
-7-year, GeoShield tint, "140+ five-star Google reviews" in prose. Never
+7-year, GeoShield tint, "160+ five-star Google reviews" in prose. Never
 commit keys. Commits end with the Co-Authored-By and Claude-Session trailers
 used in this repo's history.
