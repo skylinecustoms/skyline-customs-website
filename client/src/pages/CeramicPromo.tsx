@@ -19,7 +19,7 @@ import PromoQuoteForm from "@/components/PromoQuoteForm";
 import ExitPrompt from "@/components/ExitPrompt";
 import LeadPulse from "@/components/LeadPulse";
 import { CountdownTimer, FaqAccordion, timeLeftLabel } from "@/pages/JuneSpecial";
-import { CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT, endOfMonth } from "@/lib/ceramicSpecial";
+import { CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT, SYSTEM_X, endOfMonth } from "@/lib/ceramicSpecial";
 
 export { endOfMonth };
 import { reviewTotal, reviewsPlus } from "@shared/live";
@@ -151,11 +151,11 @@ export default function CeramicPromo() {
                 <div className="absolute top-0 right-0 bg-[#E85D04] text-black font-display text-xs tracking-widest px-3 py-1.5">WAS {WAS_TXT}</div>
                 <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-3">Special price</p>
                 <div className="flex items-baseline gap-3 mb-2"><span className="font-display text-zinc-500 text-3xl leading-none line-through decoration-[#E85D04] decoration-2">{WAS_TXT}</span><span className="font-display text-[#E85D04] text-6xl leading-none">{PRICE_TXT}</span></div>
-                <p className="text-white font-semibold text-base mb-1">System X ceramic coating on the paint, {WARRANTY} registered warranty</p>
+                <p className="text-white font-semibold text-base mb-1">{SYSTEM_X.name} ceramic coating on the paint, {WARRANTY} registered warranty</p>
                 <p className="text-zinc-400 text-sm mb-1">Paint only. No wheel coating, paint correction, or add-ons. Price locked through {endDate}.</p>
                 <p className="text-[#E85D04] text-sm font-semibold mb-5">Pay over time with Klarna, Afterpay, or Affirm.</p>
                 <ul className="space-y-2 text-sm text-zinc-300 mb-6">
-                  {["System X ceramic on every painted panel", `Registered ${WARRANTY} transferable warranty`, "Full wash and decontamination before the coating goes on", "Walk-and-pay: inspect every panel before you pay the balance"].map((line) => (
+                  {[`${SYSTEM_X.name} on every painted panel`, `Registered ${WARRANTY} transferable warranty`, "Full wash and decontamination before the coating goes on", "Walk-and-pay: inspect every panel before you pay the balance"].map((line) => (
                     <li key={line} className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#E85D04] mt-0.5 shrink-0" />{line}</li>
                   ))}
                 </ul>
@@ -171,7 +171,7 @@ export default function CeramicPromo() {
                 {[
                   { icon: Lock, label: "Price Locked", sub: "No hidden fees" },
                   { icon: Star, label: "5-Star Rated", sub: "700+ reviews, all platforms" },
-                  { icon: CheckCircle, label: "System X Certified", sub: "10-yr warranty" },
+                  { icon: CheckCircle, label: "Certified System X Dealer", sub: "10-yr warranty" },
                 ].map(({ icon: Icon, label, sub }) => (
                   <div key={label} className="border border-zinc-800 bg-[#0D0D0D] p-4 text-center">
                     <Icon className="w-5 h-5 text-[#E85D04] mx-auto mb-2" />
@@ -294,7 +294,7 @@ export default function CeramicPromo() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
-              { photo: PHOTOS[0].src, alt: PHOTOS[0].alt, title: "System X Ceramic Coating", sub: "Every painted panel", items: ["9H hardness, SGS lab certified", "Hydrophobic: water and dirt rinse off", "UV defense against fading", "Stops etching from bugs and bird droppings", "Applied by a certified installer"] },
+              { photo: PHOTOS[0].src, alt: PHOTOS[0].alt, title: SYSTEM_X.name, sub: "Every painted panel", items: ["Graphene-infused ceramic, 9H+ hardness", "Hydrophobic: water and dirt rinse off", "Less water spotting than older coatings", "UV and chemical resistance, stops etching", "Installed by a certified System X dealer"] },
               { photo: PHOTOS[1].src, alt: PHOTOS[1].alt, title: `${WARRANTY} Warranty`, sub: "Registered + transferable", items: ["Registered to your VIN with System X", "Chemical staining covered", "UV fading covered", "Water spotting covered", "Transfers to the next owner if you sell"] },
               { photo: PHOTOS[4].src, alt: PHOTOS[4].alt, title: "Prep + Walk-and-Pay", sub: "Done right, checked with you", items: ["Full wash and iron decontamination", "Clay bar before the coating", "Panel-by-panel inspection on drop-off", "Cured in the bay, not in a parking lot", "You inspect every panel before paying the balance"] },
             ].map(({ photo, alt, title: t, sub, items }) => (
@@ -320,13 +320,12 @@ export default function CeramicPromo() {
         <div className="container max-w-6xl">
           <div className="mb-10 md:mb-16">
             <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">Not all ceramic is the same</p>
-            <h2 className="font-display text-5xl md:text-6xl text-white leading-none">THREE REASONS<br /><span className="text-[#E85D04]">WE ONLY INSTALL SYSTEM X</span></h2>
+            <h2 className="font-display text-5xl md:text-6xl text-white leading-none">WHY WE ONLY INSTALL<br /><span className="text-[#E85D04]">SYSTEM X MAX G+</span></h2>
+            <p className="text-zinc-400 text-lg leading-relaxed mt-5 max-w-3xl">{SYSTEM_X.dealer}</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
             {[
-              { number: "01", title: "SGS Lab Certified", body: "Hardness, chemical resistance, and durability verified by an independent lab, not just the manufacturer's own claims. The generic ceramic most shops sell has never been tested by anyone." },
-              { number: "02", title: "9H Hardness", body: "The top of the pencil-hardness scale. Wash marring, light scratches, and etching from bird droppings and bugs stop at the coating instead of reaching your clear coat." },
-              { number: "03", title: "10-Year Transferable Warranty", body: "Registered to your VIN, covering chemical staining, UV fading, and water spots for ten years. If you sell the car, the coverage goes with it, which buyers notice. Generic ceramic fades in a year or two with nothing behind it." },
+              ...SYSTEM_X.benefits.map((b, i) => ({ number: String(i + 1).padStart(2, "0"), title: b.title, body: b.desc })),
             ].map(({ number, title: t, body }) => (
               <div key={number} className="border border-zinc-800 bg-[#0D0D0D] p-6 md:p-8 relative overflow-hidden">
                 <span className="font-display text-7xl md:text-8xl text-zinc-900 absolute -top-2 -right-2 leading-none select-none">{number}</span>
@@ -433,9 +432,9 @@ export default function CeramicPromo() {
       <section className="py-14 md:py-16 bg-[#0D0D0D]">
         <div className="container max-w-4xl text-center">
           <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Coating</p>
-          <h2 className="font-display text-5xl text-white mb-4">System X</h2>
+          <h2 className="font-display text-5xl text-white mb-4">{SYSTEM_X.name}</h2>
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
-            A professional-grade ceramic coating, SGS lab certified at 9H hardness, applied by a certified installer and registered to your car. Hydrophobic, UV-stable, and backed by a <strong className="text-white">{WARRANTY} transferable warranty</strong> against chemical staining, UV fading, and water spots.
+            A graphene-infused professional ceramic coating, 9H+ hard, installed by a certified System X dealer and registered to your car. Hydrophobic, UV-stable, and backed by a <strong className="text-white">{WARRANTY} transferable warranty</strong> against chemical staining, UV fading, and water spots.
           </p>
           <Link href="/services/ceramic-coating" className="text-[#E85D04] font-bold tracking-widest uppercase text-sm underline underline-offset-2 decoration-1 hover:decoration-2 inline-flex items-center gap-2">About our ceramic coatings <ArrowRight className="w-4 h-4" /></Link>
         </div>

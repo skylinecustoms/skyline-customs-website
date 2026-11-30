@@ -225,7 +225,7 @@ export default function ServicePPF() {
               <Link href="/promo" id="ppf-hero-cta" data-cta="ppf-hero-card" className="cta w-full inline-flex items-center justify-center gap-2 bg-[#E85D04] text-black font-['Bebas_Neue',sans-serif] text-xl md:text-2xl tracking-[0.1em] uppercase px-6 py-4 hover:bg-orange-600 transition-colors mt-2">
                 Claim my spot <ArrowRight className="w-5 h-5" />
               </Link>
-              <p className="text-zinc-400 text-xs mt-3 text-center"><span className="inline-block w-2 h-2 rounded-full bg-emerald-400 mr-1.5 align-middle" /><span className="text-emerald-400 font-semibold">{promoRemaining} spots left</span>{promo!.endDate ? ` · Ends ${promo!.endDate}` : ""}</p>
+              <p className="text-zinc-400 text-xs mt-3 text-center"><span className="inline-block w-2 h-2 rounded-full bg-emerald-400 mr-1.5 align-middle" /><span className="text-emerald-400 font-semibold">Limited slots available</span>{promo!.endDate ? ` · Ends ${promo!.endDate}` : ""}</p>
               <LeadPulse className="mt-2" />
             </aside>
           )}
@@ -517,7 +517,7 @@ export default function ServicePPF() {
             <div className="container max-w-6xl p-3 md:py-3 flex items-center gap-3 md:gap-6">
               <div className="flex-1 min-w-0 leading-tight">
                 <p className="text-[11px] md:text-sm font-bold truncate"><span className="text-white">{promoPriceTxt}</span><span className="text-zinc-400"> · </span><span className="text-[#E85D04]">{promo!.title}</span></p>
-                <p className="text-zinc-400 text-[11px] md:text-xs mt-0.5 truncate">{promoRemaining} spots left{promo!.endDate && timeLeftLabel(promo!.endDate) ? ` · ${timeLeftLabel(promo!.endDate)}` : ""}<span className="hidden md:inline"> · STEK DYNOshield, 12-year warranty</span></p>
+                <p className="text-zinc-400 text-[11px] md:text-xs mt-0.5 truncate">Limited slots available{promo!.endDate && timeLeftLabel(promo!.endDate) ? ` · ${timeLeftLabel(promo!.endDate)}` : ""}<span className="hidden md:inline"> · STEK DYNOshield, 12-year warranty</span></p>
               </div>
               <a href="tel:+17037754383" data-cta="ppf-sticky-call" aria-label="Call (703) 775-4383" className="inline-flex items-center gap-2 border border-zinc-700 hover:border-[#E85D04] text-white text-sm font-semibold px-3 md:px-4 py-3 whitespace-nowrap transition-colors"><Phone className="w-4 h-4 text-[#E85D04]" /><span className="hidden md:inline">(703) 775-4383</span></a>
               <Link href="/promo" data-cta="ppf-sticky" tabIndex={heroCtaVisible ? -1 : 0} className="cta shrink-0 bg-[#E85D04] text-black font-['Bebas_Neue',sans-serif] text-base md:text-xl tracking-widest px-4 md:px-8 py-3 hover:bg-orange-600 transition-colors whitespace-nowrap">CLAIM <span className="hidden md:inline">MY </span>SPOT</Link>

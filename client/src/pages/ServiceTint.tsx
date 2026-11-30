@@ -10,6 +10,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QuoteSection from "@/components/QuoteSection";
 import StickyContactBar from "@/components/StickyContactBar";
+import TintPromoBanner from "@/components/TintPromoBanner";
+import ExitPrompt from "@/components/ExitPrompt";
+import { TINT_OFF_TXT, TINT_SPECIAL, tintPriceTxt } from "@/lib/tintSpecial";
 import ServiceCityLinks from "@/components/ServiceCityLinks";
 import CompareLinks from "@/components/CompareLinks";
 import NearMeBlock from "@/components/NearMeBlock";
@@ -237,6 +240,9 @@ export default function ServiceTint() {
             <span className="text-zinc-400 text-sm tracking-widest uppercase">Window Tinting</span>
           </div>
           <div className="max-w-4xl">
+            <Link href="/promo-tint" data-cta="tint-hero-pill" className="inline-flex items-center gap-2 bg-[#E85D04] text-black text-xs font-bold tracking-[0.2em] uppercase px-3 py-1.5 mb-4 hover:bg-orange-500 transition-colors">
+              <Zap className="w-3.5 h-3.5 fill-current" /> This month: {TINT_OFF_TXT} off ceramic tint, {tintPriceTxt(TINT_SPECIAL.packages[0])} rear or {tintPriceTxt(TINT_SPECIAL.packages[1])} full car
+            </Link>
             <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">03 — Tinting</p>
             <h1 className="font-['Bebas_Neue',sans-serif] text-6xl md:text-8xl lg:text-9xl leading-none text-white mb-6">
               WINDOW<br />{" "}
@@ -248,18 +254,21 @@ export default function ServiceTint() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Link id="tint-hero-cta"
-                href="/get-a-quote?service=tint"
+                href="/promo-tint"
+                data-cta="tint-hero-special"
                 className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-all duration-200 hover:scale-105 inline-flex items-center gap-2"
               >
-                GET A QUOTE <ArrowRight className="w-4 h-4" />
+                SEE THE {TINT_OFF_TXT} OFF SPECIAL <ArrowRight className="w-4 h-4" />
               </Link>
+              <a href="#get-quote" data-cta="tint-hero-quote" className="cta cta-alt border border-zinc-600 hover:border-[#E85D04] text-zinc-300 hover:text-white font-bold tracking-widest uppercase px-8 py-4 transition-all inline-flex items-center gap-2">
+                GET A QUOTE
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Orange divider */}
-      <div className="h-1 bg-[#E85D04]" />
+      <TintPromoBanner cta="tint-promo-banner-mid" />
 
       {/* Benefits: one idea per screen on large screens */}
       <OneIdea eyebrow="Why Ceramic Tint" heading="MORE THAN JUST SHADE" items={benefits} />
@@ -461,7 +470,8 @@ export default function ServiceTint() {
       <ServiceCityLinks service="tint" />
       </main>
       <Footer />
-      <StickyContactBar quoteHref="#get-quote" quoteLabel="TINT QUOTE" service="tint" title="GeoShield ceramic tint, Virginia-legal, lifetime warranty" note="2 to 4 hour install in Chantilly, free quote within the hour" hideWhenVisibleId="tint-hero-cta" cta="tint" />
+      <ExitPrompt promoTitle={TINT_SPECIAL.title} promoTag={TINT_SPECIAL.tag} service="Tints" />
+      <StickyContactBar quoteHref="/promo-tint" quoteLabel="TINT SPECIAL" service="tint" title={`${TINT_OFF_TXT} off ceramic tint this month: ${tintPriceTxt(TINT_SPECIAL.packages[0])} rear, ${tintPriceTxt(TINT_SPECIAL.packages[1])} full car`} note="GeoShield ceramic, Virginia-legal, lifetime warranty" hideWhenVisibleId="tint-hero-cta" cta="tint" />
     </div>
   );
 }

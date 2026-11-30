@@ -5,6 +5,7 @@ import { Menu, X, Phone, ChevronDown, Zap } from "lucide-react";
 import { useBooking } from "@/contexts/BookingContext";
 import { trpc } from "@/lib/trpc";
 import { CERAMIC_OFF_TXT, CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT } from "@/lib/ceramicSpecial";
+import { TINT_OFF_TXT, TINT_SPECIAL, tintPriceTxt } from "@/lib/tintSpecial";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -92,8 +93,9 @@ export default function Navbar({ hidePromoStrip = false }: { hidePromoStrip?: bo
   const promoSpotsLeft = (activePromo?.totalSlots ?? 0) - (activePromo?.slots?.length ?? 0);
   // The two specials at the top of the Services menu, the same cards the quote form opens with.
   const menuSpecials = [
-    ...(activePromo?.title && stripPrice && promoSpotsLeft > 0 ? [{ href: "/promo", cta: "nav-special-ppf", title: activePromo.title, line: `${stripPrice}: ${stripTagline}`, badge: `${promoSpotsLeft} spots left` }] : []),
+    ...(activePromo?.title && stripPrice && promoSpotsLeft > 0 ? [{ href: "/promo", cta: "nav-special-ppf", title: activePromo.title, line: `${stripPrice}: ${stripTagline}`, badge: "Limited slots" }] : []),
     { href: "/promo-ceramic", cta: "nav-special-ceramic", title: CERAMIC_SPECIAL.title, line: `${CERAMIC_PRICE_TXT} ${CERAMIC_SPECIAL.brand} ceramic coating, was ${CERAMIC_WAS_TXT}`, badge: `${CERAMIC_OFF_TXT} off` },
+    { href: "/promo-tint", cta: "nav-special-tint", title: TINT_SPECIAL.title, line: `Ceramic tint: ${TINT_SPECIAL.packages[0].short} ${tintPriceTxt(TINT_SPECIAL.packages[0])}, ${TINT_SPECIAL.packages[1].short.toLowerCase()} ${tintPriceTxt(TINT_SPECIAL.packages[1])}`, badge: `${TINT_OFF_TXT} off` },
   ];
   const phoneLine1 = [activePromo?.title, stripPrice, stripParts[2]].filter(Boolean).join(" · ");
   const phoneLine2 = `${stripParts.slice(0, 2).join(" + ")} · Claim my spot →`;

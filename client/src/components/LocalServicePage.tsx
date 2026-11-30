@@ -16,6 +16,7 @@ import Testimonials from "@/components/Testimonials";
 import SEO from "@/components/SEO";
 import NearbyAreas from "@/components/NearbyAreas";
 import CeramicPromoBanner from "@/components/CeramicPromoBanner";
+import TintPromoBanner from "@/components/TintPromoBanner";
 import VehicleLinks from "@/components/VehicleLinks";
 import TintInstallBlock from "@/components/TintInstallBlock";
 import ActivePromoBanner from "@/components/ActivePromoBanner";
@@ -228,7 +229,7 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
       </section>
 
       {/* Ceramic city pages carry the ceramic special in the same spot as the ceramic service page. */}
-      {serviceKey === "ceramic" ? <CeramicPromoBanner cta="ceramic-promo-banner-city" /> : <div className="h-1 bg-[#E85D04]" />}
+      {serviceKey === "ceramic" ? <CeramicPromoBanner cta="ceramic-promo-banner-city" /> : serviceKey === "tint" ? <TintPromoBanner cta="tint-promo-banner-city" /> : <div className="h-1 bg-[#E85D04]" />}
 
       <CityPhoto cityName={cityName} cityLabel={cityLabel(city)} service={serviceKey} />
 

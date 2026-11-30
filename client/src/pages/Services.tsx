@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import type { BookingService } from "@/components/BookingModal";
 import SEO from "@/components/SEO";
 import CeramicPromoBanner from "@/components/CeramicPromoBanner";
+import TintPromoBanner from "@/components/TintPromoBanner";
 
 const TINT_IMAGE = "/images/tint_bmw_m2_847caa83.webp";
 const CERAMIC_IMAGE = "/images/ceramic_1_53c9aefc.webp";
@@ -183,6 +184,7 @@ export default function Services() {
           </div>
         </section>
         {service.id === "ceramic" && <CeramicPromoBanner cta="ceramic-promo-banner-services" />}
+        {service.id === "tint" && <TintPromoBanner cta="tint-promo-banner-services" />}
         </Fragment>
       ))}
 

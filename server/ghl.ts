@@ -115,10 +115,10 @@ export async function notifyPpfLeadsSlotClaimed(
 
   console.log(`[GHL] Sending urgency SMS to ${contacts.length} PPF lead contact(s)...`);
 
-  const slotsWord = remaining === 1 ? "spot" : "spots";
+  void remaining; // the customer-facing text no longer quotes a count
   const message =
     `Hey ${"{firstName}"} - just a heads up, Slot #${slotNumber} on our ${promoTitle} just got claimed. ` +
-    `Only ${remaining} ${slotsWord} left before ${promoEndDate}. ` +
+    `Limited slots available before ${promoEndDate}. ` +
     `See who's already in and grab your spot: https://www.skylinecustomshop.com/promo`;
 
   let sent = 0;

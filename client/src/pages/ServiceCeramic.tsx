@@ -20,7 +20,7 @@ import CeramicPromoBanner from "@/components/CeramicPromoBanner";
 import ExitPrompt from "@/components/ExitPrompt";
 import QuoteSection from "@/components/QuoteSection";
 import LeadPulse from "@/components/LeadPulse";
-import { endOfMonth } from "@/lib/ceramicSpecial";
+import { SYSTEM_X, endOfMonth } from "@/lib/ceramicSpecial";
 import { responsiveImage } from "@/lib/responsiveImage";
 import { timeLeftLabel } from "@/pages/JuneSpecial";
 import { useState, useEffect } from "react";
@@ -312,11 +312,11 @@ export default function ServiceCeramic() {
               <span className="absolute -top-px -right-px bg-[#E85D04] text-black text-[11px] font-bold tracking-[0.2em] uppercase px-3 py-1.5">Was $1,495</span>
               <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-2">This month only</p>
               <p className="font-['Bebas_Neue',sans-serif] leading-none mb-2"><span className="text-zinc-500 text-3xl line-through decoration-[#E85D04] decoration-2 mr-3">$1,495</span><span className="text-6xl md:text-7xl text-[#E85D04]">$495</span></p>
-              <p className="text-white font-semibold text-base md:text-lg leading-snug mb-1">System X ceramic coating on the paint, 10-year registered warranty</p>
+              <p className="text-white font-semibold text-base md:text-lg leading-snug mb-1">System X Max G+ ceramic coating on the paint, 10-year registered warranty</p>
               <p className="text-zinc-400 text-sm mb-4">Same coating we install at $1,495. Paint only: no wheel coating, paint correction, or add-ons. Price locked through {endOfMonth()}.</p>
               <ul className="hidden sm:block space-y-2 mb-6 text-sm text-zinc-200">
                 {[
-                  "System X ceramic on every painted panel",
+                  "System X Max G+ on every painted panel, certified dealer install",
                   "Registered 10-year transferable warranty",
                   "Full wash and decontamination before the coating goes on",
                   "Walk-and-pay: inspect every panel before you pay the balance",
@@ -420,6 +420,40 @@ export default function ServiceCeramic() {
       {/* Interactive: seven years of sun, protected vs unprotected */}
       <section className="py-20 bg-[#0A0A0A] border-t border-zinc-900" id="years-of-sun">
         <div className="container"><YearsOfSunDemo /></div>
+      </section>
+
+      {/* The coating we use: System X Max G+, the way the PPF page shows STEK */}
+      <section className="py-24 bg-[#111]" id="system-x">
+        <div className="container max-w-6xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Coating We Use</p>
+              <h2 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-6xl text-white leading-none mb-6">SYSTEM X<br /><span className="text-[#E85D04]">MAX G+</span></h2>
+              <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+                Not all ceramic is the same. We install <strong className="text-white">{SYSTEM_X.name}</strong>, a graphene-infused professional coating with a ten-year registered warranty, chosen because it holds its gloss and its hydrophobics through Northern Virginia winters, not one season.
+              </p>
+              <p className="text-zinc-400 leading-relaxed mb-8">{SYSTEM_X.dealer}</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {SYSTEM_X.benefits.map((feat) => (
+                  <div key={feat.title} className="squircle border border-zinc-800 bg-[#0D0D0D] p-5">
+                    <p className="text-[#E85D04] text-xs font-bold tracking-widest uppercase mb-1">{feat.title}</p>
+                    <p className="text-zinc-400 text-sm leading-relaxed">{feat.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="relative">
+              <div className="squircle border border-zinc-800 bg-[#0D0D0D] p-10 flex flex-col items-center justify-center text-center min-h-[400px]">
+                <div className="w-20 h-1 bg-[#E85D04] mb-8" />
+                <p className="font-['Bebas_Neue',sans-serif] text-8xl text-white leading-none mb-2">10</p>
+                <p className="font-['Bebas_Neue',sans-serif] text-3xl text-[#E85D04] tracking-widest mb-6">YEAR WARRANTY</p>
+                <p className="text-zinc-400 text-sm max-w-xs leading-relaxed">Registered to your VIN with System X against chemical staining, UV fading, and water spotting, and transferable to the next owner.</p>
+                <div className="w-20 h-1 bg-[#E85D04] mt-8" />
+                <p className="text-zinc-400 text-xs tracking-widest uppercase mt-6">Certified System X Dealer</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* FAQ */}

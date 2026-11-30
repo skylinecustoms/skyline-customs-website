@@ -61,6 +61,7 @@ export default function Footer() {
               {[
                 { label: "This Month's Special", href: "/promo" },
                 { label: "Ceramic Special", href: "/promo-ceramic" },
+                { label: "Tint Special", href: "/promo-tint" },
                 { label: "Window Tinting", href: "/services/window-tinting" },
                 { label: "Ceramic Coating", href: "/services/ceramic-coating" },
                 { label: "Full Front PPF", href: "/services/ppf" },
