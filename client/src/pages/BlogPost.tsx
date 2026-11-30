@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 import SEO, { absoluteUrl } from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import AuthorBox from "@/components/AuthorBox";
-import { getBlogPost, blogPosts as staticPosts, type BlogSection, type BlogTable, type BlogCta } from "@/lib/blogData";
+import { getBlogPost, blogPosts as staticPosts, type BlogSection, type BlogTable, type BlogCta, type BlogImage } from "@/lib/blogData";
 import { trpc } from "@/lib/trpc";
 
 /** Render inline [text](/path) links and **bold** inside blog text. Everything else stays plain text. */
@@ -101,6 +101,15 @@ function renderSection(section: BlogSection, idx: number) {
             </tbody>
           </table>
         </div>
+      );
+    }
+    case "image": {
+      const im = section.content as BlogImage;
+      return (
+        <figure key={idx} className="my-8">
+          <img src={im.src} alt={im.alt} width={im.width} height={im.height} loading="lazy" decoding="async" className="w-full h-auto border border-zinc-800" />
+          {im.caption && <figcaption className="text-zinc-400 text-sm mt-2">{im.caption}</figcaption>}
+        </figure>
       );
     }
     case "cta": {

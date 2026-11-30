@@ -698,7 +698,7 @@ export const SERVICES: Record<ServiceKey, ServiceContent> = {
       { title: "12-Year Warranty", desc: "Our STEK DYNOshield film comes with a manufacturer-backed 12-year warranty against yellowing, cracking, and peeling." },
       { title: "Invisible Protection", desc: "High-clarity film is virtually undetectable — your car's color and finish look exactly the same, just protected." },
     ],
-    faqHeading: (city) => `PPF QUESTIONS FROM ${city.toUpperCase()} DRIVERS`,
+    faqHeading: (city) => `PPF FAQ FOR ${city.toUpperCase()} DRIVERS`,
     faqs: (c) => [
       { q: `Do you serve ${cityLabel(c)} for PPF?`, a: serveAnswer(c, "paint protection film") },
       { q: `How much does PPF cost near ${c.name}?`, a: "PPF pricing depends on how much you cover: partial front (bumper plus partial hood), full front (bumper, hood, fenders, mirrors, headlights, and A-pillars), or full front extended. Full front is what most Northern Virginia drivers choose. Every price is confirmed at an in-person inspection. Request a free, no-obligation quote and we reply with an exact number, usually within the hour." },
@@ -734,7 +734,7 @@ export const SERVICES: Record<ServiceKey, ServiceContent> = {
       { title: "Up to 7-Year Coatings", desc: "Gtechniq Crystal Serum Light and EXO deliver 5–7 years of UV, chemical, and swirl resistance with proper care." },
       { title: "Paint Correction First", desc: "Every coating starts with a decontamination wash and Stage 1–3 machine correction, so you lock in flawless paint, not swirls." },
     ],
-    faqHeading: (city) => `CERAMIC COATING QUESTIONS FROM ${city.toUpperCase()} DRIVERS`,
+    faqHeading: (city) => `CERAMIC COATING FAQ FOR ${city.toUpperCase()} DRIVERS`,
     faqs: (c) => [
       { q: `Do you serve ${cityLabel(c)} for ceramic coating?`, a: serveAnswer(c, "ceramic coatings") },
       { q: `How much does ceramic coating cost near ${c.name}?`, a: "Ceramic coating pricing depends on the package (Crystal with a 5-year warranty or Ultimate with a 7-year warranty), the level of paint correction your paint needs, and vehicle size. Request a free, no-obligation quote with your year, make, and model and we reply with an exact price." },
@@ -770,7 +770,7 @@ export const SERVICES: Record<ServiceKey, ServiceContent> = {
       { title: "Up to 83% Heat Rejection", desc: "GeoShield Pro Nano Ceramic rejects 80–83% of infrared heat so your car cools faster and the AC works less." },
       { title: "Nationwide Lifetime Warranty", desc: "Every package is covered against bubbling, peeling, fading, and purpling for as long as you own the car." },
     ],
-    faqHeading: (city) => `TINTING QUESTIONS FROM ${city.toUpperCase()} DRIVERS`,
+    faqHeading: (city) => `WINDOW TINT FAQ FOR ${city.toUpperCase()} DRIVERS`,
     faqs: (c) => [
       { q: `Do you serve ${cityLabel(c)} for window tinting?`, a: serveAnswer(c, "window tint") },
       { q: `How much does window tinting cost near ${c.name}?`, a: "Window tint pricing depends on how many windows you tint: four side windows, the rear package (most popular), full car including the windshield, or windshield only. Every package is GeoShield Pro Nano Ceramic with a nationwide lifetime warranty. Request a free, no-obligation quote for an exact price." },

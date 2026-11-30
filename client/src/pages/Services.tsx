@@ -108,6 +108,9 @@ export default function Services() {
           <p className="text-[oklch(0.66_0.01_285)] text-lg max-w-2xl">
             Every service we offer is backed by premium materials, certified installers, and a commitment to perfection. We serve all of Northern Virginia from our Chantilly facility.
           </p>
+          <p className="text-[oklch(0.66_0.01_285)] text-base max-w-2xl mt-4">
+            Searching for paint protection film near you? Most of what we do is <Link href="/services/ppf" className="text-brand-orange underline underline-offset-2 decoration-1 hover:decoration-2">full front PPF</Link>, installed in our bay one turn off Route 28, usually the same day.
+          </p>
         </div>
       </section>
 

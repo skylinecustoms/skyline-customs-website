@@ -20,9 +20,10 @@ export interface BlogPost {
 
 export interface BlogTable { caption?: string; headers: string[]; rows: string[][] }
 export interface BlogCta { eyebrow?: string; heading: string; body: string; href: string; label: string }
+export interface BlogImage { src: string; alt: string; caption?: string; width: number; height: number }
 export interface BlogSection {
-  type: "h2" | "h3" | "p" | "ul" | "ol" | "blockquote" | "table" | "cta";
-  content: string | string[] | BlogTable | BlogCta;
+  type: "h2" | "h3" | "p" | "ul" | "ol" | "blockquote" | "table" | "cta" | "image";
+  content: string | string[] | BlogTable | BlogCta | BlogImage;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -77,7 +78,7 @@ export const blogPosts: BlogPost[] = [
     title: "Virginia Tint Laws 2026: Legal Tint in VA and Is 5% Legal?",
     excerpt: "Legal tint in VA for 2026: 50% on front side windows, 35% on a sedan's rear glass, and any darkness behind the front doors of SUVs and trucks, 5% included.",
     date: "March 23, 2026",
-    updated: "October 27, 2026",
+    updated: "November 30, 2026",
     readTime: "5 min read",
     category: "Window Tinting",
     heroImage: "/images/tint_2_9df4da50.webp",
@@ -86,6 +87,8 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", content: "Legal Tint in VA: The Quick Answer" },
       { type: "p", content: "Legal tint in Virginia for 2026, window by window (this is the Virginia tint limit the state inspection checks): front side windows must let in more than 50% of light (50% VLT or lighter). On a sedan, the rear side windows and back glass must be 35% VLT or lighter. On an SUV, truck, or van, any darkness is legal behind the front doors, so 20% and even 5% limo tint is fine on the rear windows. The windshield may only carry a non-reflective strip above the AS-1 line, and no window may be more than 20% reflective. Medical exemptions from the DMV allow darker front windows." },
       { type: "p", content: "If you are getting your windows tinted in Northern Virginia, know the rules before you book. Virginia sets specific limits on how dark and how reflective your tint can be. Get it wrong and you are looking at a fix-it ticket, a fine, and a failed state safety inspection." },
+      { type: "image", content: { src: "/images/virginia-legal-tint-by-window-2026.webp", alt: "Chart of the darkest legal window tint in Virginia for 2026: 50% VLT on front side windows, 35% on a sedan's rear windows, any darkness behind the front doors of SUVs and trucks, AS-1 strip on the windshield, 20% reflectivity limit", caption: "Darkest legal tint in Virginia by window. Save it for the tint shop or the inspection station.", width: 1200, height: 675 } },
+      { type: "p", content: "Every car we tint is metered window by window before it leaves, so it passes the Virginia state inspection the first time. Not sure what your current tint reads? Stop by 4215 Walney Rd in Chantilly and we will meter it free." },
       { type: "p", content: "At Skyline Custom Shop in Chantilly, VA, we tint cars, SUVs, and trucks every week and meter every one before it leaves. Here is everything you need to know about Virginia's 2026 window tint regulations, in plain English." },
       { type: "table", content: {
         caption: "Virginia window tint law, 2026: minimum VLT by window",

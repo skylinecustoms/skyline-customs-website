@@ -172,6 +172,7 @@ export default function ServicePPF() {
               FULL FRONT<br />
               <span className="text-[#E85D04]">PAINT PROTECTION</span><br />
               FILM
+              <span className="block text-3xl md:text-4xl xl:text-5xl text-zinc-300 mt-2">NEAR YOU IN CHANTILLY, VA</span>
             </h1>
             <p className="text-zinc-300 text-lg md:text-xl max-w-2xl leading-relaxed mb-6">
               Northern Virginia's STEK-certified full front PPF installer. Hood, bumper, fenders, mirrors, and headlights in self-healing, invisible DYNOshield, computer-cut for your exact model and installed in a dust-controlled bay in Chantilly, with a 12-year manufacturer warranty on every install.
