@@ -701,20 +701,16 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
   };
 }
 
-// City × service pages and model pages not listed above get their meta from the same data the page renders.
+// City × service pages take their title and description from the same data the page renders
+// (client/src/lib/localSeo.ts), so what Google reads before JavaScript matches what the page sets
+// after. Entries written by hand above keep any other fields (image, hreflang) but not stale copy.
 for (const name of Object.keys(CITIES)) {
   const c = CITIES[name];
+  if (c.isHome) continue;
   for (const k of cityServices(c)) {
     const p = cityPath(k, name);
-    if (!STATIC_META[p]) STATIC_META[p] = { title: SERVICES[k].seoTitle(c), description: SERVICES[k].seoDescription(c), canonical: `${BASE_URL}${p}` };
+    STATIC_META[p] = { ...(STATIC_META[p] ?? {}), title: SERVICES[k].seoTitle(c), description: SERVICES[k].seoDescription(c), canonical: `${BASE_URL}${p}` };
   }
-}
-// Tint city pages: one title pattern everywhere, built from the search data (people search "ceramic tint <city>").
-for (const name of Object.keys(CITIES)) {
-  const c = CITIES[name];
-  if (c.isHome || !cityServices(c).includes("tint")) continue;
-  const p = cityPath("tint", name);
-  if (STATIC_META[p]) STATIC_META[p].title = SERVICES.tint.seoTitle(c);
 }
 for (const m of MODEL_PAGES) {
   const p = `/${m.slug}-ppf`;
