@@ -20,7 +20,7 @@ import CeramicPromoBanner from "@/components/CeramicPromoBanner";
 import ExitPrompt from "@/components/ExitPrompt";
 import QuoteSection from "@/components/QuoteSection";
 import LeadPulse from "@/components/LeadPulse";
-import { endOfMonth } from "@/pages/CeramicPromo";
+import { endOfMonth } from "@/lib/ceramicSpecial";
 import { responsiveImage } from "@/lib/responsiveImage";
 import { timeLeftLabel } from "@/pages/JuneSpecial";
 import { useState, useEffect } from "react";

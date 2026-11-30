@@ -19,31 +19,28 @@ import PromoQuoteForm from "@/components/PromoQuoteForm";
 import ExitPrompt from "@/components/ExitPrompt";
 import LeadPulse from "@/components/LeadPulse";
 import { CountdownTimer, FaqAccordion, timeLeftLabel } from "@/pages/JuneSpecial";
+import { CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT, endOfMonth } from "@/lib/ceramicSpecial";
+
+export { endOfMonth };
 import { reviewTotal, reviewsPlus } from "@shared/live";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const PATH = "/promo-ceramic";
-const PRICE = 495;
-const PRICE_TXT = `$${PRICE}`;
+const PRICE = CERAMIC_SPECIAL.price;
+const PRICE_TXT = CERAMIC_PRICE_TXT;
 /** The regular price of the same coating, shown struck through next to the special. */
-const WAS = 1495;
-const WAS_TXT = `$${WAS.toLocaleString("en-US")}`;
-const WARRANTY = "10-year";
+const WAS = CERAMIC_SPECIAL.was;
+const WAS_TXT = CERAMIC_WAS_TXT;
+const WARRANTY = CERAMIC_SPECIAL.warranty;
 const PHONE = "(703) 775-4383";
 const TEL = "tel:+17037754383";
 const SMS = "sms:+17037754383?&body=CERAMIC";
 const HERO = "/images/ceramic_1_53c9aefc.webp";
-const PROMO_TITLE = "Ceramic Special";
-const PROMO_SLUG = "ceramic-special";
-const PROMO_TAG = "ceramic-special-promo";
+const PROMO_TITLE = CERAMIC_SPECIAL.title;
+const PROMO_SLUG = CERAMIC_SPECIAL.slug;
+const PROMO_TAG = CERAMIC_SPECIAL.tag;
 const DEAL = `${PRICE_TXT} System X ceramic coating on the paint (regular ${WAS_TXT}), ${WARRANTY} warranty`;
 
-/** The special runs through the end of the current month. */
-export function endOfMonth(): string {
-  const d = new Date();
-  const last = new Date(d.getFullYear(), d.getMonth() + 1, 0);
-  return last.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
-}
 
 const BTN = "inline-flex items-center justify-center gap-2 font-display text-lg md:text-xl tracking-[0.1em] uppercase px-8 py-4 md:py-5 transition-colors";
 const BTN_PRIMARY = `cta ${BTN} bg-[#E85D04] text-black hover:bg-orange-600`;

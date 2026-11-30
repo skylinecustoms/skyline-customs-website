@@ -4,6 +4,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X, Phone, ChevronDown, Zap } from "lucide-react";
 import { useBooking } from "@/contexts/BookingContext";
 import { trpc } from "@/lib/trpc";
+import { CERAMIC_OFF_TXT, CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT } from "@/lib/ceramicSpecial";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -20,7 +21,7 @@ const navLinks = [
 const serviceLinks: { href: string; label: string; promo?: boolean }[] = [
   { href: "/services/ppf", label: "Full Front PPF" },
   { href: "/full-front-ppf", label: "Full Front PPF Guide" },
-  { href: "/services/ceramic-coating", label: "Ceramic Coating", promo: true },
+  { href: "/services/ceramic-coating", label: "Ceramic Coating" },
   { href: "/ceramic-coating-guide", label: "Ceramic Coating Guide" },
   { href: "/services/window-tinting", label: "Window Tinting" },
   { href: "/ppf-cost", label: "PPF Cost Guide" },
@@ -88,6 +89,12 @@ export default function Navbar({ hidePromoStrip = false }: { hidePromoStrip?: bo
     part.replace(/^a\s+/i, "").replace(/\s+on your whole car$/i, "").replace(/^shot at free\s+/i, "Win ").replace(/free ceramic coating/i, "Free Ceramic").trim();
   const stripParts = stripTagline.split(/\s+\+\s+/).map(condense);
   const stripPrice = activePromo?.price ? `$${Number(activePromo.price).toLocaleString("en-US")}` : "";
+  const promoSpotsLeft = (activePromo?.totalSlots ?? 0) - (activePromo?.slots?.length ?? 0);
+  // The two specials at the top of the Services menu, the same cards the quote form opens with.
+  const menuSpecials = [
+    ...(activePromo?.title && stripPrice && promoSpotsLeft > 0 ? [{ href: "/promo", cta: "nav-special-ppf", title: activePromo.title, line: `${stripPrice}: ${stripTagline}`, badge: `${promoSpotsLeft} spots left` }] : []),
+    { href: "/promo-ceramic", cta: "nav-special-ceramic", title: CERAMIC_SPECIAL.title, line: `${CERAMIC_PRICE_TXT} ${CERAMIC_SPECIAL.brand} ceramic coating, was ${CERAMIC_WAS_TXT}`, badge: `${CERAMIC_OFF_TXT} off` },
+  ];
   const phoneLine1 = [activePromo?.title, stripPrice, stripParts[2]].filter(Boolean).join(" · ");
   const phoneLine2 = `${stripParts.slice(0, 2).join(" + ")} · Claim my spot →`;
 
@@ -140,16 +147,24 @@ export default function Navbar({ hidePromoStrip = false }: { hidePromoStrip?: bo
                     <span className={`absolute -bottom-1 left-0 h-[2px] bg-brand-orange transition-all duration-300 ${location.startsWith("/services") ? "w-full" : "w-0 group-hover:w-full"}`} />
                   </button>
                   {servicesOpen && (
-                    <div className="squircle overflow-hidden absolute top-full left-0 mt-2 w-56 bg-[#111] border border-zinc-800 shadow-2xl z-50">
-                      {activePromo && (
+                    <div className="squircle overflow-hidden absolute top-full left-0 mt-2 w-80 bg-[#111] border border-zinc-800 shadow-2xl z-50">
+                      <p className="px-4 pt-3 pb-1 text-[10px] font-bold tracking-[0.3em] uppercase text-[#E85D04]">This month&apos;s specials</p>
+                      {menuSpecials.map((sp) => (
                         <Link
-                          href="/promo"
+                          key={sp.href}
+                          href={sp.href}
+                          data-cta={sp.cta}
                           onClick={() => setServicesOpen(false)}
-                          className="flex items-center gap-2 px-4 py-3 text-sm font-display tracking-wide bg-[#1a0a00] text-[#E85D04] border-b border-zinc-800 hover:bg-[#E85D04] hover:text-black transition-colors"
+                          className="group/sp flex items-start justify-between gap-3 mx-3 mb-2 px-3 py-2.5 border border-[#E85D04]/60 bg-[#1a0a00] hover:bg-[#E85D04] transition-colors"
                         >
-                          <Zap size={14} className="fill-current" /> {promoLabel}: This Month&apos;s Deal
+                          <span className="min-w-0">
+                            <span className="flex items-center gap-1.5 text-xs font-display tracking-widest uppercase text-[#E85D04] group-hover/sp:text-black"><Zap size={12} className="fill-current" /> {sp.title}</span>
+                            <span className="block text-sm text-white group-hover/sp:text-black leading-snug mt-0.5">{sp.line}</span>
+                          </span>
+                          <span className="shrink-0 text-[10px] font-bold tracking-widest uppercase text-black bg-[#E85D04] group-hover/sp:bg-black group-hover/sp:text-[#E85D04] px-1.5 py-0.5 rounded-sm whitespace-nowrap">{sp.badge}</span>
                         </Link>
-                      )}
+                      ))}
+                      <div className="border-b border-zinc-800" />
                       <Link
                         href="/services"
                         onClick={() => setServicesOpen(false)}
@@ -284,11 +299,15 @@ export default function Navbar({ hidePromoStrip = false }: { hidePromoStrip?: bo
                     Services
                   </Link>
                   <div className="pl-4 flex flex-col gap-2 border-l border-zinc-800">
-                    {activePromo && (
-                      <Link href="/promo" onClick={() => setIsOpen(false)} className="font-display text-base tracking-wide text-[#E85D04] flex items-center gap-1.5">
-                        <Zap size={14} className="fill-current" /> {promoLabel}: This Month&apos;s Deal
+                    {menuSpecials.map((sp) => (
+                      <Link key={sp.href} href={sp.href} data-cta={sp.cta} onClick={() => setIsOpen(false)} className="block border border-[#E85D04]/60 bg-[#1a0a00] px-3 py-2.5 mb-1">
+                        <span className="flex items-center justify-between gap-2">
+                          <span className="flex items-center gap-1.5 font-display text-sm tracking-widest uppercase text-[#E85D04]"><Zap size={12} className="fill-current" /> {sp.title}</span>
+                          <span className="text-[10px] font-bold tracking-widest uppercase text-black bg-[#E85D04] px-1.5 py-0.5 rounded-sm whitespace-nowrap">{sp.badge}</span>
+                        </span>
+                        <span className="block text-sm text-zinc-200 leading-snug mt-1">{sp.line}</span>
                       </Link>
-                    )}
+                    ))}
                     {serviceLinks.map((sl) => (
                       <Link
                         key={sl.href}

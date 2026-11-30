@@ -17,6 +17,7 @@ import { quoteAssistantStore } from "@/lib/quoteAssistantStore";
 import { inferredService, leadJourney, track, trackLead, type LeadMethod } from "@/lib/analytics";
 import { isValidPhone, usePartialLead } from "@/lib/partialLead";
 import { useGoogleRating } from "@/lib/reviews";
+import { CERAMIC_DEAL, CERAMIC_OFF_TXT, CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT, endOfMonth } from "@/lib/ceramicSpecial";
 import { QUOTE_MAKES, modelsFor, quoteYears } from "@/lib/vehicles";
 import type { EsUi } from "@/lib/es";
 
@@ -106,6 +107,8 @@ const EN = {
     fine: "Nothing to pay now. A 20% deposit locks your date only after you approve your exact quote, goes toward your total, and is fully refundable at any time.",
     reply: "Reply within the hour", from: (n: number) => `from ${n} Google reviews`, google: "Rated on Google",
     fleet: true, prefilled: "Pre-filled by AI Assistant", thisMonth: "This month:",
+    specials: "This month's specials", orPick: "Or pick a service:", spotsLeft: (n: number) => `${n} spots left`, ends: "ends", off: "off", paintOnly: "paint only",
+    promoNote: (title: string, deal: string) => `I'm interested in the ${title} — ${deal}. Please contact me to claim my spot.`,
 };
 type Text = typeof EN;
 
@@ -123,6 +126,8 @@ function esText(ui: EsUi["form"]): Text {
     fine: ui.finePrint,
     reply: "Respondemos en menos de una hora", from: (n: number) => `en ${n} reseñas de Google`, google: "Calificación en Google",
     fleet: false, prefilled: "", thisMonth: "",
+    specials: "Especiales de este mes", orPick: "O elija un servicio:", spotsLeft: (n: number) => `${n} cupos`, ends: "termina", off: "de descuento", paintOnly: "solo pintura",
+    promoNote: (title: string, deal: string) => `Me interesa el ${title}: ${deal}. Por favor contáctenme para apartar mi cupo.`,
   };
 }
 
@@ -152,9 +157,26 @@ export default function QuoteSteps(props: QuoteStepsProps) {
   // From the URL on /get-a-quote (promo CTAs pass promoTitle); otherwise from props.
   const [urlPromoTitle, setUrlPromoTitle] = useState("");
   const [urlPromoTag, setUrlPromoTag] = useState("");
-  const promoTitle = urlPromoTitle || props.promoTitle || "";
-  const promoTag = urlPromoTag || props.promoTag || "";
-  const { data: activePromo } = trpc.promo.getActive.useQuery(undefined, { enabled: showActivePromo });
+  // The special tapped on the service step (this month's PPF special or the ceramic special).
+  const [pickedPromo, setPickedPromo] = useState<{ title: string; tag: string } | null>(null);
+  const promoTitle = urlPromoTitle || props.promoTitle || pickedPromo?.title || "";
+  const promoTag = urlPromoTag || props.promoTag || pickedPromo?.tag || "";
+  // Every form with a service step shows the specials there; the quote page also names the special in its header.
+  const { data: activePromo } = trpc.promo.getActive.useQuery(undefined, { enabled: showActivePromo || !lockService });
+  const promoSpotsLeft = (activePromo?.totalSlots ?? 0) - (activePromo?.slots?.length ?? 0);
+  const promoPrice = Number(activePromo?.price ?? 0);
+  const promoLive = Boolean(activePromo?.title && promoPrice > 0 && promoSpotsLeft > 0);
+  const promoTagline = (activePromo?.tagline ?? "Full Front PPF + a Free Ceramic Coating on Your Whole Car").replace(/\s*[—-]\s*Spots Are Limited\.?$/i, "").trim();
+  const pickPromo = (kind: "ppf" | "ceramic") => {
+    let next: { title: string; tag: string; service: string; deal: string };
+    if (kind === "ppf" && activePromo?.title) next = { title: activePromo.title, tag: promoTagFor(activePromo.title, activePromo.slug ?? "promo"), service: "PPF", deal: `${promoTagline} for $${promoPrice.toLocaleString("en-US")}` };
+    else next = { title: CERAMIC_SPECIAL.title, tag: CERAMIC_SPECIAL.tag, service: "Ceramic Coating", deal: CERAMIC_DEAL };
+    setPickedPromo({ title: next.title, tag: next.tag });
+    setForm((prev) => ({ ...prev, service: next.service, message: t.promoNote(next.title, next.deal) }));
+    setShowNote(true);
+    track("quote_promo_pick", { form_id: dataForm, promo: next.tag });
+    goTo(2);
+  };
   const { rating, total } = useGoogleRating();
 
   // Name + valid phone typed but never submitted still reaches the CRM (tagged website-partial), with the car for the alert.
@@ -290,7 +312,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
         <div>
           <h2 className={`font-['Bebas_Neue',sans-serif] ${compact ? "text-2xl" : "text-3xl"} text-white tracking-wider`}>{title ?? t.title}</h2>
           {subtitle && <div className="text-zinc-400 text-sm mt-1">{subtitle}</div>}
-          {showActivePromo && !promoTitle && activePromo?.title && (
+          {showActivePromo && !promoTitle && activePromo?.title && step !== 1 && (
             <p className="text-zinc-400 text-xs mt-2">
               {t.thisMonth} <Link href="/promo" data-cta="quote-page-promo" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">{activePromo.title}: {(activePromo.tagline ?? "Full Front PPF + free ceramic coating").replace(/\s*[—-]\s*Spots Are Limited\.?$/i, "")}</Link>
             </p>
@@ -335,13 +357,45 @@ export default function QuoteSteps(props: QuoteStepsProps) {
           <div>
             <h3 className="text-white text-xl font-semibold mb-1">{t.s1}</h3>
             <p className="text-zinc-400 text-sm mb-5">{t.s1sub}</p>
+            {!promoTitle && (
+              <div className="mb-5">
+                <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-2">{t.specials}</p>
+                <div className="grid grid-cols-1 gap-3">
+                  {promoLive && (
+                    <button type="button" data-service="PPF" data-promo={promoTagFor(activePromo!.title!, activePromo!.slug ?? "promo")} onClick={() => pickPromo("ppf")} className="text-left relative border-2 border-[#E85D04] bg-gradient-to-br from-[#1a0f05] to-[#161616] hover:from-[#241508] px-5 py-4 transition-colors">
+                      <span className="absolute -top-px -right-px bg-[#E85D04] text-black text-[10px] font-bold tracking-[0.2em] uppercase px-2.5 py-1">{t.spotsLeft(promoSpotsLeft)}</span>
+                      <span className="flex items-center justify-between gap-3">
+                        <span className="min-w-0">
+                          <span className="block text-[#E85D04] text-xs font-bold tracking-widest uppercase">{activePromo!.title}</span>
+                          <span className="block text-white text-base font-semibold mt-0.5">${promoPrice.toLocaleString("en-US")}: {promoTagline}</span>
+                          <span className="block text-zinc-400 text-xs mt-1">STEK DYNOshield, 12-year warranty{activePromo!.endDate ? ` · ${t.ends} ${activePromo!.endDate}` : ""}</span>
+                        </span>
+                        <ArrowRight className="w-5 h-5 text-[#E85D04] shrink-0" />
+                      </span>
+                    </button>
+                  )}
+                  <button type="button" data-service="Ceramic Coating" data-promo={CERAMIC_SPECIAL.tag} onClick={() => pickPromo("ceramic")} className="text-left relative border-2 border-[#E85D04]/70 bg-gradient-to-br from-[#1a0f05] to-[#161616] hover:from-[#241508] px-5 py-4 transition-colors">
+                    <span className="absolute -top-px -right-px bg-[#E85D04] text-black text-[10px] font-bold tracking-[0.2em] uppercase px-2.5 py-1">{CERAMIC_OFF_TXT} {t.off}</span>
+                    <span className="flex items-center justify-between gap-3">
+                      <span className="min-w-0">
+                        <span className="block text-[#E85D04] text-xs font-bold tracking-widest uppercase">{CERAMIC_SPECIAL.title}</span>
+                        <span className="block text-white text-base font-semibold mt-0.5"><s className="text-zinc-500 font-normal">{CERAMIC_WAS_TXT}</s> {CERAMIC_PRICE_TXT} {CERAMIC_SPECIAL.brand} ceramic coating</span>
+                        <span className="block text-zinc-400 text-xs mt-1">{CERAMIC_SPECIAL.warranty} warranty · {t.paintOnly} · {t.ends} {endOfMonth()}</span>
+                      </span>
+                      <ArrowRight className="w-5 h-5 text-[#E85D04] shrink-0" />
+                    </span>
+                  </button>
+                </div>
+                <p className="text-zinc-500 text-xs mt-4">{t.orPick}</p>
+              </div>
+            )}
             <div className="grid grid-cols-1 gap-3">
               {SERVICE_OPTIONS.map((opt) => (
                 <button
                   type="button"
                   key={opt.value}
                   data-service={opt.value}
-                  onClick={() => { setForm((prev) => ({ ...prev, service: opt.value })); goTo(2); }}
+                  onClick={() => { setForm((prev) => ({ ...prev, service: opt.value, message: pickedPromo ? defaultMessage : prev.message })); setPickedPromo(null); goTo(2); }}
                   className={`text-left flex items-center justify-between gap-3 px-5 ${compact ? "py-3.5 min-h-[52px]" : "py-4 min-h-[56px]"} border transition-colors ${
                     form.service === opt.value ? "border-[#E85D04] bg-[#1a1a1a]" : "border-zinc-700 bg-[#161616] hover:border-[#E85D04]"
                   }`}
@@ -362,7 +416,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
             <div>
               <h3 className="text-white text-xl font-semibold mb-1">{t.s2}</h3>
               <p className="text-zinc-400 text-sm">
-                {t.for} <span className="text-white">{serviceLabel(form.service)}</span>
+                {t.for} <span className="text-white">{serviceLabel(form.service)}</span>{pickedPromo && <span className="text-[#E85D04]"> · {pickedPromo.title}</span>}
                 {!lockService && <>{" "}<button type="button" onClick={() => goTo(1)} className="text-[#E85D04] underline underline-offset-2 decoration-1">{t.change}</button></>}
               </p>
             </div>
