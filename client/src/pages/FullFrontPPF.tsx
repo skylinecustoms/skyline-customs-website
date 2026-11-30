@@ -19,6 +19,7 @@ import { GuideBlockView, renderInline } from "@/components/GuideBlocks";
 import { PPF_PACKAGES } from "@/lib/ppf";
 import { MODEL_PAGES } from "@/lib/modelPages";
 import { CITIES, CITY_ORDER, cityPath, cityServices } from "@/lib/localSeo";
+import { reviewsPlus } from "@shared/live";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const PATH = "/full-front-ppf";
@@ -79,7 +80,7 @@ export default function FullFrontPPF() {
               <a href="tel:+17037754383" className="cta cta-alt border border-zinc-700 hover:border-[#E85D04] text-white font-bold tracking-widest uppercase px-8 py-4 inline-flex items-center gap-2 transition-colors"><Phone className="w-4 h-4" /> (703) 775-4383</a>
             </div>
             <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-8 text-sm text-zinc-400">
-              {["STEK DYNOshield, 12-year warranty", "STEK-certified installers, Chantilly, VA", "160+ five-star Google reviews", "Serving the whole DMV"].map((t) => (
+              {["STEK DYNOshield, 12-year warranty", "STEK-certified installers, Chantilly, VA", `${reviewsPlus()} five-star Google reviews`, "Serving the whole DMV"].map((t) => (
                 <li key={t} className="flex items-center gap-2"><Shield className="w-4 h-4 text-[#E85D04]" />{t}</li>
               ))}
             </ul>

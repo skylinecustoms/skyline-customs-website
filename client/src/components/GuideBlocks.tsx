@@ -7,8 +7,10 @@ import React from "react";
 import { Link } from "wouter";
 import { CheckCircle } from "lucide-react";
 import type { GuideBlock } from "@/lib/fullFrontGuide";
+import { withLiveReviews } from "@shared/live";
 
-export function renderInline(text: string) {
+export function renderInline(raw: string) {
+  const text = withLiveReviews(raw);
   const parts: React.ReactNode[] = [];
   const re = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g;
   let last = 0; let m: RegExpExecArray | null; let k = 0;

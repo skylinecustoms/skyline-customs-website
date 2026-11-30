@@ -10,6 +10,7 @@ import { useEffect, useMemo } from "react";
 import SEO from "@/components/SEO";
 import { trpc } from "@/lib/trpc";
 import type { BlogSection } from "@/lib/blogData";
+import { withLiveReviews } from "@shared/live";
 
 export default function BlogIndex() {
   useEffect(() => {
@@ -126,7 +127,7 @@ export default function BlogIndex() {
                     {post.title}
                   </h2>
                   <p className="text-white/55 text-sm leading-relaxed line-clamp-3">
-                    {post.excerpt}
+                    {withLiveReviews(post.excerpt)}
                   </p>
                   <div className="mt-5 flex items-center gap-2 text-[#e85d04] text-sm font-semibold tracking-wider uppercase" style={{ fontFamily: "'Oswald', sans-serif" }}>
                     Read Article

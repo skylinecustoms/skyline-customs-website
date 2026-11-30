@@ -20,6 +20,7 @@ import type { AudiencePage as AudiencePageData } from "@/lib/audiencePages";
 import { trpc } from "@/lib/trpc";
 import { withJobSlugs } from "@shared/galleryJobs";
 import { responsiveImage } from "@/lib/responsiveImage";
+import { withLiveReviews } from "@shared/live";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const ICONS = [Shield, Zap, Star, Wrench];
@@ -73,7 +74,7 @@ export default function AudiencePage({ data }: { data: AudiencePageData }) {
             <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-3">{data.eyebrow} · {kindLabel}</p>
             <h1 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-7xl lg:text-8xl text-white leading-none mb-6">{data.h1}</h1>
             {data.intro.map((p) => (
-              <p key={p.slice(0, 30)} className="text-zinc-300 text-lg leading-relaxed max-w-3xl mb-4">{p}</p>
+              <p key={p.slice(0, 30)} className="text-zinc-300 text-lg leading-relaxed max-w-3xl mb-4">{withLiveReviews(p)}</p>
             ))}
             <p className="flex items-start gap-2 text-zinc-400 text-sm max-w-3xl mt-2"><MapPin className="w-4 h-4 text-[#E85D04] mt-0.5 shrink-0" />{data.drive}</p>
             <div className="flex flex-wrap gap-3 mt-8">

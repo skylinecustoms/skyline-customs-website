@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { CERTIFICATIONS } from "@/lib/certifications";
+import { reviewsPlus } from "@shared/live";
 
 const SHOP_FRONT = "/images/shop-front-raptor_e24391f2.jpeg";
 const HERO_IMAGE_UNUSED = "/images/hero-bg.webp";
@@ -78,7 +79,7 @@ export default function About() {
               </p>
               <div className="flex gap-8">
                 <div>
-                  <div className="font-display text-4xl text-brand-orange">160+</div>
+                  <div className="font-display text-4xl text-brand-orange">{reviewsPlus()}</div>
                   <div className="font-mono-brand text-xs text-[oklch(0.66_0.008_285)] uppercase tracking-widest">5-Star Reviews</div>
                 </div>
                 <div>

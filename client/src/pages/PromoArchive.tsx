@@ -23,6 +23,7 @@ import SEO from "@/components/SEO";
 import { Link } from "wouter";
 import { Shield, CheckCircle, Star, ChevronDown, ArrowRight, Lock, AlertTriangle } from "lucide-react";
 import { useState } from "react";
+import { reviewsPlus } from "@shared/live";
 
 // ---- Included Service type ---------------------------------------------------
 interface IncludedService {
@@ -254,7 +255,7 @@ export default function PromoArchive({ archivedSlug }: { archivedSlug: string })
                       <Star key={i} className="w-4 h-4 text-[#E85D04] fill-[#E85D04]" />
                     ))}
                   </div>
-                  <span className="text-zinc-400 text-sm">5.0 &middot; 160+ Google Reviews</span>
+                  <span className="text-zinc-400 text-sm">5.0 &middot; {reviewsPlus()} Google Reviews</span>
                 </div>
 
                 {/* Dates */}

@@ -26,6 +26,7 @@ import { trpc } from "@/lib/trpc";
 import { withJobSlugs } from "@shared/galleryJobs";
 import { responsiveImage } from "@/lib/responsiveImage";
 import { cityServiceNote } from "@/lib/localSeoNotes";
+import { reviewTotal, withLiveReviews } from "@shared/live";
 
 const SERVICE_MATCH: Record<ServiceKey, RegExp> = { ppf: /ppf|paint protection/i, ceramic: /ceramic coat/i, tint: /tint/i };
 const FALLBACK_PHOTO = { photoUrl: "/images/ppf_1_c7c64665.webp", alt: "Paint protection film installation on a Corvette C8" };
@@ -134,7 +135,7 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
             "aggregateRating": {
               "@type": "AggregateRating",
               "ratingValue": "5",
-              "reviewCount": "163",
+              "reviewCount": String(reviewTotal()),
               "bestRating": "5",
             },
           },
@@ -278,7 +279,7 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
           <div className="container max-w-4xl">
             <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">{svc.short} in {city.name}</p>
             <h2 className="font-['Bebas_Neue',sans-serif] text-4xl md:text-5xl text-white mb-5">{note.heading.toUpperCase()}</h2>
-            {note.body.split(/\n\n+/).map((para) => <p key={para.slice(0, 40)} className="text-zinc-300 leading-relaxed text-lg mb-4">{para}</p>)}
+            {withLiveReviews(note.body).split(/\n\n+/).map((para) => <p key={para.slice(0, 40)} className="text-zinc-300 leading-relaxed text-lg mb-4">{para}</p>)}
             <p className="text-zinc-400 text-sm mt-5">
               Every {svc.short.toLowerCase()} job is done at our shop, 4215 Walney Rd Suite 1A &amp; B, Chantilly, VA 20151. <Link href={svc.serviceHref} className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">See the full {svc.short.toLowerCase()} page</Link> for packages and process.
             </p>
@@ -323,7 +324,7 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
                   <ChevronDown className={`w-5 h-5 text-[#E85D04] shrink-0 transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
                 </button>
                 {openFaq === i && (
-                  <div className="px-6 pb-5 text-zinc-400 text-sm leading-relaxed">{faq.a}</div>
+                  <div className="px-6 pb-5 text-zinc-400 text-sm leading-relaxed">{withLiveReviews(faq.a)}</div>
                 )}
               </div>
             ))}

@@ -5,11 +5,13 @@
  * stays; with no key or slug set, the site just shows its own content.
  */
 import type { LiveEdits } from "@shared/live";
+import { cachedGoogleCount } from "./googleReviews";
 
 let current: LiveEdits = {};
 let lastJson = "{}";
 
-export const getLiveEdits = () => current;
+/** The portal edits plus the live Google review count, as one object for the server render and the browser. */
+export const getLiveEdits = (): LiveEdits => ({ ...current, reviews: cachedGoogleCount() });
 
 export async function refreshLiveEdits(onChange: () => void) {
   const key = process.env.PORTAL_FEED_KEY || "", slug = process.env.PORTAL_SLUG || "skyline";

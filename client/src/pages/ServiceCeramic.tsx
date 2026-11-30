@@ -26,6 +26,7 @@ import { timeLeftLabel } from "@/pages/JuneSpecial";
 import { useState, useEffect } from "react";
 import { ChevronDown, Droplets, Sparkles, Shield, Sun, Clock, Award, CheckCircle, ArrowRight, Zap } from "lucide-react";
 import { Link } from "wouter";
+import { reviewTotal } from "@shared/live";
 
 const benefits = [
   {
@@ -235,7 +236,7 @@ export default function ServiceCeramic() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "5",
-            "reviewCount": "163",
+            "reviewCount": String(reviewTotal()),
             "bestRating": "5",
             "worstRating": "1"
           }

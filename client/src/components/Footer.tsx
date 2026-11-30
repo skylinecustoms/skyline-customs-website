@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { getLive, hoursLine } from "@shared/live";
+import { getLive, hoursLine, reviewsPlus } from "@shared/live";
 import { Phone, Mail, MapPin, Instagram, Youtube } from "lucide-react";
 import { CITIES, CITY_ORDER, cityPath } from "@/lib/localSeo";
 
@@ -28,7 +28,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-[oklch(0.66_0.01_285)] text-sm leading-relaxed max-w-xs mb-6">
-              Northern Virginia's premier automotive protection specialists. Trusted by 160+ five-star reviewers for full front PPF, ceramic coating, and window tinting.
+              Northern Virginia's premier automotive protection specialists. Trusted by {reviewsPlus()} five-star reviewers for full front PPF, ceramic coating, and window tinting.
             </p>
             <div className="flex gap-4">
               <a

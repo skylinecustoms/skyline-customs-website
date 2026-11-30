@@ -6,6 +6,7 @@
 import fs from "fs";
 import path from "path";
 import { getAllBlogPosts } from "../db";
+import { withLiveReviews } from "../../shared/live";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const PUBLIC_DIR = path.resolve(import.meta.dirname, "public");
@@ -59,7 +60,7 @@ export async function buildRssFeed(): Promise<string> {
       <guid isPermaLink="true">${url}</guid>
       <pubDate>${published.toUTCString()}</pubDate>
       <category>${esc(p.category)}</category>
-      <description>${esc(p.excerpt)}</description>
+      <description>${esc(withLiveReviews(p.excerpt))}</description>
       <enclosure url="${esc(image)}" type="${image.endsWith(".webp") ? "image/webp" : "image/jpeg"}" length="0" />
       <content:encoded><![CDATA[<img src="${image}" alt="${esc(p.heroImageAlt)}" />\n${blocksToHtml(p.content)}]]></content:encoded>
     </item>`;

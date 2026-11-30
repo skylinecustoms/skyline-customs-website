@@ -33,6 +33,7 @@ import { toast } from "sonner";
 import RockChipDemo from "@/components/demos/RockChipDemo";
 import WaterDemo from "@/components/demos/WaterDemo";
 import SmsConsent from "@/components/SmsConsent";
+import { reviewTotal, reviewsPlus, withLiveReviews } from "@shared/live";
 import {
   Shield, Sparkles, Zap, CheckCircle, ArrowRight, Clock,
   Star, Lock, ChevronDown, AlertTriangle, Eye, Wrench, Layers, Mail, Phone, Car, Gift
@@ -744,7 +745,7 @@ export default function JuneSpecial() {
       "brand": { "@type": "Brand", "name": "STEK" },
       "category": "Paint Protection Film",
       "image": ["https://www.skylinecustomshop.com/images/w/2026-corvette-c8-z06-full-front-ppf-ceramic-coating-chantilly-va-960.webp"],
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "163", "bestRating": "5" },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": String(reviewTotal()), "bestRating": "5" },
       "offers": {
         "@type": "Offer",
         "name": `${title}: full front PPF${freeSentence ? ` with free ${freeSentence}` : ""}`,
@@ -861,7 +862,7 @@ export default function JuneSpecial() {
                 </div>
                 <span className="text-zinc-300 text-sm font-semibold">5.0</span>
                 <span className="text-zinc-400 text-sm">&middot;</span>
-                <span className="text-zinc-400 text-sm">160+ Google reviews &middot; 700+ five-star reviews across all platforms</span>
+                <span className="text-zinc-400 text-sm">{reviewsPlus()} Google reviews &middot; 700+ five-star reviews across all platforms</span>
               </div>
 
               {giveaway && (
@@ -1378,7 +1379,7 @@ export default function JuneSpecial() {
               {
                 number: "03",
                 title: "Limited Spots",
-                body: "We only take a set number of cars for each special so every one is done right. This isn't a marketing gimmick — it's how we maintain the standard that earned us 160+ five-star reviews.",
+                body: `We only take a set number of cars for each special so every one is done right. This isn't a marketing gimmick — it's how we maintain the standard that earned us ${reviewsPlus()} five-star reviews.`,
               },
             ].map(({ number, title: t, body }, i) => (
               <div key={i} className="border border-zinc-800 bg-[#0D0D0D] p-6 md:p-8 relative overflow-hidden">

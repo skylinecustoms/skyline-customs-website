@@ -1,5 +1,6 @@
 import "dotenv/config";
 import { startLiveEdits } from "../liveEdits";
+import { startGoogleReviewsRefresh } from "../googleReviews";
 import { clearSsrCache } from "./vite";
 import express from "express";
 import compression from "compression";
@@ -327,6 +328,7 @@ async function startServer() {
     startWeeklyReportScheduler();
     startPartialAlertScheduler();
     startLiveEdits(clearSsrCache);
+    startGoogleReviewsRefresh(clearSsrCache);
     void ensureQualityTags();
   });
 }

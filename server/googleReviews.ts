@@ -126,6 +126,24 @@ export async function getAllGoogleReviews(): Promise<Omit<GoogleReviewSummary, "
   return data;
 }
 
+/** The cached rating and count, without a network call (the live object every page renders with). */
+export const cachedGoogleCount = (): { rating: number; total: number } | null => (cache ? { rating: cache.data.rating, total: cache.data.total } : null);
+
+/** Warms the cache at boot and refreshes it hourly; onChange runs when the rating or count moved, so cached pages re-render. */
+export function startGoogleReviewsRefresh(onChange: () => void) {
+  let last = "";
+  const tick = async () => {
+    try {
+      if (cache && Date.now() - cache.at >= TTL_MS) cache = null;
+      const d = await getAllGoogleReviews();
+      const key = `${d.rating}:${d.total}`;
+      if (key !== last) { last = key; onChange(); }
+    } catch (e) { console.warn(`[google reviews] refresh failed: ${(e as Error).message}`); }
+  };
+  void tick();
+  setInterval(tick, TTL_MS + 5_000).unref();
+}
+
 /** What every page gets: rating, count, and the first SUMMARY_SIZE reviews (carousels, the thank-you review). */
 export async function getGoogleReviews(): Promise<GoogleReviewSummary> {
   const all = await getAllGoogleReviews();

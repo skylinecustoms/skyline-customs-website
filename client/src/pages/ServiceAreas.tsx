@@ -11,6 +11,7 @@ import SEO from "@/components/SEO";
 import { MapPin, Shield, Droplets, Sun, ArrowRight, Phone } from "lucide-react";
 import { CITIES, CITY_ORDER, STATE_NAMES, cityPath, cityServices } from "@/lib/localSeo";
 import { AUDIENCE_PAGES } from "@/lib/audiencePages";
+import { reviewTotal, reviewsPlus } from "@shared/live";
 
 const SERVICE_LINKS = {
   ppf: { label: "Paint Protection Film", icon: Shield },
@@ -58,7 +59,7 @@ export default function ServiceAreas() {
             "aggregateRating": {
               "@type": "AggregateRating",
               "ratingValue": "5",
-              "reviewCount": "163",
+              "reviewCount": String(reviewTotal()),
               "bestRating": "5"
             }
           },
@@ -121,7 +122,7 @@ export default function ServiceAreas() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
               { value: String(CITY_ORDER.length), label: "Cities Served" },
-              { value: "160+", label: "Happy Customers" },
+              { value: reviewsPlus(), label: "Happy Customers" },
               { value: "5.0 ★", label: "Google Rating" },
               { value: "3", label: "Services Offered" },
             ].map((stat) => (

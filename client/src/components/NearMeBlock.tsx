@@ -8,7 +8,7 @@
  * review count, plus a map and a directions link. Drive times come from the
  * city data so they match the city pages.
  */
-import { getLive, hoursLine } from "@shared/live";
+import { getLive, hoursLine, reviewRating, reviewsPlus } from "@shared/live";
 import { Link } from "wouter";
 import { MapPin, Clock, Star, Car, ArrowRight, Phone } from "lucide-react";
 import { CITIES, SERVICES, cityPath, type ServiceKey } from "@/lib/localSeo";
@@ -75,7 +75,7 @@ export default function NearMeBlock({ service }: { service: ServiceKey }) {
               </div>
               <div className="bg-[#0D0D0D] p-5">
                 <dt className="flex items-center gap-2 text-[#E85D04] text-xs font-bold tracking-widest uppercase mb-2"><Star className="w-4 h-4" /> Reviews</dt>
-                <dd className="text-white text-sm leading-relaxed">5.0 stars, 160+ Google reviews<br /><Link href="/reviews" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Read them</Link></dd>
+                <dd className="text-white text-sm leading-relaxed">{reviewRating().toFixed(1)} stars, {reviewsPlus()} Google reviews<br /><Link href="/reviews" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Read them</Link></dd>
               </div>
             </dl>
 

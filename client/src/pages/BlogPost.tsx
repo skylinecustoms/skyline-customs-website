@@ -12,6 +12,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import AuthorBox from "@/components/AuthorBox";
 import { getBlogPost, blogPosts as staticPosts, type BlogSection, type BlogTable, type BlogCta, type BlogImage } from "@/lib/blogData";
 import { trpc } from "@/lib/trpc";
+import { withLiveReviews } from "@shared/live";
 
 /** Render inline [text](/path) links and **bold** inside blog text. Everything else stays plain text. */
 /** "September 19, 2026" -> "2026-09-19" for schema.org dates; leaves other formats untouched. */
@@ -20,7 +21,8 @@ const isoDate = (d: string) => {
   return isNaN(t.getTime()) ? d : t.toISOString().slice(0, 10);
 };
 
-function renderInline(text: string) {
+function renderInline(raw: string) {
+  const text = withLiveReviews(raw);
   const parts: React.ReactNode[] = [];
   const re = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g;
   let last = 0; let m: RegExpExecArray | null; let k = 0;

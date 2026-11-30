@@ -7,12 +7,28 @@
  */
 export type Day = "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday" | "Saturday" | "Sunday";
 export interface Hours { days: Day[]; opens: string; closes: string; other?: { days: Day[]; opens: string; closes: string }[] }
-export interface LiveEdits { special?: { text: string; until: string } | null; hours?: Hours | null; closures?: { from: string; to: string; note: string }[]; updatedAt?: string }
+export interface LiveEdits {
+  special?: { text: string; until: string } | null; hours?: Hours | null; closures?: { from: string; to: string; note: string }[]; updatedAt?: string;
+  /** The shop's Google rating and review count, from the Places API (server/googleReviews.ts), so page copy and schema never go stale. */
+  reviews?: { rating: number; total: number } | null;
+}
 
 const TZ = "America/New_York";
 let live: LiveEdits = {};
 export function applyLive(next: LiveEdits | null | undefined) { live = next || {}; }
 export const getLive = (): LiveEdits => live;
+
+/** Last known count when the Places API has not answered yet (updated by hand when the site is checked against the profile). */
+export const REVIEWS_FALLBACK = { rating: 5, total: 163 };
+export const reviewTotal = () => live.reviews?.total || REVIEWS_FALLBACK.total;
+export const reviewRating = () => live.reviews?.rating || REVIEWS_FALLBACK.rating;
+/** "160+" style count for prose: the live total rounded down to the ten. */
+export const reviewsPlus = () => `${Math.floor(reviewTotal() / 10) * 10}+`;
+/**
+ * Copy written with a review count in it ("140+ five-star Google reviews", "160+ drivers") is brought up to
+ * the live count at render time, so guides, city notes, blog posts and descriptions keep pace with Google.
+ */
+export const withLiveReviews = (text: string) => text.replace(/\b1\d0\+(?=\s(?:five-star|Google|review|driver|happy))/gi, reviewsPlus());
 
 const shopDate = (at = new Date()) => at.toLocaleDateString("en-CA", { timeZone: TZ });
 export const activeSpecial = (at = new Date()) => (live.special?.text && (!live.special.until || live.special.until >= shopDate(at)) ? live.special : null);

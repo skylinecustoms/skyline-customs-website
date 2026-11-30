@@ -22,6 +22,7 @@ import { ChevronDown, Thermometer, Eye, Shield, Sun, Lock, Zap, CheckCircle, Arr
 import { Link } from "wouter";
 import TintShadeDemo from "@/components/demos/TintShadeDemo";
 import HeatDemo from "@/components/demos/HeatDemo";
+import { reviewTotal } from "@shared/live";
 
 const benefits = [
   {
@@ -195,7 +196,7 @@ export default function ServiceTint() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "5",
-            "reviewCount": "163",
+            "reviewCount": String(reviewTotal()),
             "bestRating": "5",
             "worstRating": "1"
           }

@@ -15,6 +15,7 @@ import CompareLinks from "@/components/CompareLinks";
 import VehicleLinks from "@/components/VehicleLinks";
 import { SUPPLIERS, VEHICLE_MAKES } from "@shared/brands";
 import { responsiveImage, variantUrl } from "@/lib/responsiveImage";
+import { withLiveReviews } from "@shared/live";
 const VideoSection = lazy(() => import("@/components/VideoSection"));
 // Below the fold: the form (and its year/make/model lists) loads in its own chunk, not the main bundle.
 const QuoteSection = lazy(() => import("@/components/QuoteSection"));
@@ -267,7 +268,7 @@ function LatestFromBlog() {
               <div className="p-5">
                 <p className="text-[oklch(0.60_0.008_285)] text-xs tracking-wide uppercase mb-2">{post.date} · {post.readTime}</p>
                 <h3 className="text-white font-semibold leading-snug mb-2 group-hover:text-brand-orange transition-colors">{post.title}</h3>
-                <p className="text-[oklch(0.66_0.01_285)] text-sm leading-relaxed line-clamp-3">{post.excerpt}</p>
+                <p className="text-[oklch(0.66_0.01_285)] text-sm leading-relaxed line-clamp-3">{withLiveReviews(post.excerpt)}</p>
               </div>
             </Link>
           ))}

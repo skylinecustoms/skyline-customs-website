@@ -24,6 +24,7 @@ import { FULL_FRONT_GUIDE } from "../../client/src/lib/fullFrontGuide";
 import { EXOTIC_CERAMIC } from "../../client/src/lib/exoticCeramic";
 import { CERAMIC_GUIDE } from "../../client/src/lib/ceramicGuide";
 import { SEO_DESCRIPTIONS, SEO_TITLES, fitDescription, fitTitle } from "../../shared/seoFit";
+import { withLiveReviews } from "../../shared/live";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const SITE_NAME = "Skyline Customs";
@@ -577,7 +578,7 @@ export const STATIC_META: Record<string, PageMeta> = {
 export async function resolveMetaForPath(urlPath: string): Promise<PageMeta> {
   const meta = await resolveRawMeta(urlPath);
   const path = meta.canonical.replace(BASE_URL, "");
-  return { ...meta, title: fitTitle(SEO_TITLES[path] ?? meta.title), description: fitDescription(SEO_DESCRIPTIONS[path] ?? meta.description) };
+  return { ...meta, title: withLiveReviews(fitTitle(SEO_TITLES[path] ?? meta.title)), description: withLiveReviews(fitDescription(SEO_DESCRIPTIONS[path] ?? meta.description)) };
 }
 
 async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
