@@ -23,6 +23,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ExitPrompt from "@/components/ExitPrompt";
 import QuoteSection from "@/components/QuoteSection";
 import LeadPulse from "@/components/LeadPulse";
+import StickyContactBar from "@/components/StickyContactBar";
 import { promoTagFor } from "@/components/PromoQuoteForm";
 import { timeLeftLabel } from "@/pages/JuneSpecial";
 import Testimonials from "@/components/Testimonials";
@@ -188,15 +189,15 @@ export default function ServicePPF() {
                   <Link href="/promo" data-cta="ppf-hero-special" className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-all duration-200 hover:scale-105 inline-flex items-center gap-2">
                     SEE THE {promoPriceTxt} SPECIAL <ArrowRight className="w-4 h-4" />
                   </Link>
-                  <Link href="/get-a-quote?service=ppf" className="cta cta-alt border border-zinc-600 hover:border-[#E85D04] text-zinc-300 hover:text-white font-bold tracking-widest uppercase px-8 py-4 transition-all inline-flex items-center gap-2">
-                    GET A PPF QUOTE
-                  </Link>
+                  <a href="#get-quote" data-cta="ppf-hero-quote" className="cta cta-alt border border-zinc-600 hover:border-[#E85D04] text-zinc-300 hover:text-white font-bold tracking-widest uppercase px-8 py-4 transition-all inline-flex items-center gap-2">
+                    GET MY EXACT PRICE
+                  </a>
                 </>
               ) : (
                 <>
-                  <Link href="/get-a-quote?service=ppf" id="ppf-hero-cta" className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-all duration-200 hover:scale-105 inline-flex items-center gap-2">
-                    GET A PPF QUOTE <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  <a href="#get-quote" id="ppf-hero-cta" data-cta="ppf-hero-quote" className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-all duration-200 hover:scale-105 inline-flex items-center gap-2">
+                    GET MY EXACT PRICE <ArrowRight className="w-4 h-4" />
+                  </a>
                   <a href="#packages" className="text-zinc-300 hover:text-white font-bold tracking-widest uppercase px-4 py-4 inline-flex items-center gap-2">
                     SEE PACKAGES <ChevronDown className="w-4 h-4" />
                   </a>
@@ -341,6 +342,9 @@ export default function ServicePPF() {
         </div>
       </section>
 
+      {/* Quote form right after the packages and the pricing explainer (the shared three-step form, PPF picked) */}
+      <QuoteSection heading="GET YOUR EXACT PPF PRICE" text="Send the year, make, and model. We reply with the exact price for your car, usually within the hour, and the first open date in the bay." dataForm="quote-service" presetService="PPF" eyebrow="PPF quote" />
+
       {/* STEK DYNOshield */}
       <section className="py-24 bg-[#111]">
         <div className="container max-w-6xl">
@@ -461,9 +465,6 @@ export default function ServicePPF() {
 
       <Testimonials title="WHAT PPF CUSTOMERS SAY" />
 
-      {/* Quote form right on the page (the shared three-step form, PPF picked) */}
-      <QuoteSection heading="PROTECT IT BEFORE THE FIRST CHIP" text="Send us the year, make, and model. We reply with exact pricing, usually within the hour, and book you into the bay." dataForm="quote-service" presetService="PPF" eyebrow="PPF quote" />
-
       <LocalBanner localHref="/service-areas" serviceName="PPF" />
 
       {/* Tesla owners */}
@@ -506,6 +507,8 @@ export default function ServicePPF() {
       <Footer />
       {promoLive && <ExitPrompt promoTitle={promo!.title ?? ""} promoTag={promoTagFor(promo!.title ?? "", promo!.slug ?? "promo")} />}
 
+      {!promoLive && <StickyContactBar quoteHref="#get-quote" quoteLabel="EXACT PRICE" service="ppf" title="Full front PPF, STEK DYNOshield, 12-year warranty" note="Free quote, usually within the hour" hideWhenVisibleId="ppf-hero-cta" cta="ppf" />}
+
       {/* The special's button stays on screen while reading, on every screen size; it steps aside while the hero button is in view */}
       {promoLive && (
         <>
@@ -515,7 +518,7 @@ export default function ServicePPF() {
                 <p className="text-[11px] md:text-sm font-bold truncate"><span className="text-white">{promoPriceTxt}</span><span className="text-zinc-400"> · </span><span className="text-[#E85D04]">{promo!.title}</span></p>
                 <p className="text-zinc-400 text-[11px] md:text-xs mt-0.5 truncate">{promoRemaining} spots left{promo!.endDate && timeLeftLabel(promo!.endDate) ? ` · ${timeLeftLabel(promo!.endDate)}` : ""}<span className="hidden md:inline"> · STEK DYNOshield, 12-year warranty</span></p>
               </div>
-              <a href="tel:+17037754383" className="hidden md:inline-flex items-center gap-2 text-zinc-300 hover:text-white text-sm font-semibold whitespace-nowrap">(703) 775-4383</a>
+              <a href="tel:+17037754383" data-cta="ppf-sticky-call" aria-label="Call (703) 775-4383" className="inline-flex items-center gap-2 border border-zinc-700 hover:border-[#E85D04] text-white text-sm font-semibold px-3 md:px-4 py-3 whitespace-nowrap transition-colors"><Phone className="w-4 h-4 text-[#E85D04]" /><span className="hidden md:inline">(703) 775-4383</span></a>
               <Link href="/promo" data-cta="ppf-sticky" tabIndex={heroCtaVisible ? -1 : 0} className="cta shrink-0 bg-[#E85D04] text-black font-['Bebas_Neue',sans-serif] text-base md:text-xl tracking-widest px-4 md:px-8 py-3 hover:bg-orange-600 transition-colors whitespace-nowrap">CLAIM <span className="hidden md:inline">MY </span>SPOT</Link>
             </div>
           </div>

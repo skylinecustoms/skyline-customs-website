@@ -9,6 +9,7 @@ import OneIdea from "@/components/OneIdea";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QuoteSection from "@/components/QuoteSection";
+import StickyContactBar from "@/components/StickyContactBar";
 import ServiceCityLinks from "@/components/ServiceCityLinks";
 import CompareLinks from "@/components/CompareLinks";
 import NearMeBlock from "@/components/NearMeBlock";
@@ -245,7 +246,7 @@ export default function ServiceTint() {
               Premium ceramic window film engineered for heat rejection, UV protection, and interior defense. Not just shade — performance.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link
+              <Link id="tint-hero-cta"
                 href="/get-a-quote?service=tint"
                 className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-all duration-200 hover:scale-105 inline-flex items-center gap-2"
               >
@@ -459,6 +460,7 @@ export default function ServiceTint() {
       <ServiceCityLinks service="tint" />
       </main>
       <Footer />
+      <StickyContactBar quoteHref="#get-quote" quoteLabel="TINT QUOTE" service="tint" title="GeoShield ceramic tint, Virginia-legal, lifetime warranty" note="2 to 4 hour install in Chantilly, free quote within the hour" hideWhenVisibleId="tint-hero-cta" cta="tint" />
     </div>
   );
 }

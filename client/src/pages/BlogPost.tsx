@@ -6,6 +6,7 @@ import { useParams, Link } from "wouter";
 import React, { useEffect, useMemo } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import StickyContactBar from "@/components/StickyContactBar";
 import SEO, { absoluteUrl } from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import AuthorBox from "@/components/AuthorBox";
@@ -475,6 +476,7 @@ export default function BlogPost() {
 
       </main>
       <Footer />
+      <StickyContactBar quoteHref={post.category === "Window Tinting" ? "/get-a-quote?service=tint" : post.category === "Ceramic Coating" ? "/get-a-quote?service=ceramic" : "/get-a-quote?service=ppf"} service={post.category === "Window Tinting" ? "tint" : post.category === "Ceramic Coating" ? "ceramic" : "ppf"} title="Skyline Customs, Chantilly, VA" note="Free quote, usually within the hour" cta="blog" />
     </div>
   );
 }

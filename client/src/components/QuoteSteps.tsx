@@ -15,7 +15,7 @@ import WhatHappensNext from "@/components/WhatHappensNext";
 import SmsConsent from "@/components/SmsConsent";
 import { quoteAssistantStore } from "@/lib/quoteAssistantStore";
 import { inferredService, leadJourney, track, trackLead, type LeadMethod } from "@/lib/analytics";
-import { usePartialLead } from "@/lib/partialLead";
+import { isValidPhone, usePartialLead } from "@/lib/partialLead";
 import { useGoogleRating } from "@/lib/reviews";
 import { QUOTE_MAKES, modelsFor, quoteYears } from "@/lib/vehicles";
 import type { EsUi } from "@/lib/es";
@@ -99,7 +99,8 @@ const EN = {
     s2: "What are you driving?", for: "For:", change: "change", year: "Year", make: "Make", model: "Model",
     note: "Anything else? (optional)", addNote: "+ Add a note (optional)", notePh: "New car, how you drive, where you park...",
     next: "NEXT", back: "Back", needCar: "Add the year, make and model so we can price it.",
-    s3: "Where should we send your quote?", first: "First name", last: "Last name", phone: "Mobile number", email: "Email",
+    s2contact: "Where should we text the price?", needContact: "Add your first name and mobile number so we can text you the price.",
+    s3: "Last step: where should we email a copy?", first: "First name", last: "Last name", phone: "Mobile number", email: "Email",
     submit: "GET MY FREE QUOTE", sending: "SENDING...", tos: "Please agree to the Terms of Service before submitting.",
     error: "Something went wrong. Please call us at (703) 775-4383 or try again.",
     fine: "Nothing to pay now. A 20% deposit locks your date only after you approve your exact quote, goes toward your total, and is fully refundable at any time.",
@@ -115,7 +116,8 @@ function esText(ui: EsUi["form"]): Text {
     s2: "¿Qué vehículo tiene?", for: "Para:", change: "cambiar", year: ui.year, make: ui.make, model: ui.model,
     note: `${ui.message} (opcional)`, addNote: "+ Agregar un comentario (opcional)", notePh: "Carro nuevo, cómo maneja, dónde se estaciona...",
     next: "SIGUIENTE", back: "Atrás", needCar: "Escriba el año, la marca y el modelo para darle el precio.",
-    s3: "¿A dónde le enviamos su cotización?", first: ui.firstName, last: ui.lastName, phone: "Celular", email: ui.email,
+    s2contact: "¿A qué número le enviamos el precio?", needContact: "Escriba su nombre y su celular para enviarle el precio por mensaje.",
+    s3: "Último paso: ¿a qué correo le enviamos una copia?", first: ui.firstName, last: ui.lastName, phone: "Celular", email: ui.email,
     submit: ui.submit, sending: ui.sending, tos: ui.error,
     error: "Algo salió mal. Llámenos al (703) 775-4383 o intente de nuevo.",
     fine: ui.finePrint,
@@ -387,6 +389,19 @@ export default function QuoteSteps(props: QuoteStepsProps) {
               <input id={`${uid}-model`} name="model" type="text" required list={`${uid}-models`} value={form.model} onChange={set("model")} className={inputClass} placeholder={modelsFor(form.make)[0] ? `e.g. ${modelsFor(form.make)[0]}` : "Model Y"} autoComplete="off" autoCapitalize="words" />
               <datalist id={`${uid}-models`}>{modelsFor(form.make).map((m) => <option key={m} value={m} />)}</datalist>
             </div>
+            <div className="border-t border-zinc-800 pt-4">
+              <p className="text-white text-sm font-semibold mb-3">{t.s2contact}</p>
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className={labelClass} htmlFor={`${uid}-first`}>{t.first}</label>
+                  <input id={`${uid}-first`} name="given-name" type="text" required value={form.firstName} onChange={set("firstName")} className={inputClass} placeholder={lang === "es" ? "Juan" : "John"} autoComplete="given-name" />
+                </div>
+                <div>
+                  <label className={labelClass} htmlFor={`${uid}-phone`}>{t.phone}</label>
+                  <input id={`${uid}-phone`} name="tel" inputMode="tel" type="tel" required value={form.phone} onChange={set("phone")} className={inputClass} placeholder="(703) 000-0000" autoComplete="tel" />
+                </div>
+              </div>
+            </div>
             {showNote || form.message ? (
               <div>
                 <label className={labelClass} htmlFor={`${uid}-note`}>{t.note}</label>
@@ -400,7 +415,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
               <button
                 type="button"
                 data-action="next"
-                onClick={() => (form.year && form.make.trim() && form.model.trim() ? goTo(3) : setErrorMsg(t.needCar))}
+                onClick={() => (!(form.year && form.make.trim() && form.model.trim()) ? setErrorMsg(t.needCar) : !(form.firstName.trim().length >= 2 && isValidPhone(form.phone)) ? setErrorMsg(t.needContact) : goTo(3))}
                 className={ctaClass}
               >
                 {t.next} <ArrowRight size={18} />
@@ -414,21 +429,11 @@ export default function QuoteSteps(props: QuoteStepsProps) {
           <div className="space-y-5">
             <div>
               <h3 className="text-white text-xl font-semibold mb-1">{t.s3}</h3>
-              <p className="text-zinc-400 text-sm">{[form.year, form.make, form.model].filter(Boolean).join(" ")} · {serviceLabel(form.service)}</p>
-            </div>
-            <div className="grid grid-cols-2 gap-3">
-              <div>
-                <label className={labelClass} htmlFor={`${uid}-first`}>{t.first}</label>
-                <input id={`${uid}-first`} name="given-name" type="text" required value={form.firstName} onChange={set("firstName")} className={inputClass} placeholder={lang === "es" ? "Juan" : "John"} autoComplete="given-name" />
-              </div>
-              <div>
-                <label className={labelClass} htmlFor={`${uid}-last`}>{t.last}</label>
-                <input id={`${uid}-last`} name="family-name" type="text" required value={form.lastName} onChange={set("lastName")} className={inputClass} placeholder={lang === "es" ? "Pérez" : "Smith"} autoComplete="family-name" />
-              </div>
+              <p className="text-zinc-400 text-sm">{[form.year, form.make, form.model].filter(Boolean).join(" ")} · {serviceLabel(form.service)} · {form.firstName.trim()}, {form.phone.trim()} <button type="button" onClick={() => goTo(2)} className="text-[#E85D04] underline underline-offset-2 decoration-1">{t.change}</button></p>
             </div>
             <div>
-              <label className={labelClass} htmlFor={`${uid}-phone`}>{t.phone}</label>
-              <input id={`${uid}-phone`} name="tel" inputMode="tel" type="tel" required value={form.phone} onChange={set("phone")} className={inputClass} placeholder="(703) 000-0000" autoComplete="tel" />
+              <label className={labelClass} htmlFor={`${uid}-last`}>{t.last}</label>
+              <input id={`${uid}-last`} name="family-name" type="text" required value={form.lastName} onChange={set("lastName")} className={inputClass} placeholder={lang === "es" ? "Pérez" : "Smith"} autoComplete="family-name" />
             </div>
             <div>
               <label className={labelClass} htmlFor={`${uid}-email`}>{t.email}</label>

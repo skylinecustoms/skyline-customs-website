@@ -24,13 +24,18 @@ export default function TextUsButton() {
   const [path] = useLocation();
   const [lift, setLift] = useState(false);
   const [hidden, setHidden] = useState(false);
+  const [covered, setCovered] = useState(false);
 
   // Check for a sticky bar after each route change (the bars mount with their page).
   useEffect(() => {
     setHidden(/^\/(get-a-quote|contact|thank-you|admin)/.test(path));
     const check = () => {
       const bar = document.querySelector<HTMLElement>("[data-sticky-bar]");
-      setLift(!!bar && getComputedStyle(bar).transform !== "matrix(1, 0, 0, 1, 0, 0)" ? false : !!bar);
+      // A bar that has slid away sits below the viewport (Tailwind moves it with `translate`, not `transform`).
+      const onScreen = !!bar && bar.getBoundingClientRect().top < window.innerHeight - 8;
+      setLift(onScreen);
+      // A contact bar carries its own Text button; two of them would overlap.
+      setCovered(onScreen && !!bar?.hasAttribute("data-sticky-contact"));
     };
     check();
     const t1 = setTimeout(check, 600);
@@ -40,7 +45,7 @@ export default function TextUsButton() {
     return () => { clearTimeout(t1); clearTimeout(t2); window.removeEventListener("scroll", onScroll); };
   }, [path]);
 
-  if (hidden) return null;
+  if (hidden || covered) return null;
   const es = path.startsWith("/es");
   return (
     <a
