@@ -11,6 +11,7 @@ import Footer from "@/components/Footer";
 import QuoteSection from "@/components/QuoteSection";
 import StickyContactBar from "@/components/StickyContactBar";
 import TintPromoBanner from "@/components/TintPromoBanner";
+import TintChartMagnet from "@/components/TintChartMagnet";
 import ExitPrompt from "@/components/ExitPrompt";
 import { TINT_OFF_TXT, TINT_SPECIAL, tintPriceTxt } from "@/lib/tintSpecial";
 import ServiceCityLinks from "@/components/ServiceCityLinks";
@@ -459,6 +460,11 @@ export default function ServiceTint() {
             <Link href="/blog/virginia-window-tint-laws-2026" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Legal Tint in VA: the 2026 Virginia window tint laws</Link>.
           </p>
         </div>
+      </section>
+
+      {/* The legal chart by text: the question every tint customer asks first */}
+      <section className="py-12 bg-[#0A0A0A] border-t border-zinc-900">
+        <div className="container max-w-3xl"><TintChartMagnet /></div>
       </section>
 
       {/* Quote form right on the page (the shared three-step form, tint picked) */}

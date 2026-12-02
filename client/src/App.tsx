@@ -85,6 +85,8 @@ const CeramicGuide = lazy(() => import("./pages/CeramicGuide"));
 const ExoticCeramic = lazy(() => import("./pages/ExoticCeramic"));
 const CeramicPromo = lazy(() => import("./pages/CeramicPromo"));
 const TintPromo = lazy(() => import("./pages/TintPromo"));
+const GiftCertificates = lazy(() => import("./pages/GiftCertificates"));
+const Financing = lazy(() => import("./pages/Financing"));
 const ComparisonPageLazy = lazy(() => import("./components/ComparisonPage"));
 const VehiclePPFPageLazy = lazy(() => import("./components/VehiclePPFPage"));
 
@@ -127,6 +129,8 @@ function Router() {
       <Route path={"/exotic-car-ceramic-coating"} component={ExoticCeramic} />
       <Route path={"/promo-ceramic"} component={CeramicPromo} />
       <Route path={"/promo-tint"} component={TintPromo} />
+      <Route path={"/gift-certificates"} component={GiftCertificates} />
+      <Route path={"/financing"} component={Financing} />
       <Route path={"/es"}><Redirect to="/es/ppf" /></Route>
       <Route path={"/bmw-ppf"} component={BmwPPF} />
       <Route path={"/porsche-ppf"} component={PorschePPF} />

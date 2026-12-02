@@ -552,7 +552,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
               <button type="button" onClick={() => goTo(2)} className="mt-3 text-zinc-400 hover:text-white text-sm flex items-center gap-1"><ArrowLeft size={14} /> {t.back}</button>
             </div>
             <SmsConsent lang={lang} className="mt-3" />
-            <p className="text-center text-zinc-400 text-xs leading-relaxed">{footnote ?? t.fine}</p>
+            <p className="text-center text-zinc-400 text-xs leading-relaxed">{footnote ?? t.fine}{lang !== "es" && <> <Link href="/financing" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2 whitespace-nowrap">How paying over time works</Link></>}</p>
           </div>
         )}
       </form>

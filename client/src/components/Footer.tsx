@@ -80,6 +80,8 @@ export default function Footer() {
                 { label: "PPF for SUVs", href: "/suv-ppf" },
                 { label: "Military & Dealer Delivery PPF", href: "/service-areas#bases" },
                 { label: "Fleet & Dealership PPF", href: "/fleet-ppf" },
+                { label: "Gift Certificates", href: "/gift-certificates" },
+                { label: "Pay Over Time", href: "/financing" },
                 { label: "En español", href: "/es/ppf" },
                 { label: "All Services", href: "/services" },
                 { label: "Videos", href: "/videos" },

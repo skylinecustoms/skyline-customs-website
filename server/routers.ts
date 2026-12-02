@@ -430,7 +430,7 @@ Guidelines:
           // Optional promo tag — set when visitor arrives from a promo CTA
           promoTag: z.string().max(80).optional(),
           // Which form on the site sent this: sets the CRM source and tags.
-          formId: z.enum(["quote", "contact", "promo", "fleet"]).optional(),
+          formId: z.enum(["quote", "contact", "promo", "fleet", "gift"]).optional(),
           // Fleet form only: the business, how many vehicles, what kinds.
           company: z.string().max(120).optional(),
           fleetSize: z.string().max(40).optional(),
@@ -462,10 +462,10 @@ Guidelines:
 
         // Source and tags per form, so CRM workflows can tell them apart. Every one carries the notify tag.
         const form = input.formId ?? (input.promoTag ? "promo" : "contact");
-        const source = form === "quote" ? "Website Quote Form" : form === "promo" ? `Website Promo Form${input.promoTag ? ` — ${input.promoTag}` : ""}` : form === "fleet" ? "Website Fleet Form" : "Website Contact Form";
+        const source = form === "quote" ? "Website Quote Form" : form === "promo" ? `Website Promo Form${input.promoTag ? ` — ${input.promoTag}` : ""}` : form === "fleet" ? "Website Fleet Form" : form === "gift" ? "Website Gift Certificate Form" : "Website Contact Form";
         // Promo submissions carry a prefilled note that names the free ceramic coating, so only the button counts there.
         const svcTags = serviceTagsFor(input.service, input.promoTag ? "" : input.message);
-        const ghlTags = [GHL_NOTIFY_TAG, `website-${form}`, ...(form === "fleet" ? ["fleet-lead"] : []), ...svcTags.tags, ...(input.promoTag ? [input.promoTag] : []), ...(input.language === "es" ? ["spanish-speaker"] : []), ...(fromGoogleAds(input.journey) ? [GOOGLE_ADS_TAG] : [])];
+        const ghlTags = [GHL_NOTIFY_TAG, `website-${form}`, ...(form === "fleet" ? ["fleet-lead"] : []), ...(form === "gift" ? ["gift-lead"] : []), ...svcTags.tags, ...(input.promoTag ? [input.promoTag] : []), ...(input.language === "es" ? ["spanish-speaker"] : []), ...(fromGoogleAds(input.journey) ? [GOOGLE_ADS_TAG] : [])];
 
         const contactPayload: Record<string, unknown> = {
           firstName: input.firstName,
@@ -513,7 +513,7 @@ Guidelines:
           ? `\nCame from: ${escapeHtml(input.journey.utm?.utm_source ? `${input.journey.utm.utm_source}${input.journey.utm.utm_medium ? ` / ${input.journey.utm.utm_medium}` : ""}` : input.journey.referrer ? input.journey.referrer.replace(/^https?:\/\/(www\.)?/, "").split("/")[0] : "direct")} · landed on ${escapeHtml(input.journey.landing)} · ${input.journey.steps.length} page${input.journey.steps.length === 1 ? "" : "s"}`
           : "";
         const telegram = await notifyOwners(
-          `<b>${fromGoogleAds(input.journey) ? "🔎 GOOGLE AD · " : ""}${form === "fleet" ? "🚚 FLEET lead" : "🚗 New website lead"} (${escapeHtml(source)})</b>\n` +
+          `<b>${fromGoogleAds(input.journey) ? "🔎 GOOGLE AD · " : ""}${form === "fleet" ? "🚚 FLEET lead" : form === "gift" ? "🎁 GIFT CERTIFICATE request" : "🚗 New website lead"} (${escapeHtml(source)})</b>\n` +
           `<b>${escapeHtml(input.firstName)} ${escapeHtml(input.lastName)}</b>` +
           (contactPhone ? `\n📞 ${escapeHtml(contactPhone)}` : "") +
           `\n✉️ ${escapeHtml(input.email)}` +
@@ -539,7 +539,7 @@ Guidelines:
           const vehicle = form === "fleet" ? plain(input.company, 40) : plain([input.year, input.make, input.model].filter(Boolean).join(" "), 40);
           const serviceLabel = /ppf|film/i.test(input.service ?? "") ? "full front PPF" : /tint/i.test(input.service ?? "") ? "window tint" : /ceramic|coat/i.test(input.service ?? "") ? "ceramic coating" : "";
           const promoName = plain(input.promoTag?.replace(/-promo$/, "").replace(/-/g, " "), 40).replace(/\b\w/g, (c) => c.toUpperCase());
-          const what = form === "fleet" ? `a fleet PPF quote${vehicle ? ` for ${vehicle}` : ""}` : `${promoName ? `the ${promoName}` : serviceLabel ? `a ${serviceLabel} quote` : "a quote"}${vehicle ? ` on your ${vehicle}` : ""}`;
+          const what = form === "gift" ? "a gift certificate" : form === "fleet" ? `a fleet PPF quote${vehicle ? ` for ${vehicle}` : ""}` : `${promoName ? `the ${promoName}` : serviceLabel ? `a ${serviceLabel} quote` : "a quote"}${vehicle ? ` on your ${vehicle}` : ""}`;
           const smsBody = input.language === "es"
             ? `Hola ${firstName}, somos Skyline Customs en Chantilly. Recibimos su solicitud de ${promoName ? `la ${promoName}` : serviceLabel ? `cotización de ${serviceLabel === "full front PPF" ? "PPF frontal completo" : serviceLabel === "window tint" ? "polarizado" : "recubrimiento cerámico"}` : "cotización"}${vehicle ? ` para su ${vehicle}` : ""}. Le respondemos por aquí con el precio exacto y las fechas disponibles. Responda STOP para cancelar.`
             : `Hi ${firstName}, this is Skyline Customs in Chantilly. We got your request for ${what}. We'll text you back here with the exact price and open dates. Reply to this message with any questions. Reply STOP to unsubscribe.`;
@@ -614,6 +614,49 @@ Guidelines:
      * even if they never press the button. The full submit later upgrades the
      * same contact and removes the partial tag.
      */
+    /**
+     * "Text me the legal tint chart" (TintChartMagnet): a phone number in, the Virginia tint-by-window
+     * chart out by MMS through GHL. The caller becomes a contact tagged website-tint-chart + tint lead,
+     * and the owners get a Telegram line, so the follow-up is a text away.
+     */
+    textTintChart: publicProcedure
+      .input(z.object({ phone: z.string().min(10).max(20), firstName: z.string().max(60).optional(), page: z.string().max(300).optional() }))
+      .mutation(async ({ input, ctx }) => {
+        if (tooMany(ctx.req, "chart", 5)) throw TOO_MANY();
+        const firstName = (input.firstName ?? "").trim().replace(/[<>&"'\\/]/g, "").slice(0, 40) || "Tint";
+        const chartUrl = "https://www.skylinecustomshop.com/images/virginia-legal-tint-by-window-2026.jpg";
+        let contactId: string | null = null;
+        let crmError: string | null = null;
+        try {
+          contactId = (await upsertGhlContact({ firstName, lastName: firstName === "Tint" ? "Chart" : "", phone: input.phone, locationId: GHL_LOCATION_ID, source: "Website Tint Chart", tags: [GHL_NOTIFY_TAG, "website-tint-chart", "tint lead"], assignedTo: GHL_ASSIGNED_USER_ID })).contactId || null;
+        } catch (e) {
+          crmError = e instanceof Error ? e.message : String(e);
+          console.error("[GHL] tint chart contact not saved:", crmError);
+        }
+        let sent = false;
+        if (contactId) {
+          await addGhlTags(contactId, [GHL_NOTIFY_TAG, "website-tint-chart", "tint lead"]);
+          const body = `Hi${firstName === "Tint" ? "" : ` ${firstName}`}, here is Virginia's legal tint limit by window from Skyline Customs in Chantilly. Sedans: 50% on the front sides, 35% on the rear windows. SUVs, trucks and vans: 50% front, any darkness behind the front doors. Windshield: AS-1 strip only. Want the darkest legal shade for your car? Reply with the year, make and model and we text the price. ${chartUrl} Reply STOP to unsubscribe.`;
+          try {
+            const r = await fetch("https://services.leadconnectorhq.com/conversations/messages", {
+              method: "POST",
+              headers: { Authorization: `Bearer ${GHL_API_KEY}`, Version: "2021-04-15", "Content-Type": "application/json" },
+              body: JSON.stringify({ type: "SMS", contactId, locationId: GHL_LOCATION_ID, message: body, attachments: [chartUrl] }),
+            });
+            sent = r.ok;
+            if (!r.ok) console.warn("[GHL] tint chart SMS failed:", r.status, (await r.text()).slice(0, 200));
+          } catch (e) { console.warn("[GHL] tint chart SMS failed:", (e as Error).message); }
+          fetch(`https://services.leadconnectorhq.com/contacts/${contactId}/notes`, { method: "POST", headers: GHL_HEADERS, body: JSON.stringify({ body: `TINT CHART REQUEST — ${new Date().toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}\nAsked for the Virginia legal tint chart by text${input.page ? ` from ${input.page}` : ""}. Chart ${sent ? "sent" : "NOT sent, send it by hand"}.`, userId: "" }) }).catch(() => {});
+        }
+        await notifyOwners(
+          `<b>📱 Tint chart requested</b>\n<b>${escapeHtml(firstName)}</b> · 📞 ${escapeHtml(input.phone)}` +
+          (input.page ? `\n📄 ${escapeHtml(input.page)}` : "") +
+          `\n${sent ? "Chart texted to them." : "⚠️ Chart NOT texted; send it by hand."} Good time to text: "Which car is it? I'll send the darkest legal shade and the price."` +
+          (contactId ? `\nIn GHL: https://app.gohighlevel.com/v2/location/${GHL_LOCATION_ID}/contacts/detail/${contactId}` : `\n⚠️ Not saved in GHL (${escapeHtml(crmError ?? "unknown")})`)
+        );
+        if (!contactId && !sent) throw new Error("Could not send the chart");
+        return { ok: true as const, sent };
+      }),
     partial: publicProcedure
       .input(
         z.object({

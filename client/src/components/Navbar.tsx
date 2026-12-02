@@ -28,6 +28,8 @@ const serviceLinks: { href: string; label: string; promo?: boolean }[] = [
   { href: "/ppf-cost", label: "PPF Cost Guide" },
   { href: "/tesla-ppf", label: "Tesla PPF" },
   { href: "/fleet-ppf", label: "Fleet & Dealerships" },
+  { href: "/gift-certificates", label: "Gift Certificates" },
+  { href: "/financing", label: "Pay Over Time" },
 ];
 
 /** `hidePromoStrip`: pages that render the full promo block under the nav pass this so the deal is not shown twice. A manual announcement still shows. */

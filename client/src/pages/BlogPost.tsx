@@ -7,6 +7,7 @@ import React, { useEffect, useMemo } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StickyContactBar from "@/components/StickyContactBar";
+import TintChartMagnet from "@/components/TintChartMagnet";
 import SEO, { absoluteUrl } from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import AuthorBox from "@/components/AuthorBox";
@@ -106,6 +107,8 @@ function renderSection(section: BlogSection, idx: number) {
         </div>
       );
     }
+    case "magnet":
+      return <TintChartMagnet key={idx} />;
     case "image": {
       const im = section.content as BlogImage;
       return (
