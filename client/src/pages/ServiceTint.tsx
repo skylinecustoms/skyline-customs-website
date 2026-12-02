@@ -25,6 +25,7 @@ import { useState, useEffect } from "react";
 import { ChevronDown, Thermometer, Eye, Shield, Sun, Lock, Zap, CheckCircle, ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import TintShadeDemo from "@/components/demos/TintShadeDemo";
+import { TINT_SHADES } from "@/lib/tintShades";
 import HeatDemo from "@/components/demos/HeatDemo";
 import { reviewTotal } from "@shared/live";
 
@@ -125,15 +126,7 @@ const faqs = [
   },
 ];
 
-const shades = [
-  { vlt: "5%", label: "Limo", irr: "80%", note: "Maximum privacy" },
-  { vlt: "15%", label: "Dark", irr: "80%", note: "High privacy" },
-  { vlt: "20%", label: "Medium", irr: "80%", note: "Popular choice" },
-  { vlt: "35%", label: "Medium Light", irr: "83%", note: "Highest IRR" },
-  { vlt: "40%", label: "Light", irr: "83%", note: "Balanced clarity" },
-  { vlt: "50%", label: "Very Light", irr: "83%", note: "Subtle tint" },
-  { vlt: "70%", label: "Clear", irr: "76%", note: "Windshield legal" },
-];
+const shades = TINT_SHADES;
 
 export default function ServiceTint() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);

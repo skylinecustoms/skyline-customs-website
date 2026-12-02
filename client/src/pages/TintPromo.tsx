@@ -14,6 +14,8 @@ import { AlertTriangle, ArrowRight, CheckCircle, Clock, Eye, Layers, Lock, Messa
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import HeatDemo from "@/components/demos/HeatDemo";
+import TintShadeDemo from "@/components/demos/TintShadeDemo";
+import { TINT_SHADES } from "@/lib/tintShades";
 import SEO from "@/components/SEO";
 import Testimonials from "@/components/Testimonials";
 import PromoQuoteForm from "@/components/PromoQuoteForm";
@@ -312,6 +314,28 @@ export default function TintPromo() {
             ))}
           </div>
           <div className="mt-8 text-center"><p className="text-zinc-400 text-sm">Total time in the shop: <strong className="text-white">2 to 4 hours</strong> &middot; Windows up for 3 to 5 days after</p></div>
+        </div>
+      </section>
+
+      {/* ================================================================
+          PICK YOUR SHADE (same shades and picker as the tint service page)
+      ================================================================ */}
+      <section className="py-16 md:py-24 bg-[#0A0A0A] border-t border-zinc-900" id="shades">
+        <div className="container max-w-6xl">
+          <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">Pick your shade</p>
+          <h2 className="font-display text-5xl md:text-6xl text-white mb-4">THE SHADES WE INSTALL</h2>
+          <p className="text-zinc-400 mb-8 max-w-2xl">Every shade is {TINT_SPECIAL.film}. Virginia allows 50% or lighter on the front side windows of every car, 35% or lighter on a sedan&apos;s rear windows, and any darkness behind the front doors of an SUV, truck, or van. We pick the darkest legal shade for each window and meter it before you leave. <Link href="/blog/virginia-window-tint-laws-2026" className="text-[#E85D04] underline underline-offset-2">Full 2026 tint law guide</Link>.</p>
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 mb-12">
+            {TINT_SHADES.map((s) => (
+              <div key={s.vlt} className="border border-zinc-800 bg-[#0D0D0D] p-4 text-center hover:border-[#E85D04] transition-colors">
+                <p className="font-display text-3xl text-white">{s.vlt}</p>
+                <p className="text-[#E85D04] text-xs font-bold uppercase tracking-widest">{s.label}</p>
+                <p className="text-zinc-400 text-xs mt-1">{s.irr} IRR</p>
+                <p className="text-zinc-400 text-xs">{s.note}</p>
+              </div>
+            ))}
+          </div>
+          <TintShadeDemo />
         </div>
       </section>
 
