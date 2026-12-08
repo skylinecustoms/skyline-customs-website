@@ -115,6 +115,27 @@ function serviceTagsFor(service: string | undefined, message: string | undefined
   return { tags, mentioned, conflict };
 }
 
+/**
+ * Service tags when the button gave none ("Not Sure Yet", "Multiple Services"): the special they
+ * came through names the service, and failing that the pages they read on the way to the form do.
+ * A bundle is a PPF job with extras, so it always carries "ppf lead".
+ */
+function contextServiceTags(service: string | undefined, promoTag: string | undefined, journey?: { landing?: string; steps?: { path: string }[] } | null): ServiceLeadTag[] {
+  const out = new Set<ServiceLeadTag>();
+  if (/bundle|multiple/i.test(service ?? "")) out.add("ppf lead");
+  const tag = (promoTag ?? "").toLowerCase();
+  if (/ceramic/.test(tag)) out.add("ceramic coating lead");
+  else if (/tint/.test(tag)) out.add("tint lead");
+  else if (tag) out.add("ppf lead");
+  if (out.size === 0) {
+    const paths = [journey?.landing ?? "", ...(journey?.steps ?? []).map((s) => s.path)].join(" ").toLowerCase();
+    if (/ceramic|cer[aá]mic/.test(paths)) out.add("ceramic coating lead");
+    if (/tint|polarizado/.test(paths)) out.add("tint lead");
+    if (/ppf|\/promo\b|full-front|tesla|bmw|porsche|corvette|rivian|bronco|cybertruck|truck-|suv-|ev-/.test(paths)) out.add("ppf lead");
+  }
+  return Array.from(out);
+}
+
 /** Keep exactly these service tags on the contact: drops the other service tags (and the CRM's derived variants) so a wrong early guess does not stick. */
 async function syncServiceTags(contactId: string, keep: ServiceLeadTag[]): Promise<void> {
   const derived: Record<ServiceLeadTag, string[]> = { "ppf lead": ["ppf lead", "paint protection lead"], "tint lead": ["tint lead", "window tint lead"], "ceramic coating lead": ["ceramic coating lead", "ceramic lead"] };
@@ -464,7 +485,10 @@ Guidelines:
         const form = input.formId ?? (input.promoTag ? "promo" : "contact");
         const source = form === "quote" ? "Website Quote Form" : form === "promo" ? `Website Promo Form${input.promoTag ? ` — ${input.promoTag}` : ""}` : form === "fleet" ? "Website Fleet Form" : form === "gift" ? "Website Gift Certificate Form" : "Website Contact Form";
         // Promo submissions carry a prefilled note that names the free ceramic coating, so only the button counts there.
-        const svcTags = serviceTagsFor(input.service, input.promoTag ? "" : input.message);
+        const picked = serviceTagsFor(input.service, input.promoTag ? "" : input.message);
+        // Every lead carries at least one service tag when anything on the way in says which service.
+        const leadServiceTags = picked.tags.length ? picked.tags : contextServiceTags(input.service, input.promoTag, input.journey);
+        const svcTags = { ...picked, tags: Array.from(new Set([...picked.tags, ...leadServiceTags])) };
         const ghlTags = [GHL_NOTIFY_TAG, `website-${form}`, ...(form === "fleet" ? ["fleet-lead"] : []), ...(form === "gift" ? ["gift-lead"] : []), ...svcTags.tags, ...(input.promoTag ? [input.promoTag] : []), ...(input.language === "es" ? ["spanish-speaker"] : []), ...(fromGoogleAds(input.journey) ? [GOOGLE_ADS_TAG] : [])];
 
         const contactPayload: Record<string, unknown> = {
@@ -521,7 +545,7 @@ Guidelines:
           (input.service ? `\n🛠 ${escapeHtml(input.service)}` : "") +
           (input.language === "es" ? `\n🗣 Spanish speaker: came through the Spanish site, call back in Spanish` : "") +
           (svcTags.conflict ? `\n⚠️ Picked "${escapeHtml(input.service ?? "")}" but the message reads like ${svcTags.mentioned.map((t) => t.replace(" lead", "")).join(" + ")}. Tagged both.` : "") +
-          (input.promoTag ? `\n🏷 ${escapeHtml(input.promoTag)}` : "") +
+          `\n🏷 ${svcTags.tags.length ? svcTags.tags.map(escapeHtml).join(", ") : "no service tag (nothing on the way in named a service)"}${input.promoTag ? ` · ${escapeHtml(input.promoTag)}` : ""}` +
           // What they typed in the message box, quoted in full, so the owner reads it here and not in the GHL note.
           (input.message?.trim() ? `\n\n💬 <b>Their message:</b>\n<i>"${escapeHtml(input.message.trim().length > 1200 ? `${input.message.trim().slice(0, 1200)}…` : input.message.trim())}"</i>` : "\n\n💬 No message typed.") +
           journeyLine +
@@ -690,7 +714,7 @@ Guidelines:
         const digits = input.phone.replace(/\D/g, "");
         if (digits.length < 10) return { success: false as const, reason: "phone" };
         void recordLead();
-        const serviceTag = serviceTagFor(input.service);
+        const serviceTag = serviceTagFor(input.service) ?? contextServiceTags(input.service, input.promoTag, input.journey)[0] ?? null;
         const source = input.formId === "exit" ? "Website Exit Prompt (text me the price)" : `Website ${input.formId} form (not submitted)`;
         const tags = [GHL_PARTIAL_TAG, `website-${input.formId}-partial`, ...(serviceTag ? [serviceTag] : []), ...(input.promoTag ? [input.promoTag] : []), ...(input.language === "es" ? ["spanish-speaker"] : []), ...(fromGoogleAds(input.journey) ? [GOOGLE_ADS_TAG] : [])];
         const payload: Record<string, unknown> = {
