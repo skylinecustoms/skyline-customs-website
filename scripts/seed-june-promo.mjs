@@ -12,7 +12,7 @@ await conn.execute(
     "june-2026",
     "June Special",
     "Full Front PPF + Free Paint Correction + Ceramic Coating — Only 21 Cars",
-    "Full Front PPF (STEK DYNOshield) + complimentary single-stage paint correction + full ceramic coating — all included at the standard Full Front PPF price of $2,400. Limited to 21 vehicles for June 2026.",
+    "Full Front PPF (paint protection film) + complimentary single-stage paint correction + full ceramic coating — all included at the standard Full Front PPF price of $2,400. Limited to 21 vehicles for June 2026.",
     21,
     "June 1, 2026",
     "June 30, 2026",

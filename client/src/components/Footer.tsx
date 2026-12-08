@@ -71,7 +71,6 @@ export default function Footer() {
                 { label: "PPF Cost Guide", href: "/ppf-cost" },
                 { label: "Tesla PPF", href: "/tesla-ppf" },
                 { label: "PPF vs Ceramic Coating", href: "/ppf-vs-ceramic-coating" },
-                { label: "STEK vs XPEL", href: "/stek-vs-xpel-ppf" },
                 { label: "Partial vs Full Front PPF", href: "/partial-front-vs-full-front-ppf" },
                 { label: "Ceramic Coating vs Wax", href: "/ceramic-coating-vs-wax" },
                 { label: "Tint Types Compared", href: "/ceramic-vs-carbon-vs-dyed-tint" },

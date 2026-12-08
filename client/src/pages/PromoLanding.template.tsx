@@ -1,6 +1,6 @@
 /**
  * SKYLINE CUSTOMS — June Special Promo Landing Page
- * Deal: Full Front PPF (STEK DYNOshield) + Free Paint Correction + Ceramic Coating = $2,400
+ * Deal: Full Front PPF (paint protection film) + Free Paint Correction + Ceramic Coating = $2,400
  * Scarcity: 21 slots total — live progress bar + customer gallery
  * Design: Industrial Brutalism | Dark matte black + burnt orange (#E85D04)
  * URL: /june-special
@@ -145,7 +145,7 @@ export default function JuneSpecial() {
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
         title="June Special — Full Front PPF + Free Paint Correction + Ceramic Coating | Skyline Customs"
-        description="Only 21 cars. Full Front STEK DYNOshield PPF + complimentary paint correction + full ceramic coating — all for $2,400. Skyline Custom Shop, Chantilly VA."
+        description="Only 21 cars. Full Front PPF + complimentary paint correction + full ceramic coating — all for $2,400. Skyline Custom Shop, Chantilly VA."
         canonical="https://www.skylinecustomshop.com/june-special"
       />
       <Navbar />
@@ -185,7 +185,7 @@ export default function JuneSpecial() {
                 <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-4">What's Included</p>
                 <div className="space-y-3">
                   {[
-                    { icon: Shield, label: "Full Front STEK DYNOshield PPF", sub: "Hood, bumper, fenders, mirrors, headlights — 12-year warranty" },
+                    { icon: Shield, label: "Full Front PPF", sub: "Hood, bumper, fenders, mirrors, headlights — 12-year warranty" },
                     { icon: Sparkles, label: "Single-Stage Paint Correction", sub: "Removes swirls and light scratches before film application" },
                     { icon: Zap, label: "Full Ceramic Coating", sub: "Applied over the PPF for hydrophobic protection and deep gloss" },
                   ].map(({ icon: Icon, label, sub }, i) => (
@@ -256,7 +256,7 @@ export default function JuneSpecial() {
                 {[
                   { icon: Lock, label: "Price Locked", sub: "No hidden fees" },
                   { icon: Star, label: "5-Star Rated", sub: "200+ reviews" },
-                  { icon: CheckCircle, label: "STEK Certified", sub: "12-yr warranty" },
+                  { icon: CheckCircle, label: "Accredited PPF Installer", sub: "12-yr warranty" },
                 ].map(({ icon: Icon, label, sub }, i) => (
                   <div key={i} className="border border-zinc-800 bg-[#0D0D0D] p-4 text-center">
                     <Icon className="w-5 h-5 text-[#E85D04] mx-auto mb-2" />
@@ -283,10 +283,10 @@ export default function JuneSpecial() {
               <div className="w-12 h-12 bg-[#E85D04]/10 border border-[#E85D04]/30 flex items-center justify-center mb-6">
                 <Shield className="w-6 h-6 text-[#E85D04]" />
               </div>
-              <h3 className="font-['Bebas_Neue',sans-serif] text-3xl text-white mb-2">STEK DYNOshield PPF</h3>
+              <h3 className="font-['Bebas_Neue',sans-serif] text-3xl text-white mb-2">PPF</h3>
               <p className="text-[#E85D04] text-xs font-bold tracking-widest uppercase mb-4">Full Front Coverage</p>
               <p className="text-zinc-400 text-sm leading-relaxed mb-6">
-                The full front end of your vehicle — hood, front bumper, both fenders, side mirrors, and headlights — wrapped in STEK DYNOshield, the industry's most advanced self-healing paint protection film.
+                The full front end of your vehicle — hood, front bumper, both fenders, side mirrors, and headlights — wrapped in paint protection film, the industry's most advanced self-healing paint protection film.
               </p>
               <ul className="space-y-2">
                 {["Full hood", "Full front bumper", "Both fenders", "Side mirrors", "Headlights", "12-year manufacturer warranty"].map((item, i) => (
@@ -343,13 +343,13 @@ export default function JuneSpecial() {
         </div>
       </section>
 
-      {/* ── STEK DYNO SHIELD CALLOUT ──────────────────────────────────────── */}
+      {/* ── FILM CALLOUT ─────────────────────────────────────────────────────────── */}
       <section className="py-16 bg-[#0A0A0A] border-y border-zinc-900">
         <div className="container max-w-4xl text-center">
           <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Film</p>
-          <h2 className="font-['Bebas_Neue',sans-serif] text-5xl text-white mb-4">STEK DYNOshield</h2>
+          <h2 className="font-['Bebas_Neue',sans-serif] text-5xl text-white mb-4">paint protection film</h2>
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
-            Not all PPF is the same. STEK DYNOshield is a premium thermoplastic polyurethane film with a self-healing top coat, hydrophobic surface, and optical clarity that makes it virtually invisible on your paint. Backed by a{" "}
+            Not all PPF is the same. paint protection film is a premium thermoplastic polyurethane film with a self-healing top coat, hydrophobic surface, and optical clarity that makes it virtually invisible on your paint. Backed by a{" "}
             <strong className="text-white">12-year manufacturer warranty</strong> against yellowing, cracking, peeling, and delamination.
           </p>
           <Link href="/services/ppf" className="text-[#E85D04] font-bold tracking-widest uppercase text-sm underline underline-offset-2 decoration-1 hover:decoration-2 flex items-center justify-center gap-2">

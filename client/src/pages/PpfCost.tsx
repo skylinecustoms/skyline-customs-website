@@ -29,14 +29,14 @@ const BUNDLES = [
 const INCLUDED = [
   "Decontamination wash, iron remover, and clay bar",
   "Paint inspection under high-intensity lighting",
-  "Computer-cut STEK DYNOshield patterns for your exact year and model",
+  "Computer-cut PURE PPF Crystal Series patterns for your exact year and model",
   "Wrapped edges on the hood, fenders, and bumper wherever the panel allows",
-  "12-year STEK manufacturer warranty and our lifetime craftsmanship warranty",
+  "12-year PURE PPF manufacturer warranty and our lifetime craftsmanship warranty",
   "Walk-around inspection with you before payment and a 7-day care guide",
 ];
 
 const FAQS = [
-  { q: "How much does full front PPF cost?", a: "Full front is our most popular package and covers the full hood, full front bumper, both fenders, mirrors, headlights, and A-pillars in STEK DYNOshield with a 12-year warranty. The price depends on your vehicle, so send us the year, make, and model through the free quote form and we reply with an exact number, usually within the hour." },
+  { q: "How much does full front PPF cost?", a: "Full front is our most popular package and covers the full hood, full front bumper, both fenders, mirrors, headlights, and A-pillars in PURE PPF Crystal Series with a 12-year warranty. The price depends on your vehicle, so send us the year, make, and model through the free quote form and we reply with an exact number, usually within the hour." },
   { q: "How much does full front extended PPF cost?", a: "Full front extended adds the rocker panels, door edges, and door cups to everything in full front, so it is quoted a little above full front and scales with the size of the vehicle. Request a free quote for your exact vehicle." },
   { q: "Why do PPF quotes vary so much between shops?", a: "Film brand, how much of each panel is covered, whether edges are wrapped or cut on the face of the panel, paint correction, and warranty length. A bargain 'full front' is usually a partial hood with a visible line and a short warranty. Ask any shop which film, which pattern software, and what the warranty covers." },
   { q: "Is a partial front worth it, or should I go full front?", a: "Partial front protects the bumper, the first 18 inches of the hood, and the mirrors, which is where most chips land. Full front adds the rest of the hood, both full fenders, and headlights, and has no film line on the hood. Most daily drivers choose full front once they see the difference in coverage." },
@@ -62,7 +62,7 @@ export default function PpfCost() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "How Much Does Full Front PPF Cost in Northern Virginia? What Sets Your Quote",
-            "description": "What goes into a paint protection film quote from a STEK-certified installer in Chantilly, VA: coverage, vehicle size, film finish, paint condition, and bundles.",
+            "description": "What goes into a paint protection film quote from a PURE PPF-accredited installer in Chantilly, VA: coverage, vehicle size, film finish, paint condition, and bundles.",
             "url": canonical,
             "dateModified": "2026-09-18",
             "author": { "@type": "Organization", "name": "Skyline Customs", "url": `${BASE_URL}/about` },
@@ -95,7 +95,7 @@ export default function PpfCost() {
             <h1 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-7xl text-white leading-none mb-6">HOW MUCH DOES PPF COST IN NORTHERN VIRGINIA?</h1>
             <div className="border-l-4 border-[#E85D04] bg-[#111] p-6 mb-6">
               <p className="text-white text-lg leading-relaxed">
-                <strong>Short answer:</strong> it depends on two things, how much of the front end you cover and how big the car is. Most drivers choose <strong>full front</strong>, which covers the hood, bumper, fenders, mirrors, and headlights in STEK DYNOshield with a 12-year warranty. Send us your vehicle and we reply with an exact price, usually within the hour.
+                <strong>Short answer:</strong> it depends on two things, how much of the front end you cover and how big the car is. Most drivers choose <strong>full front</strong>, which covers the hood, bumper, fenders, mirrors, and headlights in PURE PPF Crystal Series with a 12-year warranty. Send us your vehicle and we reply with an exact price, usually within the hour.
               </p>
             </div>
             <p className="text-zinc-300 leading-relaxed text-lg">

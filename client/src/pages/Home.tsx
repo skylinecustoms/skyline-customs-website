@@ -35,7 +35,7 @@ const services: { number: string; title: string; subtitle: string; description: 
     number: "01",
     title: "Paint Protection Film",
     subtitle: "Full Front PPF",
-    description: "Hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield: the panels that take the hits on Northern Virginia roads, protected for 12 years.",
+    description: "Hood, bumper, fenders, mirrors, and headlights in self-healing PURE PPF Crystal Series: the panels that take the hits on Northern Virginia roads, protected for 12 years.",
     image: PPF_IMAGE,
     imageAlt: "Paint protection film installation on a Corvette C8 at Skyline Custom Shop in Chantilly, VA",
     href: "/services/ppf",
@@ -105,7 +105,7 @@ const brandStatements = [
 const faqs = [
   {
     q: "How long does full front PPF last?",
-    a: "A full front install in STEK DYNOshield is warrantied for 12 years against yellowing, cracking, and delamination, and typically lasts 10–12 years with normal washing.",
+    a: "A full front install in PURE PPF Crystal Series is warrantied for 12 years against yellowing, cracking, and delamination, and typically lasts 10–12 years with normal washing.",
   },
   {
     q: "Can I wash my car after ceramic coating?",
@@ -205,7 +205,7 @@ function RecentCarsSection() {
             WHO WE&apos;VE PROTECTED
           </h2>
           <p className="text-zinc-400 mt-3 text-sm max-w-xl">
-            Every car from our monthly specials: full front STEK DYNOshield PPF with the free ceramic coating on the whole car. Real customers, verified work.
+            Every car from our monthly specials: full front PURE PPF Crystal Series film with the free ceramic coating on the whole car. Real customers, verified work.
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -355,7 +355,7 @@ export default function Home() {
     <div className="min-h-screen bg-[oklch(0.10_0.005_285)] text-[oklch(0.95_0.005_85)]">
       <SEO
         title="Skyline Customs | Full Front PPF, Ceramic & Tint in Chantilly, VA"
-        description="Northern Virginia's full front PPF specialists. STEK DYNOshield, 12-year warranty, 160+ five-star reviews in Chantilly, VA. See this month's special and get a free quote."
+        description="Northern Virginia's full front PPF specialists. PURE PPF Crystal Series, 12-year warranty, 160+ five-star reviews in Chantilly, VA. See this month's special and get a free quote."
         canonical="https://www.skylinecustomshop.com/"
         jsonLd={[
           {
@@ -455,7 +455,7 @@ export default function Home() {
         <h2 id="brands-heading" className="sr-only">Brands we install and vehicle makes we have protected</h2>
         <div className="container max-w-6xl">
           <p className="font-mono-brand text-[10px] uppercase tracking-[0.3em] text-zinc-400 mb-2">
-            Certified installer for STEK, Gtechniq, GeoShield and PURE PPF <span className="text-zinc-700">·</span> cars we've protected, from the <Link href="/gallery" className="text-zinc-400 hover:text-brand-orange normal-case tracking-normal">gallery</Link>
+            Certified installer for PURE PPF, Gtechniq, GeoShield and PURE PPF <span className="text-zinc-700">·</span> cars we've protected, from the <Link href="/gallery" className="text-zinc-400 hover:text-brand-orange normal-case tracking-normal">gallery</Link>
           </p>
         </div>
         <BrandMarquee items={[...SUPPLIERS, ...VEHICLE_MAKES]} duration={90} ariaLabel="Brands Skyline Customs installs and vehicle makes it has protected" />
@@ -489,7 +489,7 @@ export default function Home() {
             <p>
               Skyline Customs is a paint protection film, ceramic coating and window tint shop at 4215 Walney Rd, Suite 1A &amp; B,
               Chantilly, VA 20151, just off Route 28. Most of our work is <Link href="/services/ppf" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">full front PPF</Link>:
-              STEK DYNOshield film on the full hood, bumper, fenders, mirrors and headlights, with a 12-year manufacturer warranty.
+              PURE PPF Crystal Series film on the full hood, bumper, fenders, mirrors and headlights, with a 12-year manufacturer warranty.
             </p>
             <p>
               We also install <Link href="/services/ceramic-coating" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">Gtechniq ceramic coatings</Link> (5 and 7 year) with paint
@@ -573,7 +573,7 @@ export default function Home() {
               { icon: Star, label: googleTotal ? String(googleTotal) : "5.0★", sub: googleTotal && googleRating ? `Google Reviews · ${googleRating.toFixed(1)}★` : "Rated on Google" },
               { icon: Shield, label: "12-Year", sub: "PPF Warranty" },
               { icon: Wrench, label: "1,000+", sub: "Vehicles Protected" },
-              { icon: CheckCircle, label: "STEK", sub: "Certified Installer" },
+              { icon: CheckCircle, label: "PURE PPF", sub: "Certified Installer" },
             ].map(({ icon: Icon, label, sub }, i) => (
               <div key={i} className="squircle bg-[oklch(0.10_0.005_285)] border border-[oklch(0.18_0.006_285)] p-8 flex flex-col items-center text-center gap-3">
                 <Icon className="w-6 h-6 text-brand-orange" />

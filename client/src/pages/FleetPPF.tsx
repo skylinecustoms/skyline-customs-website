@@ -52,7 +52,7 @@ const STEPS = [
 const FAQS = [
   { q: "What is the minimum fleet size?", a: "Two vehicles. The standing-schedule pricing starts to matter at around six, and dealerships usually send units as they land, so there is no upper limit. Tell us the real number and we quote on that." },
   { q: "Can you work at our lot instead of the shop?", a: "Film and coatings are done at our Chantilly shop, in a dust-controlled bay, because that is what the warranty and the finish require. We coordinate pickups so your vehicles move in batches on fixed days rather than one at a time." },
-  { q: "Which package do fleets usually choose?", a: "Full front PPF: hood, bumper, both fenders, mirrors, and headlights, in STEK DYNOshield with the 12-year manufacturer warranty. Trucks and vans that carry ladders or tow often add full front extended for the rockers and door edges. Tint is a driver-comfort add-on; coating is for fleets that wash weekly." },
+  { q: "Which package do fleets usually choose?", a: "Full front PPF: hood, bumper, both fenders, mirrors, and headlights, in PURE PPF Crystal Series with the 12-year manufacturer warranty. Trucks and vans that carry ladders or tow often add full front extended for the rockers and door edges. Tint is a driver-comfort add-on; coating is for fleets that wash weekly." },
   { q: "How is a fleet invoiced?", a: "One invoice per batch, net terms for established accounts, card or ACH otherwise. Every unit is listed by VIN with its services, and the warranty paperwork for the whole batch comes in one file." },
   { q: "Do you handle dealership add-on sales?", a: "Yes. Your desk sells the protection package, the customer drops the car with us or you send it over, and the vehicle goes back to you or to the owner the next day with its warranty registered. Many of our customers first met us that way." },
   { q: "Can you match an existing fleet look, like a dark tint spec or a matte film?", a: "Yes, within what is legal where the vehicles are registered. Virginia, Maryland, and DC each have their own tint limits, and we spec the fleet to the state it lives in, so your drivers never have an inspection problem." },
@@ -94,7 +94,7 @@ export default function FleetPPF() {
             <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-3">Fleets, dealerships &amp; company vehicles · Chantilly, VA</p>
             <h1 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-7xl lg:text-8xl text-white leading-none mb-6">PAINT PROTECTION FOR THE WHOLE FLEET</h1>
             <p className="text-zinc-300 text-lg leading-relaxed max-w-3xl mb-4">If you manage the vehicles instead of driving one, the questions change. Not "is PPF worth it", but how many units a week, who signs the invoice, and what the lease-return bill looks like in three years. This page answers those.</p>
-            <p className="text-zinc-300 text-lg leading-relaxed max-w-3xl">Skyline Customs installs STEK DYNOshield paint protection film, GeoShield ceramic tint, and Gtechniq coatings for fleets across Northern Virginia, Maryland, and DC from one shop in Chantilly, on a standing schedule, with one contact and one warranty file for everything you send us.</p>
+            <p className="text-zinc-300 text-lg leading-relaxed max-w-3xl">Skyline Customs installs PURE PPF Crystal Series paint protection film, GeoShield ceramic tint, and Gtechniq coatings for fleets across Northern Virginia, Maryland, and DC from one shop in Chantilly, on a standing schedule, with one contact and one warranty file for everything you send us.</p>
             <div className="flex flex-wrap gap-3 mt-8">
               <a href="#fleet-quote" className="cta bg-[#E85D04] hover:bg-[#d14e00] text-black font-bold tracking-widest uppercase px-8 py-4 transition-colors inline-flex items-center gap-2">Get fleet pricing <ArrowRight className="w-4 h-4" /></a>
               <a href="tel:+17037754383" className="cta cta-alt border border-zinc-700 hover:border-[#E85D04] text-white font-bold tracking-widest uppercase px-8 py-4 inline-flex items-center gap-2 transition-colors"><Phone className="w-4 h-4" /> Talk to someone now</a>
@@ -150,7 +150,7 @@ export default function FleetPPF() {
               ))}
             </div>
             <ul className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 text-sm text-zinc-300">
-              {["STEK DYNOshield film, self-healing, 12-year manufacturer warranty", "GeoShield ceramic tint, metal-free, lifetime warranty, specced to each state's law", "Gtechniq coatings, 5-year or 7-year, over film and paint", "Walk-and-pay inspection on every unit before the batch invoice"].map((l) => (
+              {["PURE PPF Crystal Series film, self-healing, 12-year manufacturer warranty", "GeoShield ceramic tint, metal-free, lifetime warranty, specced to each state's law", "Gtechniq coatings, 5-year or 7-year, over film and paint", "Walk-and-pay inspection on every unit before the batch invoice"].map((l) => (
                 <li key={l} className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#E85D04] mt-0.5 shrink-0" />{l}</li>
               ))}
             </ul>

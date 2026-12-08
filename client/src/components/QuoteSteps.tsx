@@ -370,7 +370,7 @@ export default function QuoteSteps(props: QuoteStepsProps) {
                         <span className="min-w-0">
                           <span className="block text-[#E85D04] text-xs font-bold tracking-widest uppercase">{activePromo!.title}</span>
                           <span className="block text-white text-base font-semibold mt-0.5">${promoPrice.toLocaleString("en-US")}: {promoTagline}</span>
-                          <span className="block text-zinc-400 text-xs mt-1">STEK DYNOshield, 12-year warranty{activePromo!.endDate ? ` · ${t.ends} ${activePromo!.endDate}` : ""}</span>
+                          <span className="block text-zinc-400 text-xs mt-1">PURE PPF Crystal Series, 12-year warranty{activePromo!.endDate ? ` · ${t.ends} ${activePromo!.endDate}` : ""}</span>
                         </span>
                         <ArrowRight className="w-5 h-5 text-[#E85D04] shrink-0" />
                       </span>

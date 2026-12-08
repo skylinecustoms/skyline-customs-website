@@ -104,7 +104,7 @@ export default function TermsOfService() {
                   { service: "Ceramic Coating — No Correction Package", warranty: "7-Year warranty" },
                   { service: "Ceramic Coating — Crystal Package (Gtechniq Crystal Serum)", warranty: "5-Year warranty" },
                   { service: "Ceramic Coating — Ultimate Package", warranty: "7-Year warranty" },
-                  { service: "Paint Protection Film (Stek DYNOshield)", warranty: "12-Year manufacturer warranty against yellowing, cracking, peeling, and delamination" },
+                  { service: "Paint Protection Film (PURE PPF Crystal Series)", warranty: "12-Year manufacturer warranty against bubbling, cracking, delamination, and yellowing" },
                 ].map((row, i) => (
                   <div key={i} className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 p-4 bg-[oklch(0.12_0.005_285)]">
                     <span className="text-[oklch(0.85_0.008_85)] font-semibold sm:w-1/2 flex-shrink-0">{row.service}</span>

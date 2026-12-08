@@ -34,7 +34,7 @@ export default function SelfHealDemo() {
         </div>
       }>
       <p className="text-zinc-400 leading-relaxed" aria-live="polite">
-        {note || (film ? "Drag across the paint to scratch it. Then add heat: the sun, or warm water from a wash. STEK's top coat flows back into shape and the scratches disappear." : "Same scratches on bare paint. Add all the heat you like.")}
+        {note || (film ? "Drag across the paint to scratch it. Then add heat: the sun, or warm water from a wash. PURE PPF's top coat flows back into shape and the scratches disappear." : "Same scratches on bare paint. Add all the heat you like.")}
       </p>
       <Toggle label="Film" value={film ? 1 : 0} onChange={(v) => setFilm(v === 1)} options={[{ v: 1, title: "With PPF", sub: "Self-healing" }, { v: 0, title: "No PPF", sub: "Bare paint" }]} />
       <div className="flex flex-wrap gap-2">

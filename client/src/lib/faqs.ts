@@ -21,7 +21,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       { q: "Do you offer mobile service or do I come to you?", a: "We operate from our controlled-environment facility in Chantilly, VA. Proper installation of PPF and ceramic coatings requires a dust-free environment that can't be replicated outdoors — this is how we guarantee quality." },
       { q: "How do I get a quote?", a: "Use the online quote form with your year, make, model, and the service you're interested in, and we'll reply with pricing, usually within the hour during business hours. Prices are confirmed at an in-person inspection." },
       { q: "Do you take a deposit?", a: "Yes. Once you approve your quote, a 20% deposit reserves your install date and locks in your price. It goes toward your total, so you pay the remaining balance at pickup after you've walked every panel with us. The deposit is fully refundable at any time, no questions asked." },
-      { q: "What warranties do you offer?", a: "STEK DYNOshield PPF carries a 12-year manufacturer warranty against yellowing, cracking, and peeling. GeoShield ceramic tint has a nationwide lifetime warranty. Ceramic coatings are warrantied for 5 or 7 years depending on the package." },
+      { q: "What warranties do you offer?", a: "PURE PPF Crystal Series film carries a 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing. GeoShield ceramic tint has a nationwide lifetime warranty. Ceramic coatings are warrantied for 5 or 7 years depending on the package." },
     ],
   },
   {
@@ -32,14 +32,14 @@ export const FAQ_GROUPS: FaqGroup[] = [
     href: "/services/ppf",
     hrefLabel: "PPF packages and pricing",
     items: [
-      { q: "How long does PPF last?", a: "High-quality PPF installed by certified professionals typically lasts 10–12+ years with proper care. Our STEK DYNOshield film comes with a 12-year manufacturer warranty." },
+      { q: "How long does PPF last?", a: "High-quality PPF installed by certified professionals typically lasts 10–12+ years with proper care. Our PURE PPF Crystal Series film comes with a 12-year manufacturer warranty." },
       { q: "Will PPF change how my car looks?", a: "No. Our optically clear PPF is virtually invisible. The only difference you'll notice is a deeper, protected gloss. We also offer stealth/matte PPF if you want a satin finish." },
       { q: "How much does PPF cost?", a: "It depends on coverage: partial front (bumper plus partial hood), full front (bumper, hood, fenders, mirrors, headlights, and A-pillars), or full front extended, and on vehicle size for extended work. Request a free quote with your year, make, and model and we reply with an exact price, confirmed at inspection." },
       { q: "Can I wash my car normally after PPF?", a: "Yes — after a 7-day cure period you can wash normally. We recommend hand washing or touchless washes for the longest film life." },
       { q: "Does PPF damage my paint when removed?", a: "No. When removed by a professional, PPF leaves factory paint completely intact. We use computer-cut patterns wherever possible to avoid hand cutting on the vehicle." },
       { q: "Should I get PPF or ceramic coating — or both?", a: "Both, ideally. PPF provides physical protection from chips and impacts; ceramic coating adds chemical resistance, hydrophobic properties, and gloss. The best setup is PPF first, then ceramic coating on top." },
       { q: "What areas do you cover with PPF?", a: "Partial coverage of high-impact zones (hood, bumper, mirrors), full front end, and full front extended (rocker panels and door edges). We'll recommend the right package for how and where you drive." },
-      { q: "Does PPF self-heal?", a: "Yes. STEK DYNOshield uses a thermoplastic polyurethane top layer that self-heals light scratches and swirl marks when warmed by the sun or hot water." },
+      { q: "Does PPF self-heal?", a: "Yes. PURE PPF Crystal Series uses a thermoplastic polyurethane top layer that self-heals light scratches and swirl marks when warmed by the sun or hot water." },
     ],
   },
   {

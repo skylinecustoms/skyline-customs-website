@@ -16,7 +16,7 @@ export const CERAMIC_SPECIAL = {
 export const CERAMIC_PRICE_TXT = `$${CERAMIC_SPECIAL.price}`;
 export const CERAMIC_WAS_TXT = `$${CERAMIC_SPECIAL.was.toLocaleString("en-US")}`;
 export const CERAMIC_OFF_TXT = `$${(CERAMIC_SPECIAL.was - CERAMIC_SPECIAL.price).toLocaleString("en-US")}`;
-/** What the coating is and why, shown on the promo page and the ceramic service page the way STEK is on the PPF page. */
+/** What the coating is and why, shown on the promo page and the ceramic service page the way PURE PPF is on the PPF page. */
 export const SYSTEM_X = {
   name: "System X Max G+",
   maker: "System X",

@@ -24,12 +24,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "base",
     name: "Fort Belvoir",
     seoTitle: "Fort Belvoir PPF | Front-End Film 30 Min Away in Chantilly, VA",
-    seoDescription: "Paint protection film for Fort Belvoir soldiers, civilians, and contractors. Full front STEK film before a PCS or deployment, 30 minutes away in Chantilly, VA.",
+    seoDescription: "Paint protection film for Fort Belvoir soldiers, civilians, and contractors. Full front PURE PPF Crystal film before a PCS or deployment, 30 minutes away in Chantilly, VA.",
     eyebrow: "Fort Belvoir",
     h1: "FORT BELVOIR PAINT PROTECTION FILM",
     intro: [
       "Fort Belvoir sits on Route 1 between Alexandria and Lorton, and nearly everyone assigned there drives to work. The Fairfax County Parkway cuts straight through the post, Richmond Highway has been under widening for years, and the I-95 run from Woodbridge or Stafford means miles of truck traffic throwing gravel at bumper height. Cars then park in open surface lots for ten hours while sun, pollen, and whatever the sweeper missed land on the paint. Soldiers, civilians, and contractors at Belvoir bring us cars within weeks of a PCS, and the damage on the ones that waited follows the same pattern: lower bumper, hood edge, mirror caps.",
-      "This page is written for the Belvoir commute specifically: which panels take the hits on the Parkway and I-95, how to fit a one-day install around in-processing, a deployment, or TDY, and what the three STEK DYNOshield packages cover. Our shop is in Chantilly, about half an hour up the Parkway, with Mon–Fri hours that line up with a normal duty day. If you already know you want full front, send the year, make, and model through the quote form and we usually answer within the hour during business hours.",
+      "This page is written for the Belvoir commute specifically: which panels take the hits on the Parkway and I-95, how to fit a one-day install around in-processing, a deployment, or TDY, and what the three PURE PPF Crystal Series packages cover. Our shop is in Chantilly, about half an hour up the Parkway, with Mon–Fri hours that line up with a normal duty day. If you already know you want full front, send the year, make, and model through the quote form and we usually answer within the hour during business hours.",
     ],
     drive: "From the Fairfax County Parkway side of Fort Belvoir, head north on the Parkway to Route 28 and you reach our Chantilly shop in about 30 minutes; I-95 to I-495 to I-66 takes about the same when the Parkway is backed up at Route 123.",
     reasons: [
@@ -53,7 +53,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
       { q: "I deploy in a few weeks. Is it worth filming a car that will just sit?", a: "Yes, for two reasons. The car still has to get to storage or a family member's driveway, and the chips already in the paint keep rusting while you are gone. Film seals the front end before the long sit, and a ceramic coating on top keeps months of dust and pollen from etching the clear coat." },
       { q: "Can I drop the car off before PT and pick it up after work?", a: "Our doors open at 9 AM, so a pre-dawn drop is not possible, but a 9 AM drop and a late-afternoon pickup fits a normal duty day with one trip up the Parkway. Full front is usually done the same day. If your day runs long, call (703) 775-4383 and we will work out a pickup time." },
       { q: "Is there military pricing?", a: "Tell us you are active duty, reserve, or a veteran when you request a quote, and the number you get back will reflect anything that applies. Every quote is free, and we answer most of them within the hour on a business day." },
-      { q: "Will the film hold up to the gravel on post and the Route 1 construction?", a: "This is the job the film was built for. STEK DYNOshield is a thick urethane film that absorbs stones instead of letting them reach the paint, and its top coat heals light scratches in the sun. It carries a 12-year manufacturer warranty against yellowing and peeling. A big rock marks the film rather than the hood." },
+      { q: "Will the film hold up to the gravel on post and the Route 1 construction?", a: "This is the job the film was built for. PURE PPF Crystal Series is a thick urethane film that absorbs stones instead of letting them reach the paint, and its top coat heals light scratches in the sun. It carries a 12-year manufacturer warranty against yellowing and peeling. A big rock marks the film rather than the hood." },
     ],
     nearbyCities: ["Lorton", "Springfield", "Alexandria", "Woodbridge", "Burke"],
     videoIds: ["LQ1iXlQpXGc", "ZvVdjXH06ug"],
@@ -64,12 +64,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "base",
     name: "Quantico",
     seoTitle: "Quantico PPF | Paint Protection Film for MCBQ Commuters, VA",
-    seoDescription: "STEK paint protection film for Marines, civilians, and contractors at Quantico. Film the front end before I-95, a course start, or a deployment. Chantilly, VA.",
+    seoDescription: "PURE PPF Crystal Series paint protection film for Marines, civilians, and contractors at Quantico. Film the front end before I-95, a course start, or a deployment. Chantilly, VA.",
     eyebrow: "Marine Corps Base Quantico",
     h1: "QUANTICO PAINT PROTECTION FILM",
     intro: [
       "Marine Corps Base Quantico draws its people from Stafford, Dumfries, Woodbridge, and Fredericksburg, which means I-95 twice a day for most of them. That stretch of interstate is express lanes, concrete barriers, and a steady line of tractor-trailers, and the pavement between Route 1 and Russell Road adds its own grit. Students at The Basic School and Officer Candidates School arrive for months at a time, often in a car that is brand new or about to be. The front ends we see from Quantico are peppered the same way every time: lower bumper first, then the hood edge and the mirror caps.",
-      "Below is how the three STEK DYNOshield packages cover a Quantico commuter, how to schedule a one-day install around a course start, a deployment, or TDY, and what the drive to our Chantilly shop looks like. We are off Route 28 near Dulles, about 45 minutes north of the main gate, and we work Mon–Fri 9 AM–6 PM. Marines, civilians, and FBI Academy staff from Quantico have been part of our customer base for years, and they tend to ask the same practical questions, so those are the ones answered here.",
+      "Below is how the three PURE PPF Crystal Series packages cover a Quantico commuter, how to schedule a one-day install around a course start, a deployment, or TDY, and what the drive to our Chantilly shop looks like. We are off Route 28 near Dulles, about 45 minutes north of the main gate, and we work Mon–Fri 9 AM–6 PM. Marines, civilians, and FBI Academy staff from Quantico have been part of our customer base for years, and they tend to ask the same practical questions, so those are the ones answered here.",
     ],
     drive: "Marine Corps Base Quantico to our shop is about 45 minutes: I-95 north to I-66 west and out to Route 28, or Route 1 to the Fairfax County Parkway when the interstate is stacked up through Dumfries.",
     reasons: [
@@ -90,7 +90,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     ],
     faqs: [
       { q: "I report to TBS next month. Should I film the car before or after I get there?", a: "Before, if you can. The drive to Quantico is the first long highway run most new cars take, and the film works best on paint that has never been chipped. If you are buying the car locally after you arrive, book us for the same week as delivery and come up I-95 on a free afternoon." },
-      { q: "I live in Stafford. Is the drive to Chantilly worth it?", a: "It is about 45 minutes each way, and the install is one day for full front, so it costs you a day off or a long Saturday-style errand on a weekday. In exchange the car is filmed in a dust-controlled bay with computer-cut STEK patterns and a 12-year manufacturer warranty, which a driveway install cannot match." },
+      { q: "I live in Stafford. Is the drive to Chantilly worth it?", a: "It is about 45 minutes each way, and the install is one day for full front, so it costs you a day off or a long Saturday-style errand on a weekday. In exchange the car is filmed in a dust-controlled bay with computer-cut PURE PPF's patterns and a 12-year manufacturer warranty, which a driveway install cannot match." },
       { q: "I am deploying for seven months. Does PPF help a car in storage?", a: "It does. Chips that are already in the bumper keep corroding while the car sits, and a stored car still picks up dust, pollen, and the occasional scrape when someone moves it. Film the front before you go and add a ceramic coating over the film and the rest of the paint so it wipes clean when you are back." },
       { q: "Will the film survive the gravel roads out to the ranges?", a: "Gravel at low speed is the easy case. The film is built to absorb stones thrown at highway speed, and its self-healing top coat closes the light scratches that brush and dust leave behind. Full front extended adds the rockers and door edges, which is where gravel roads actually do their damage." },
       { q: "Can you do a ceramic coating and tint on the same trip?", a: "Yes, and many Quantico customers do all three at once. Full front film is one day, adding a Gtechniq coating makes it two, and GeoShield ceramic tint takes two to three hours inside that window. Virginia allows 50% on the front sides and 35% behind that on a sedan, which we cut to legally." },
@@ -103,13 +103,13 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     path: "/ppf-joint-base-andrews",
     kind: "base",
     name: "Joint Base Andrews",
-    seoTitle: "Joint Base Andrews PPF | STEK Film for Beltway Commuters, MD",
-    seoDescription: "Paint protection film for airmen and civilians at Joint Base Andrews. Full front STEK film for the Beltway commute, installed in Chantilly, VA, 50 minutes away.",
+    seoTitle: "Joint Base Andrews PPF | PURE PPF Film for Beltway Commuters, MD",
+    seoDescription: "Paint protection film for airmen and civilians at Joint Base Andrews. Full front PURE PPF Crystal film for the Beltway commute, installed in Chantilly, VA, 50 minutes away.",
     eyebrow: "Joint Base Andrews",
     h1: "JOINT BASE ANDREWS PAINT PROTECTION FILM",
     intro: [
       "Joint Base Andrews sits just outside the Beltway in Prince George's County, and getting anywhere from it means I-495, Branch Avenue, or Suitland Parkway. Those three roads have some of the roughest pavement in the region: pothole patches, bridge joints, and a steady line of dump trucks headed for job sites around National Harbor and the District. Airmen and civilians at Andrews also leave cars in open lots for days while crews are on trips. We see the result when they come to Chantilly: sandblasted bumpers, chipped hood edges, and headlights going hazy on cars that are barely two years old.",
-      "This page covers why Andrews cars take the damage they do, how the three STEK DYNOshield packages fit them, and how to make a one-day install work from the Maryland side of the river. Our shop is in Chantilly, VA, about 50 minutes around the Beltway and out I-66, and it is the only place we install, so plan a real trip rather than a lunch break. Because most of these cars stay registered in Maryland, the tint rules that differ from Virginia's are covered in the questions below as well.",
+      "This page covers why Andrews cars take the damage they do, how the three PURE PPF Crystal Series packages fit them, and how to make a one-day install work from the Maryland side of the river. Our shop is in Chantilly, VA, about 50 minutes around the Beltway and out I-66, and it is the only place we install, so plan a real trip rather than a lunch break. Because most of these cars stay registered in Maryland, the tint rules that differ from Virginia's are covered in the questions below as well.",
     ],
     drive: "From Joint Base Andrews, take I-495 across the Woodrow Wilson Bridge or around the top of the Beltway to I-66 west, then Route 28 north to Walney Road in Chantilly; outside rush hour it is about 50 minutes.",
     reasons: [
@@ -129,7 +129,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
       { pkg: "fullFrontPlus", note: "Adds rockers, door edges, and door cups to everything in full front. Worth it for the trucks and large SUVs that get loaded with gear in a dark lot before a trip." },
     ],
     faqs: [
-      { q: "Is it worth driving from Maryland to Chantilly for PPF?", a: "People from Andrews, Bowie, and Waldorf make the trip every week, so we think so. The film is STEK DYNOshield with a 12-year manufacturer warranty, the patterns are computer-cut for your exact year and trim, and the install happens in a dust-controlled bay rather than a lot. For a car you will keep for years, 50 minutes each way is time well spent." },
+      { q: "Is it worth driving from Maryland to Chantilly for PPF?", a: "People from Andrews, Bowie, and Waldorf make the trip every week, so we think so. The film is PURE PPF Crystal Series with a 12-year manufacturer warranty, the patterns are computer-cut for your exact year and trim, and the install happens in a dust-controlled bay rather than a lot. For a car you will keep for years, 50 minutes each way is time well spent." },
       { q: "My car is registered in Maryland. Does that change anything?", a: "Not for film; paint protection has no legal limits in either state. It matters for tint. Maryland allows 35% VLT on every window of a passenger car, which is darker than Virginia permits up front, so if you add GeoShield tint on the same visit we cut it to Maryland's limit for a Maryland-registered car." },
       { q: "I fly a lot. How do I time the install?", a: "Pick a day you know you will be home, because full front is a one-day job and you need to be there for the inspection at pickup. Adding a coating makes it two days. Crew schedules move, so if yours does, the 20% deposit stays refundable and we rebook the install." },
       { q: "Does film help with the salt and brine on the Beltway in winter?", a: "Yes, mostly by keeping salt out of chips that are already there. Brine finds every break in the clear coat and starts rust under the paint. Film means there are no breaks on the front end, and a Gtechniq coating over the film and the rest of the car makes the winter grime rinse off with a hose." },
@@ -144,12 +144,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "base",
     name: "The Pentagon",
     seoTitle: "Pentagon PPF | Paint Protection Film for the I-395 Commute",
-    seoDescription: "STEK paint protection film for people who work at the Pentagon. Full front film for the I-395 and I-66 commute, installed in Chantilly, VA, 35 minutes out.",
+    seoDescription: "PURE PPF Crystal Series paint protection film for people who work at the Pentagon. Full front film for the I-395 and I-66 commute, installed in Chantilly, VA, 35 minutes out.",
     eyebrow: "The Pentagon",
     h1: "PENTAGON PAINT PROTECTION FILM",
     intro: [
       "Nobody who works at the Pentagon has an easy drive. Arlington's own streets are fine; the problem is what feeds them: I-395 from Springfield and Woodbridge, I-66 from Fairfax and Loudoun, the GW Parkway and the 14th Street Bridge from Maryland and the District. Every one of those carries trucks and construction debris at the hours Pentagon staff drive them, and the North and South parking lots hold cars outside for ten to twelve hours while they bake. The front ends we see from the building show it: a sandblasted lower bumper, a chipped hood edge, and mirror caps that look older than the rest of the car.",
-      "If you work in the building or at one of the offices around Pentagon City and Crystal City, this page covers how the three STEK DYNOshield packages map onto a Pentagon commute, how to get the car to Chantilly and back on a workday, and what a new-car owner should do before the first week on I-395. We are about 35 minutes out I-66, off Route 28 in Chantilly, open Mon–Fri 9 AM–6 PM, and every car we film is done in our own bay with 160+ five-star Google reviews behind the work.",
+      "If you work in the building or at one of the offices around Pentagon City and Crystal City, this page covers how the three PURE PPF Crystal Series packages map onto a Pentagon commute, how to get the car to Chantilly and back on a workday, and what a new-car owner should do before the first week on I-395. We are about 35 minutes out I-66, off Route 28 in Chantilly, open Mon–Fri 9 AM–6 PM, and every car we film is done in our own bay with 160+ five-star Google reviews behind the work.",
     ],
     drive: "The Pentagon to our Chantilly shop is about 35 minutes against traffic: Washington Boulevard to I-66 west and stay on it to Route 28, or I-395 south to the Beltway and I-66 if you are leaving from the south side of the building.",
     reasons: [
@@ -189,7 +189,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     h1: "DULLES AIRPORT PAINT PROTECTION FILM",
     intro: [
       "Dulles is a city of its own: airline crews, ramp and cargo workers, TSA and CBP officers, and the office parks along Route 28 and the Toll Road that exist because the airport does. Nearly all of them drive and park in open lots a shuttle ride from where they work. Route 28 is a truck route, the Access Road carries fuel tankers and freight haulers, and the roads around the cargo side are shared with everything that keeps the terminals supplied. Add a shift that ends in the dark and a car that sits twelve hours in a windswept lot, and the front end pays for it.",
-      "We are ten minutes down Route 28 at 4215 Walney Rd in Chantilly, close enough to drop the car on the way to a shift. This page covers what the airport commute does to a bumper and hood, how to hand us the keys at the start of a day and get them back at the end, and what the three STEK DYNOshield packages cover. For crew, a two-day film-and-coating install lines up with a two-day trip, and for everyone else a full front fits inside a single shift with time to spare.",
+      "We are ten minutes down Route 28 at 4215 Walney Rd in Chantilly, close enough to drop the car on the way to a shift. This page covers what the airport commute does to a bumper and hood, how to hand us the keys at the start of a day and get them back at the end, and what the three PURE PPF Crystal Series packages cover. For crew, a two-day film-and-coating install lines up with a two-day trip, and for everyone else a full front fits inside a single shift with time to spare.",
     ],
     drive: "From the terminal at Dulles, follow Route 28 south for about 10 minutes to Walney Road in Chantilly; from the cargo side or the employee lots it is roughly the same once you are on 28.",
     reasons: [
@@ -212,7 +212,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
       { q: "I work a 5 AM shift. Can I drop the car before work?", a: "Not that early; our bay opens at 9 AM. The better fit is a day you start mid-morning or a day off, since a full front drops at 9 and is ready by late afternoon. Plenty of Dulles employees book the install for a scheduled day off and run errands in Chantilly while it is done." },
       { q: "Which package makes sense for a car that sits in the employee lot?", a: "Full front, and consider the extended version if you drive an SUV or truck. The lot does slow damage from grit and sun, which the film's self-healing top coat handles, while Route 28 does the fast damage to the bumper and hood edge, which is what full front is for. Extended adds the door edges that get scraped in the dark." },
       { q: "I fly a two-day trip. Can the install line up with it?", a: "Yes. Full front film with a Gtechniq ceramic coating on top is a two-day job, so dropping the car the morning you leave and picking it up the afternoon you land works well. Give us the trip dates through the quote form and we will confirm the pickup time before you go." },
-      { q: "Does PPF protect against the grit that drifts off the airfield?", a: "It does. The fine particles that settle on cars near the runways cause swirl marks when they are wiped or washed, and the STEK top coat heals those light scratches when the car warms up in the sun. A ceramic coating over the film makes the grit rinse off instead of needing to be rubbed." },
+      { q: "Does PPF protect against the grit that drifts off the airfield?", a: "It does. The fine particles that settle on cars near the runways cause swirl marks when they are wiped or washed, and the PURE PPF Crystal top coat heals those light scratches when the car warms up in the sun. A ceramic coating over the film makes the grit rinse off instead of needing to be rubbed." },
       { q: "Can I get tint done during a shift too?", a: "GeoShield ceramic tint takes two to three hours, so it fits easily inside a shift, with or without film on the same day. It is metal-free, so radios, phones, and your employee badge reader are unaffected. For a Virginia-registered sedan we cut to 50% on the front sides and 35% behind." },
     ],
     nearbyCities: ["Sterling", "Herndon", "Ashburn", "Chantilly", "Reston"],
@@ -224,12 +224,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "dealer",
     name: "Tysons dealers",
     seoTitle: "New Car PPF for Tysons Dealer Deliveries | Chantilly, VA Shop",
-    seoDescription: "Picking up a new car on Route 7 or Route 123 in Tysons or Vienna? Book STEK paint protection film for delivery week at our Chantilly, VA shop, 25 minutes away.",
+    seoDescription: "Picking up a new car on Route 7 or Route 123 in Tysons or Vienna? Book PURE PPF Crystal Series paint protection film for delivery week at our Chantilly, VA shop, 25 minutes away.",
     eyebrow: "Tysons and Vienna dealers",
     h1: "NEW-CAR PPF FOR TYSONS DELIVERIES",
     intro: [
       "The Route 7 and Route 123 corridor through Tysons and Vienna is where much of Northern Virginia buys its German, Japanese, and electric cars, and the first drive home from any of those lots is a stone test. Route 7 is a six-lane commercial strip with constant lane work, Route 123 funnels into the Beltway and the Toll Road, and I-66 is the way home for everyone in Fairfax and Loudoun. A new car can take its first chip before the temporary tag is a day old. Filming the front end during delivery week is the one chance to seal paint that has never been hit.",
-      "This page is for someone picking up a car in Tysons this week. It covers how to line up the install with your delivery date, how a dealer's add-on protection package differs from a specialist film install, what to ask the salesperson before you sign, and what each of the three STEK DYNOshield packages covers on a new car. Our shop is 25 minutes west in Chantilly, off Route 28 near Dulles, and a new-car full front is a one-day install that we can usually fit into the same week you take the keys.",
+      "This page is for someone picking up a car in Tysons this week. It covers how to line up the install with your delivery date, how a dealer's add-on protection package differs from a specialist film install, what to ask the salesperson before you sign, and what each of the three PURE PPF Crystal Series packages covers on a new car. Our shop is 25 minutes west in Chantilly, off Route 28 near Dulles, and a new-car full front is a one-day install that we can usually fit into the same week you take the keys.",
     ],
     drive: "From the Route 7 and Route 123 dealers in Tysons and Vienna, go west on Route 7 to Route 28 south, or take the Toll Road to Route 28, and you reach our Chantilly shop in about 25 minutes.",
     reasons: [
@@ -240,7 +240,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     ],
     logistics: [
       { title: "Book for the week you take delivery", body: "Send us the year, make, model, and the delivery date the dealer gave you, and we will hold a day that week. Many customers pick up in the afternoon and bring the car to Chantilly the next morning at 9 AM, and the full front is ready by late afternoon the same day." },
-      { title: "What the dealer offers versus what we install", body: "Dealer protection packages vary: some are a paint sealant or chemical treatment with a warranty, some are a pre-cut partial film applied by a third party, and most are rolled into the finance contract. Ask what the product is, who installs it, and what the warranty covers. We install STEK DYNOshield only, computer-cut for your exact trim, with edges wrapped and a 12-year manufacturer warranty." },
+      { title: "What the dealer offers versus what we install", body: "Dealer protection packages vary: some are a paint sealant or chemical treatment with a warranty, some are a pre-cut partial film applied by a third party, and most are rolled into the finance contract. Ask what the product is, who installs it, and what the warranty covers. We install PURE PPF Crystal Series only, computer-cut for your exact trim, with edges wrapped and a 12-year manufacturer warranty." },
       { title: "Paying for it outside the loan", body: "An add-on at the dealer is financed with the car at the loan's rate. Our install is paid directly: a fully refundable 20% deposit holds the date, the balance is paid at pickup after the inspection under lights, and Klarna, Afterpay, or Affirm can split that balance if you prefer." },
     ],
     packages: [
@@ -264,12 +264,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "dealer",
     name: "Dulles and Sterling dealers",
     seoTitle: "New Car PPF Near Sterling and Dulles Dealers | Chantilly, VA",
-    seoDescription: "Taking delivery on the Route 28 or Route 7 dealer rows in Sterling or Dulles? STEK paint protection film the same week, ten minutes away in Chantilly, VA.",
+    seoDescription: "Taking delivery on the Route 28 or Route 7 dealer rows in Sterling or Dulles? PURE PPF Crystal Series paint protection film the same week, ten minutes away in Chantilly, VA.",
     eyebrow: "Dulles and Sterling dealers",
     h1: "NEW-CAR PPF FOR DULLES AND STERLING DELIVERIES",
     intro: [
       "The dealer rows along Route 28 and Route 7 in Sterling and Dulles sell a bit of everything, from mainstream sedans and trucks to luxury brands and the Tesla delivery center on the Sterling side. They also share the roads with the airport's cargo trucks and the construction that never finishes along Route 28 and Route 606. A car delivered on Route 7 and driven home to Ashburn on Route 28 is behind a dump truck before the tank is half empty. Those are the chips we see on cars that waited a month, and the ones we prevent on cars that came the same week.",
-      "If you are collecting a new car in Sterling or Dulles this week, this page explains how to book the film for delivery week, how the drive from the dealer to our Chantilly shop works, how dealer protection add-ons differ from a specialist film install, and what each STEK DYNOshield package covers. We are about ten minutes south on Route 28 at 4215 Walney Rd, so a same-day install right after pickup is realistic here in a way it is not from farther away.",
+      "If you are collecting a new car in Sterling or Dulles this week, this page explains how to book the film for delivery week, how the drive from the dealer to our Chantilly shop works, how dealer protection add-ons differ from a specialist film install, and what each PURE PPF Crystal Series package covers. We are about ten minutes south on Route 28 at 4215 Walney Rd, so a same-day install right after pickup is realistic here in a way it is not from farther away.",
     ],
     drive: "The dealer rows along Route 28 and Route 7 in Sterling and Dulles are about 10 minutes from our shop: take Route 28 south past the airport and turn off at Walney Road in Chantilly.",
     reasons: [
@@ -280,7 +280,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     ],
     logistics: [
       { title: "Same week, often same day", body: "Because we are ten minutes away, a morning delivery in Sterling can turn into an afternoon drop at 4215 Walney Rd, and a full front is finished the next day. Give us the delivery date and time and we will hold the slot that fits." },
-      { title: "Dealer add-ons, explained plainly", body: "The protection package in a Sterling finance office might be a sealant, a windshield treatment, or a partial film applied by an outside vendor, and the warranty paperwork tells you which. There is nothing wrong with asking. Our install is STEK DYNOshield, computer-cut for the exact year and trim, edges wrapped, never cut on the car, with a 12-year manufacturer warranty." },
+      { title: "Dealer add-ons, explained plainly", body: "The protection package in a Sterling finance office might be a sealant, a windshield treatment, or a partial film applied by an outside vendor, and the warranty paperwork tells you which. There is nothing wrong with asking. Our install is PURE PPF Crystal Series, computer-cut for the exact year and trim, edges wrapped, never cut on the car, with a 12-year manufacturer warranty." },
       { title: "How you pay", body: "A 20% deposit reserves the install and is fully refundable; it is applied to the total at pickup. You settle the balance after walking the car under our lights, and Klarna, Afterpay, and Affirm are there if you would rather not pay it all at once right after buying a car." },
     ],
     packages: [
@@ -292,7 +292,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
       { q: "Can I bring the car to you the same day I pick it up?", a: "Often, yes, because the drive is ten minutes. If your delivery is in the morning, tell us the time and we will try to take the car that afternoon. If it is late in the day, bring it the next morning at 9 AM and the full front is done by late afternoon." },
       { q: "I am taking delivery of a Tesla in Sterling. Anything different?", a: "Tesla paint is soft and thin, and the delivery center is a few minutes from us, so Teslas are the most common new car in our bay. Film is cut around every camera and sensor, and Autopilot is unaffected. Full front is a one-day install, and most Tesla owners add a ceramic coating on the second day." },
       { q: "What should I say to the salesperson about the add-on film?", a: "Say you have a specialist appointment booked and ask them to leave the car unprotected: no sealant, no dealer-applied film, and ideally no brush wash before delivery. Ask them to leave the front plate bracket off so we can film the bumper first. If they push the package, ask for the warranty terms in writing and compare." },
-      { q: "Is a dealer film package the same thing as what you install?", a: "Sometimes it is a film, sometimes it is not, and the warranty document is how you tell. Even when it is film, the questions are which brand, whether it is computer-cut for your trim, whether the edges are wrapped, and who you call in year six. We answer all four the same way for every car: STEK DYNOshield, yes, yes, and us." },
+      { q: "Is a dealer film package the same thing as what you install?", a: "Sometimes it is a film, sometimes it is not, and the warranty document is how you tell. Even when it is film, the questions are which brand, whether it is computer-cut for your trim, whether the edges are wrapped, and who you call in year six. We answer all four the same way for every car: PURE PPF Crystal Series, yes, yes, and us." },
       { q: "Can you film a new car that still has transport film and dealer stickers?", a: "Yes. We remove the transport protection and any dealer decals, strip the adhesive residue, and do the decontamination wash and alcohol wipe before any film goes on. The only thing we ask is that the car not be run through a brush wash first, because that adds swirls we would then have to polish out." },
     ],
     nearbyCities: ["Sterling", "Ashburn", "Herndon", "Leesburg", "South Riding"],
@@ -304,12 +304,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "dealer",
     name: "Fairfax and Chantilly dealers",
     seoTitle: "New Car PPF for Route 50 and Fair Oaks Dealers | Chantilly, VA",
-    seoDescription: "Buying a new car on Route 50 or at Fair Oaks? Book STEK paint protection film for delivery week at our Chantilly, VA shop, 10 to 15 minutes from the dealer lot.",
+    seoDescription: "Buying a new car on Route 50 or at Fair Oaks? Book PURE PPF Crystal Series paint protection film for delivery week at our Chantilly, VA shop, 10 to 15 minutes from the dealer lot.",
     eyebrow: "Fairfax and Chantilly dealers",
     h1: "NEW-CAR PPF FOR FAIRFAX AND CHANTILLY DELIVERIES",
     intro: [
       "Route 50 from Fair Oaks out to Chantilly is the longest dealer strip in Fairfax County, with mainstream and luxury franchises on both sides of the highway and more around the Fair Oaks interchange with I-66 and the Fairfax County Parkway. It is also a heavy truck road, with gravel at every construction entrance and a steady stream of landscaping trailers and dump trucks. A new car bought here takes its first stones on the way out of the lot, and the hood edge and bumper on the cars that wait a season to see us prove it. The fix is to film the front before the first commute.",
-      "This is the page for anyone taking delivery on Route 50 or at Fair Oaks this week. Our shop is in Chantilly too, at 4215 Walney Rd off Route 28, so the drive is ten to fifteen minutes and a same-week install is easy to arrange. Below is how to time it, what to ask the finance office about their protection package before you sign, how a specialist install differs, and what each of the three STEK DYNOshield packages covers on a car that has never seen a highway.",
+      "This is the page for anyone taking delivery on Route 50 or at Fair Oaks this week. Our shop is in Chantilly too, at 4215 Walney Rd off Route 28, so the drive is ten to fifteen minutes and a same-week install is easy to arrange. Below is how to time it, what to ask the finance office about their protection package before you sign, how a specialist install differs, and what each of the three PURE PPF Crystal Series packages covers on a car that has never seen a highway.",
     ],
     drive: "From the Route 50 and Fair Oaks dealers, drive west on Route 50 to Route 28 north and follow it to Walney Road; depending on where you start it takes 10 to 15 minutes to reach our Chantilly shop.",
     reasons: [
@@ -330,10 +330,10 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     ],
     faqs: [
       { q: "You are in Chantilly and so is the dealer. Can you do it the same day I pick up?", a: "If your delivery is in the morning and the schedule has room, yes; tell us the appointment time when you request the quote and we will try. Otherwise the next morning at 9 AM is the standard plan, with a full front ready by late afternoon. Either way the car sees ten minutes of road before film goes on." },
-      { q: "The finance office said their film has a lifetime warranty. How does that compare?", a: "Ask what the lifetime warranty covers and excludes, and who honors it. STEK DYNOshield carries a 12-year manufacturer warranty against yellowing, cracking, peeling, and delamination, backed by the film maker rather than a dealer group, and we are the shop that installed it if anything ever needs a look." },
+      { q: "The finance office said their film has a lifetime warranty. How does that compare?", a: "Ask what the lifetime warranty covers and excludes, and who honors it. PURE PPF Crystal Series carries a 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing, backed by the film maker rather than a dealer group, and we are the shop that installed it if anything ever needs a look." },
       { q: "What do I tell the salesperson so the car is ready for film?", a: "Three things: no brush wash before delivery, no dealer-applied sealant or film, and leave the front license plate bracket off so we can film the bumper first and mount it afterward. If they have already applied a sealant, do not worry; we strip it from the panels we film during the decontamination wash." },
       { q: "I am buying a truck. Which package?", a: "Full front extended. Trucks ride high, so the hood and bumper face the airstream directly, and the rockers and door edges take the gravel kicked up by their own front tires. Extended covers all of it, and on a truck the install is one to two days depending on the size of the panels." },
-      { q: "Does PPF change the look of a brand-new car?", a: "On a clean install, no. DYNOshield is optically clear with no texture, so the only visible change is a slightly deeper gloss. Edges are wrapped under the hood lip and into the fender gaps rather than cut on the panel face, which is the detail that separates an invisible install from one you can find." },
+      { q: "Does PPF change the look of a brand-new car?", a: "On a clean install, no. Crystal Series is optically clear with no texture, so the only visible change is a slightly deeper gloss. Edges are wrapped under the hood lip and into the fender gaps rather than cut on the panel face, which is the detail that separates an invisible install from one you can find." },
     ],
     nearbyCities: ["Fairfax", "Chantilly", "Centreville", "Oakton", "Burke"],
     videoIds: ["n5mQVftEwfA", "LQ1iXlQpXGc"],
@@ -344,12 +344,12 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
     kind: "dealer",
     name: "Rockville Pike dealers",
     seoTitle: "New Car PPF for Rockville Pike Deliveries | Chantilly, VA Shop",
-    seoDescription: "Picking up a new car on Rockville Pike? Book STEK paint protection film for delivery week at our Chantilly, VA shop, about 35 minutes via I-270 and I-495.",
+    seoDescription: "Picking up a new car on Rockville Pike? Book PURE PPF Crystal Series paint protection film for delivery week at our Chantilly, VA shop, about 35 minutes via I-270 and I-495.",
     eyebrow: "Rockville Pike dealers",
     h1: "NEW-CAR PPF FOR ROCKVILLE PIKE DELIVERIES",
     intro: [
       "Rockville Pike is Maryland's dealer row, with franchise after franchise along Route 355 from Bethesda up through Rockville and Gaithersburg, covering nearly every brand sold in the region. The drive home from any of them is I-270, the Beltway, or the Pike itself, and all three are rough on new paint. I-270 is a truck route with lane work that never ends, I-495 crosses the American Legion Bridge in a cloud of concrete dust, and Route 355 is stop-and-go between construction sites in North Bethesda and Rockville Town Center. A car that waits a month to be filmed usually arrives with its first chips already in the bumper.",
-      "This page is for Maryland buyers picking up on the Pike this week who are willing to cross the river for a specialist install. Our shop is in Chantilly, VA, about 35 minutes by I-270 and I-495 to the Toll Road, and everything we do happens in that one bay. Below is how to time the install with your delivery date, how dealer protection add-ons differ from what we install, what to tell your salesperson, and what each STEK DYNOshield package covers. Because the car will be registered in Maryland, the tint rules that differ from Virginia's are addressed too.",
+      "This page is for Maryland buyers picking up on the Pike this week who are willing to cross the river for a specialist install. Our shop is in Chantilly, VA, about 35 minutes by I-270 and I-495 to the Toll Road, and everything we do happens in that one bay. Below is how to time the install with your delivery date, how dealer protection add-ons differ from what we install, what to tell your salesperson, and what each PURE PPF Crystal Series package covers. Because the car will be registered in Maryland, the tint rules that differ from Virginia's are addressed too.",
     ],
     drive: "From Rockville Pike, take I-270 south to I-495, cross the American Legion Bridge into Virginia, then follow the Toll Road or Route 7 west to Route 28 south and exit at Walney Road; outside rush hour it is about 35 minutes.",
     reasons: [
@@ -369,7 +369,7 @@ export const AUDIENCE_PAGES: AudiencePage[] = [
       { pkg: "fullFrontPlus", note: "Takes the full front package and adds the rockers, door edges, and door cups. For SUVs and trucks that park in Bethesda garages and spend winters on brined Montgomery County roads." },
     ],
     faqs: [
-      { q: "Is it worth driving from Rockville to Virginia for PPF?", a: "For a car you plan to keep, we think so, and a steady stream of Bethesda, Rockville, and Potomac customers agrees. You get STEK DYNOshield with a 12-year manufacturer warranty, patterns computer-cut for your exact trim, wrapped edges, and an install in a dust-controlled bay. The round trip is about 70 minutes outside rush hour." },
+      { q: "Is it worth driving from Rockville to Virginia for PPF?", a: "For a car you plan to keep, we think so, and a steady stream of Bethesda, Rockville, and Potomac customers agrees. You get PURE PPF Crystal Series with a 12-year manufacturer warranty, patterns computer-cut for your exact trim, wrapped edges, and an install in a dust-controlled bay. The round trip is about 70 minutes outside rush hour." },
       { q: "The dealer's protection package is already in my contract. Can I remove it?", a: "Ask the finance office before you sign; add-ons can be removed from the contract at that point, and after signing it depends on the dealer's policy. Either way we can still film the car. If a sealant was already applied, the decontamination wash and alcohol wipe strip it from the panels we film." },
       { q: "What should I tell the salesperson on the Pike before delivery?", a: "That you have a film appointment booked in Virginia, so no dealer-applied sealant or film, no brush wash before delivery, and leave the front plate bracket off so we can film the bumper first and mount the plate over the film. Maryland requires a front plate, so the bracket goes on at the end." },
       { q: "My car will be registered in Maryland. Does that change the film or the tint?", a: "Film is the same in both states; there are no rules on it. Tint is where the law differs: Maryland allows 35% VLT on all windows of a passenger car, so if you add GeoShield ceramic tint on the same visit, we cut to Maryland's limit for a Maryland-registered car. It takes two to three hours alongside the film." },

@@ -5,12 +5,12 @@ export interface Certification { name: string; short: string; url: string; produ
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    name: "STEK Automotive",
-    short: "STEK",
-    url: "https://stek-usa.com/",
-    product: "DYNOshield & DYNOmatt paint protection film",
-    what: "Self-healing, hydrophobic PPF cut on the manufacturer's pattern software for an edge-to-edge fit.",
-    warranty: "12-year manufacturer warranty against yellowing, cracking, and peeling.",
+    name: "PURE PPF",
+    short: "PURE PPF",
+    url: "https://www.pureprotectionfilm.com/",
+    product: "Crystal Series clear paint protection film",
+    what: "8 mil TPU film with a self-healing, hydrophobic ceramic topcoat, cut on pattern software for an edge-to-edge fit. Skyline Customs is an accredited PURE PPF installer.",
+    warranty: "12-year manufacturer warranty against bubbling, cracking, delamination, and discoloration.",
   },
   {
     name: "GeoShield Window Films",

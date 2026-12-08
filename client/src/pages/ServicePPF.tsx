@@ -56,7 +56,7 @@ const benefits = [
   { icon: Eye, title: "Invisible on the Car", desc: "Optically clear, no orange peel, no haze, edges wrapped under the panels. Nobody can tell the film is there until a rock bounces off it." },
   { icon: Droplets, title: "Hydrophobic Surface", desc: "Water, mud, and road grime bead off, so the car stays cleaner and washes with less rubbing and fewer wash-induced scratches." },
   { icon: Sun, title: "UV & Stain Resistance", desc: "Blocks the UV that oxidizes and fades paint, and takes the etching from bird droppings, bugs, and tree sap instead of your clear coat." },
-  { icon: Award, title: "12-Year Manufacturer Warranty", desc: "STEK DYNOshield is warrantied for 12 years against yellowing, cracking, peeling, and delamination, and our installs carry a lifetime craftsmanship warranty." },
+  { icon: Award, title: "12-Year Manufacturer Warranty", desc: "PURE PPF Crystal Series is warrantied for 12 years against bubbling, cracking, delamination, and yellowing, and our installs carry a lifetime craftsmanship warranty." },
 ];
 
 const process = [
@@ -104,8 +104,8 @@ export default function ServicePPF() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
-        title="Full Front PPF in Chantilly, VA | Paint Protection Film Near You | STEK"
-        description="Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield, 12-year warranty. 160+ five-star reviews. Partial and extended options. Free quotes."
+        title="Full Front PPF in Chantilly, VA | Paint Protection Film Near You | PURE PPF"
+        description="Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. 160+ five-star reviews. Partial and extended options. Free quotes."
         canonical={`${BASE_URL}/services/ppf`}
         jsonLd={[
           {
@@ -122,8 +122,8 @@ export default function ServicePPF() {
               "address": { "@type": "PostalAddress", "streetAddress": "4215 Walney Rd Suite 1A & B", "addressLocality": "Chantilly", "addressRegion": "VA", "postalCode": "20151", "addressCountry": "US" },
             },
             "areaServed": CITY_ORDER.map((c) => ({ "@type": "City", "name": `${c}, VA` })),
-            "brand": { "@type": "Brand", "name": "STEK DYNOshield" },
-            "description": "STEK DYNOshield paint protection film installed by certified technicians in Chantilly, VA. Partial front, full front, and full front extended coverage with a 12-year manufacturer warranty.",
+            "brand": { "@type": "Brand", "name": "PURE PPF Crystal Series" },
+            "description": "PURE PPF Crystal Series paint protection film installed by certified technicians in Chantilly, VA. Partial front, full front, and full front extended coverage with a 12-year manufacturer warranty.",
             "hasOfferCatalog": { "@type": "OfferCatalog", "name": "PPF packages", "itemListElement": PPF_PACKAGES.map((p) => ({ "@type": "Offer", "name": `${p.name} PPF`, "url": `${BASE_URL}/get-a-quote?service=ppf`, "itemOffered": { "@type": "Service", "name": `${p.name} paint protection film`, "description": p.coverage.join(", ") } })) },
             "review": [
               { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "author": { "@type": "Person", "name": "Marcus T." }, "reviewBody": "Got full front PPF on my BMW M4. The installation was flawless — you can't even tell it's there. Skyline's attention to detail is unmatched in Northern Virginia." },
@@ -177,10 +177,10 @@ export default function ServicePPF() {
               <span className="block text-3xl md:text-4xl xl:text-5xl text-zinc-300 mt-2">NEAR YOU IN CHANTILLY, VA</span>
             </h1>
             <p className="text-zinc-300 text-lg md:text-xl max-w-2xl leading-relaxed mb-6">
-              Northern Virginia's STEK-certified full front PPF installer. Hood, bumper, fenders, mirrors, and headlights in self-healing, invisible DYNOshield, computer-cut for your exact model and installed in a dust-controlled bay in Chantilly, with a 12-year manufacturer warranty on every install.
+              Northern Virginia's PURE PPF-accredited full front PPF installer. Hood, bumper, fenders, mirrors, and headlights in self-healing, invisible Crystal Series, computer-cut for your exact model and installed in a dust-controlled bay in Chantilly, with a 12-year manufacturer warranty on every install.
             </p>
             <div className="flex flex-wrap gap-2 mb-8 text-xs text-zinc-300">
-              {["Full front specialists", "STEK certified installer", "12-year film warranty", `5.0 ★ · ${reviewsPlus()} Google reviews`, "Computer-cut for your exact model", "Free quotes, usually within the hour"].map((t) => (
+              {["Full front specialists", "PURE PPF accredited installer", "12-year film warranty", `5.0 ★ · ${reviewsPlus()} Google reviews`, "Computer-cut for your exact model", "Free quotes, usually within the hour"].map((t) => (
                 <span key={t} className="border border-zinc-700 bg-black/30 px-3 py-1.5">{t}</span>
               ))}
             </div>
@@ -244,11 +244,11 @@ export default function ServicePPF() {
               Paint protection film, also called PPF or clear bra, is a thick, transparent urethane film bonded over your factory paint. When a rock comes off a truck on I-66 or Route 28, the film takes the hit and heals the mark instead of leaving a chip in your clear coat. It is the only product that physically stops rock chips; waxes, sealants, and ceramic coatings cannot.
             </p>
             <p>
-              At Skyline Customs we install one film, STEK DYNOshield, cut on the manufacturer's pattern software for your exact year and model, with edges wrapped under the panels so there is no visible line. Most customers protect the front end (hood, bumper, fenders, mirrors, headlights), and many add a ceramic coating on top for gloss and easy washing.
+              At Skyline Customs we install one film, PURE PPF Crystal Series, cut on the manufacturer's pattern software for your exact year and model, with edges wrapped under the panels so there is no visible line. Most customers protect the front end (hood, bumper, fenders, mirrors, headlights), and many add a ceramic coating on top for gloss and easy washing.
             </p>
           </div>
           <p className="text-zinc-400 text-sm mt-6">
-            Written and reviewed by Skyline's STEK-certified install team · Last reviewed {LAST_REVIEWED} ·{" "}
+            Written and reviewed by Skyline's PURE PPF-accredited install team · Last reviewed {LAST_REVIEWED} ·{" "}
             <Link href="/about#certifications" className="text-[#E85D04] underline hover:text-white">Our certifications</Link>
           </p>
         </div>
@@ -318,7 +318,7 @@ export default function ServicePPF() {
         <div className="container max-w-5xl">
           <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">PPF cost</p>
           <h2 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-6xl text-white mb-4">HOW PPF PRICING WORKS IN NORTHERN VIRGINIA</h2>
-          <p className="text-zinc-400 max-w-2xl mb-8">Your quote comes down to two things: how much of the car you cover and how big the car is. Every package includes the decontamination wash, computer-cut STEK DYNOshield, edge wrapping, and the 12-year warranty. We confirm the number at inspection, and nothing changes after that.</p>
+          <p className="text-zinc-400 max-w-2xl mb-8">Your quote comes down to two things: how much of the car you cover and how big the car is. Every package includes the decontamination wash, computer-cut PURE PPF Crystal Series, edge wrapping, and the 12-year warranty. We confirm the number at inspection, and nothing changes after that.</p>
           {promo && (
             <div className="border border-[#E85D04]/50 bg-[#E85D04]/10 p-4 mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
               <p className="text-white text-sm"><span className="text-[#E85D04] font-bold uppercase tracking-widest text-xs mr-2">{promo.title}</span>Every full-front PPF this month includes a free full-car ceramic coating. Spots are limited.</p>
@@ -346,25 +346,25 @@ export default function ServicePPF() {
       {/* Quote form right after the packages and the pricing explainer (the shared three-step form, PPF picked) */}
       <QuoteSection heading="GET YOUR EXACT PPF PRICE" text="Send the year, make, and model. We reply with the exact price for your car, usually within the hour, and the first open date in the bay." dataForm="quote-service" presetService="PPF" eyebrow="PPF quote" />
 
-      {/* STEK DYNOshield */}
+      {/* PURE PPF Crystal Series */}
       <section className="py-24 bg-[#111]">
         <div className="container max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Film We Use</p>
-              <h2 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-6xl text-white leading-none mb-6">STEK<br /><span className="text-[#E85D04]">DYNOshield</span></h2>
+              <h2 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-6xl text-white leading-none mb-6">PURE PPF<br /><span className="text-[#E85D04]">Crystal Series</span></h2>
               <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-                Not all PPF is the same. We exclusively install <strong className="text-white">STEK DYNOshield</strong>, a premium thermoplastic polyurethane film with a self-healing, hydrophobic top coat, chosen because it stays clear and glossy for years in Virginia sun and road salt.
+                Not all PPF is the same. We exclusively install <strong className="text-white">PURE PPF Crystal Series</strong>, an 8 mil thermoplastic polyurethane film with a 12-micron self-healing, hydrophobic ceramic topcoat, chosen because it stays crystal clear and glossy for years in Virginia sun and road salt. The urethane has been formulated and tested for over a decade for anti-yellowing.
               </p>
               <p className="text-zinc-400 leading-relaxed mb-8">
-                DYNOshield is backed by a <strong className="text-white">12-year manufacturer warranty</strong> against yellowing, cracking, peeling, and delamination, and that warranty is only valid when installed by a certified shop like ours. Prefer a satin look? Ask about matte (stealth) DYNOshield on the full front.
+                Crystal Series is backed by a <strong className="text-white">12-year manufacturer warranty</strong> against bubbling, cracking, delamination, and yellowing, and that warranty is only valid when an accredited PURE PPF installer like us puts it on. The manufacturer warranty covers the film on painted panels; the headlight film is backed by our own craftsmanship warranty. Prefer a satin look? Ask about PURE PPF Frost, the matte version, on the full front.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {[
                   { title: "Self-Healing", desc: "Light scratches and swirls vanish with heat from the sun or hot water." },
                   { title: "Hydrophobic Top Coat", desc: "Water and grime bead off, so the car stays cleaner between washes." },
                   { title: "Optical Clarity", desc: "No orange peel, no haze, and no yellowing over the life of the film." },
-                  { title: "12-Year Warranty", desc: "Manufacturer-backed against yellowing, cracking, peeling, and delamination." },
+                  { title: "12-Year Warranty", desc: "Manufacturer-backed against bubbling, cracking, delamination, and yellowing." },
                 ].map((feat) => (
                   <div key={feat.title} className="squircle border border-zinc-800 bg-[#0D0D0D] p-5">
                     <p className="text-[#E85D04] text-xs font-bold tracking-widest uppercase mb-1">{feat.title}</p>
@@ -378,9 +378,9 @@ export default function ServicePPF() {
                 <div className="w-20 h-1 bg-[#E85D04] mb-8" />
                 <p className="font-['Bebas_Neue',sans-serif] text-8xl text-white leading-none mb-2">12</p>
                 <p className="font-['Bebas_Neue',sans-serif] text-3xl text-[#E85D04] tracking-widest mb-6">YEAR WARRANTY</p>
-                <p className="text-zinc-400 text-sm max-w-xs leading-relaxed">Manufacturer-backed coverage against yellowing, cracking, peeling, and delamination, included with every STEK DYNOshield installation.</p>
+                <p className="text-zinc-400 text-sm max-w-xs leading-relaxed">Manufacturer-backed coverage against bubbling, cracking, delamination, and yellowing, included with every PURE PPF Crystal Series installation.</p>
                 <div className="w-20 h-1 bg-[#E85D04] mt-8" />
-                <p className="text-zinc-400 text-xs tracking-widest uppercase mt-6">STEK DYNOshield Film</p>
+                <p className="text-zinc-400 text-xs tracking-widest uppercase mt-6">PURE PPF Crystal Series Film</p>
               </div>
             </div>
           </div>
@@ -508,7 +508,7 @@ export default function ServicePPF() {
       <Footer />
       {promoLive && <ExitPrompt promoTitle={promo!.title ?? ""} promoTag={promoTagFor(promo!.title ?? "", promo!.slug ?? "promo")} />}
 
-      {!promoLive && <StickyContactBar quoteHref="#get-quote" quoteLabel="EXACT PRICE" service="ppf" title="Full front PPF, STEK DYNOshield, 12-year warranty" note="Free quote, usually within the hour" hideWhenVisibleId="ppf-hero-cta" cta="ppf" />}
+      {!promoLive && <StickyContactBar quoteHref="#get-quote" quoteLabel="EXACT PRICE" service="ppf" title="Full front PPF, PURE PPF Crystal Series, 12-year warranty" note="Free quote, usually within the hour" hideWhenVisibleId="ppf-hero-cta" cta="ppf" />}
 
       {/* The special's button stays on screen while reading, on every screen size; it steps aside while the hero button is in view */}
       {promoLive && (
@@ -517,7 +517,7 @@ export default function ServicePPF() {
             <div className="container max-w-6xl p-3 md:py-3 flex items-center gap-3 md:gap-6">
               <div className="flex-1 min-w-0 leading-tight">
                 <p className="text-[11px] md:text-sm font-bold truncate"><span className="text-white">{promoPriceTxt}</span><span className="text-zinc-400"> · </span><span className="text-[#E85D04]">{promo!.title}</span></p>
-                <p className="text-zinc-400 text-[11px] md:text-xs mt-0.5 truncate">Limited slots available{promo!.endDate && timeLeftLabel(promo!.endDate) ? ` · ${timeLeftLabel(promo!.endDate)}` : ""}<span className="hidden md:inline"> · STEK DYNOshield, 12-year warranty</span></p>
+                <p className="text-zinc-400 text-[11px] md:text-xs mt-0.5 truncate">Limited slots available{promo!.endDate && timeLeftLabel(promo!.endDate) ? ` · ${timeLeftLabel(promo!.endDate)}` : ""}<span className="hidden md:inline"> · PURE PPF Crystal Series, 12-year warranty</span></p>
               </div>
               <a href="tel:+17037754383" data-cta="ppf-sticky-call" aria-label="Call (703) 775-4383" className="inline-flex items-center gap-2 border border-zinc-700 hover:border-[#E85D04] text-white text-sm font-semibold px-3 md:px-4 py-3 whitespace-nowrap transition-colors"><Phone className="w-4 h-4 text-[#E85D04]" /><span className="hidden md:inline">(703) 775-4383</span></a>
               <Link href="/promo" data-cta="ppf-sticky" tabIndex={heroCtaVisible ? -1 : 0} className="cta shrink-0 bg-[#E85D04] text-black font-['Bebas_Neue',sans-serif] text-base md:text-xl tracking-widest px-4 md:px-8 py-3 hover:bg-orange-600 transition-colors whitespace-nowrap">CLAIM <span className="hidden md:inline">MY </span>SPOT</Link>

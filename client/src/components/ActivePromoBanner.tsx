@@ -109,7 +109,7 @@ export default function ActivePromoBanner({ compact = false }: { compact?: boole
   const trustRow = (className: string) => (
     <div className={`grid grid-cols-3 gap-3 ${className}`}>
       {[
-        { icon: Shield, label: "STEK Certified", sub: "12-yr warranty" },
+        { icon: Shield, label: "PURE PPF Accredited", sub: "12-yr warranty" },
         { icon: Star, label: `${(google?.rating ?? 5).toFixed(1)} on Google`, sub: reviewCount },
         { icon: CheckCircle, label: "Walk & Pay", sub: "Guaranteed" },
       ].map(({ icon: Icon, label, sub }, i) => (

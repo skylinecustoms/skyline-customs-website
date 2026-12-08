@@ -38,7 +38,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Tesla",
     brandPage: { name: "Tesla PPF", href: "/tesla-ppf" },
     seoTitle: "Tesla Model Y PPF in Chantilly, VA | Full Front Paint Protection",
-    seoDescription: "Paint protection film for the Tesla Model Y in Chantilly, VA. Full front STEK film cut around the cameras, the soft-paint problem explained, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Tesla Model Y in Chantilly, VA. Full front PURE PPF Crystal film cut around the cameras, the soft-paint problem explained, and what each package covers. Free quotes.",
     eyebrow: "Tesla Model Y",
     h1: "MODEL Y PAINT PROTECTION FILM",
     intro: [
@@ -49,7 +49,7 @@ export const MODEL_PAGES: ModelPage[] = [
       { title: "Front bumper, low and wide", desc: "The Model Y bumper sits close to the road and takes the gravel spray from the car ahead. Chips here show as white dots on every color except white." },
       { title: "The leading edge of the hood", desc: "Stones that clear the bumper land on the first six inches of the hood. This is where partial front stops and full front keeps going." },
       { title: "Mirror caps and headlights", desc: "Both face straight into the airstream. Pitted headlights yellow early, and mirror caps chip because they are plastic with thin paint." },
-      { title: "Soft paint everywhere", desc: "Tesla paint swirls from one brush wash and marks from a careless towel. The self-healing STEK top coat is why so many Model Y owners film the front." },
+      { title: "Soft paint everywhere", desc: "Tesla paint swirls from one brush wash and marks from a careless towel. The self-healing PURE PPF Crystal top coat is why so many Model Y owners film the front." },
     ],
     coverage: [
       { pkg: "partial", note: "Bumper, the leading 18 inches of the hood, the front edge of each fender, and the mirror caps. The film line sits partway up the hood; on white it disappears, on darker colors it is visible up close." },
@@ -82,7 +82,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Tesla",
     brandPage: { name: "Tesla PPF", href: "/tesla-ppf" },
     seoTitle: "Tesla Model 3 PPF in Chantilly, VA | Full Front Paint Protection",
-    seoDescription: "Paint protection film for the Tesla Model 3 in Chantilly, VA. Full front STEK film for the low bumper and thin paint, Highland and pre-refresh patterns, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Tesla Model 3 in Chantilly, VA. Full front PURE PPF Crystal film for the low bumper and thin paint, Highland and pre-refresh patterns, and what each package covers. Free quotes.",
     eyebrow: "Tesla Model 3",
     h1: "MODEL 3 PAINT PROTECTION FILM",
     intro: [
@@ -126,7 +126,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Tesla",
     brandPage: { name: "Tesla PPF", href: "/tesla-ppf" },
     seoTitle: "Cybertruck Full Front PPF in Chantilly, VA | Stainless Steel Film",
-    seoDescription: "Paint protection film for the Tesla Cybertruck in Chantilly, VA. Clear or satin STEK film on the stainless panels stops scratches and fingerprints. Free quotes.",
+    seoDescription: "Paint protection film for the Tesla Cybertruck in Chantilly, VA. Clear or satin PURE PPF Crystal film on the stainless panels stops scratches and fingerprints. Free quotes.",
     eyebrow: "Tesla Cybertruck",
     h1: "CYBERTRUCK PROTECTION FILM",
     intro: [
@@ -170,7 +170,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Porsche",
     brandPage: { name: "Porsche PPF", href: "/porsche-ppf" },
     seoTitle: "Porsche 911 PPF in Chantilly, VA | Full Front Paint Protection",
-    seoDescription: "Paint protection film for the Porsche 911 in Chantilly, VA. Full front STEK film for the 992 and 991, front-lift and sensor cutouts, PTS paint, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Porsche 911 in Chantilly, VA. Full front PURE PPF Crystal film for the 992 and 991, front-lift and sensor cutouts, PTS paint, and what each package covers. Free quotes.",
     eyebrow: "Porsche 911",
     h1: "911 PAINT PROTECTION FILM",
     intro: [
@@ -181,7 +181,7 @@ export const MODEL_PAGES: ModelPage[] = [
       { title: "The bumper and the intakes", desc: "The 911's bumper is one wide face with cooling intakes at gravel height. Stones strike the painted lips between the intakes first." },
       { title: "The front trunk lid", desc: "The frunk lid is low and long, and stones that clear the bumper land across it. On a 911 you see this panel every time you walk up." },
       { title: "Fenders and headlights", desc: "The headlights sit high on the fenders and pit from road grit. Full front covers both; the lights on a 911 are expensive to replace." },
-      { title: "Track and canyon miles", desc: "Tire pickup and marbles from a track day pepper the front end. The self-healing STEK top coat handles that kind of damage." },
+      { title: "Track and canyon miles", desc: "Tire pickup and marbles from a track day pepper the front end. The self-healing PURE PPF Crystal top coat handles that kind of damage." },
     ],
     coverage: [
       { pkg: "partial", note: "Bumper, the leading part of the frunk lid, fender edges, and mirrors. On a 911 the line across the lid is visible, which is why few owners stop here." },
@@ -216,11 +216,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "BMW",
     brandPage: { name: "BMW PPF", href: "/bmw-ppf" },
     seoTitle: "BMW X5 PPF in Chantilly, VA | Full Front Paint Protection Film",
-    seoDescription: "Paint protection film for the BMW X5 in Chantilly, VA. STEK full front film for the G05 and 2024 LCI nose, sensor cutouts, and what each package covers.",
+    seoDescription: "Paint protection film for the BMW X5 in Chantilly, VA. PURE PPF Crystal full front film for the G05 and 2024 LCI nose, sensor cutouts, and what each package covers.",
     eyebrow: "BMW X5",
     h1: "X5 PAINT PROTECTION FILM",
     intro: [
-      "The X5 is the BMW we see most often in Chantilly, and nearly all of them arrive straight from a dealer in Sterling or Tysons with under a hundred miles on the clock. That timing is right. The X5 sits tall enough that its hood and bumper face the spray from every truck on Route 28, and the big kidney grille surrounds are painted or chromed pieces that pit quickly. Full front STEK film goes on in a day and keeps the front end looking like the day it left the lot.",
+      "The X5 is the BMW we see most often in Chantilly, and nearly all of them arrive straight from a dealer in Sterling or Tysons with under a hundred miles on the clock. That timing is right. The X5 sits tall enough that its hood and bumper face the spray from every truck on Route 28, and the big kidney grille surrounds are painted or chromed pieces that pit quickly. Full front PURE PPF Crystal film goes on in a day and keeps the front end looking like the day it left the lot.",
       "This page walks through where an X5 actually takes damage in Northern Virginia traffic, what partial front, full front, and full front extended cover on this body, how we handle the parking sensors and surround-view camera in the nose, and which trims change the pattern. We cut for the exact year, because the 2024 facelift moved the headlights and reshaped the bumper, and a template from an older car does not fit.",
     ],
     hits: [
@@ -261,11 +261,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "BMW",
     brandPage: { name: "BMW PPF", href: "/bmw-ppf" },
     seoTitle: "BMW iX PPF in Chantilly, VA | Full Front Paint Protection Film",
-    seoDescription: "Paint protection film for the BMW iX in Chantilly, VA. STEK full front film around the sensor grille panel and sealed hood, and what each package covers.",
+    seoDescription: "Paint protection film for the BMW iX in Chantilly, VA. PURE PPF Crystal full front film around the sensor grille panel and sealed hood, and what each package covers.",
     eyebrow: "BMW iX",
     h1: "IX PAINT PROTECTION FILM",
     intro: [
-      "The iX is a different animal from the rest of the BMW lineup, and it needs a different approach to film. The grille is a closed panel full of sensors, the hood is not meant to be opened by the owner, and the body is a mix of painted metal and large unpainted plastic sections. The front still takes the same beating as anything else on the Dulles Toll Road, and the painted surfaces are the ones you pay to repair. Full front STEK film covers exactly those panels.",
+      "The iX is a different animal from the rest of the BMW lineup, and it needs a different approach to film. The grille is a closed panel full of sensors, the hood is not meant to be opened by the owner, and the body is a mix of painted metal and large unpainted plastic sections. The front still takes the same beating as anything else on the Dulles Toll Road, and the painted surfaces are the ones you pay to repair. Full front PURE PPF Crystal film covers exactly those panels.",
       "Below is what we see on iX owners' cars from Sterling and Fairfax, how the three packages land on this body, how we treat the sensor panel and the sealed hood, and what changed for the 2026 model year. If you have a delivery date, the best time to book is that same week, before the first stones on Route 28 find the bumper and the hood.",
     ],
     hits: [
@@ -306,11 +306,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "BMW",
     brandPage: { name: "BMW PPF", href: "/bmw-ppf" },
     seoTitle: "BMW M340i PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the BMW M340i in Chantilly, VA. STEK full front film for the M Sport bumper, G20 and 2023 LCI patterns, and what each package covers.",
+    seoDescription: "Paint protection film for the BMW M340i in Chantilly, VA. PURE PPF Crystal full front film for the M Sport bumper, G20 and 2023 LCI patterns, and what each package covers.",
     eyebrow: "BMW M340i",
     h1: "M340I PAINT PROTECTION FILM",
     intro: [
-      "The M340i wears the M Sport front end on a sedan that sits low, which means the painted bars across its lower intakes are the first thing a stone meets on I-66. BMW's metallic colors look deep because the clear coat is glossy, and a peppered bumper kills that look fast. Full front STEK film on an M340i takes a day and leaves no line on the hood, which matters on a car you look down at every morning.",
+      "The M340i wears the M Sport front end on a sedan that sits low, which means the painted bars across its lower intakes are the first thing a stone meets on I-66. BMW's metallic colors look deep because the clear coat is glossy, and a peppered bumper kills that look fast. Full front PURE PPF Crystal film on an M340i takes a day and leaves no line on the hood, which matters on a car you look down at every morning.",
       "Here is what we see on M340i sedans from the dealers in Fairfax and Sterling, how the three packages cover this body, where the sensors and the front camera sit, and how the 2023 facelift changed the pattern. If you want the short answer, it is full front with the edges wrapped, booked the week you take delivery, and a coating on top if you hate washing cars.",
     ],
     hits: [
@@ -336,7 +336,7 @@ export const MODEL_PAGES: ModelPage[] = [
     ],
     faqs: [
       { q: "Does the film cover the painted bars in the intakes?", a: "Yes. The bumper pattern follows every intake opening on the M Sport fascia, so the painted lips are covered and the openings behind them stay clear for the radiators. That is where an M340i chips first, so we spend the most time there." },
-      { q: "Will the film dull a dark metallic color?", a: "No. STEK DYNOshield is optically clear and the gloss top coat reads like fresh clear coat. On a dark metallic BMW the color looks the same the day it leaves; the difference is that it still looks that way after two winters on Route 28." },
+      { q: "Will the film dull a dark metallic color?", a: "No. PURE PPF Crystal Series is optically clear and the gloss top coat reads like fresh clear coat. On a dark metallic BMW the color looks the same the day it leaves; the difference is that it still looks that way after two winters on Route 28." },
       { q: "How long does an M340i take?", a: "Full front is one day in the bay. Add a day for full front extended, and another if you want a Gtechniq ceramic coating over the film. We confirm your pickup time at drop-off so you can plan the ride home." },
       { q: "Can you do the carbon mirror caps?", a: "Yes. The carbon fiber caps from the M Performance catalog are covered by their own film piece, which protects the clear coat over the weave from chipping. If the caps are painted, the standard mirror pattern applies and the result looks the same." },
       { q: "Is PPF worth it if I plan to sell in three years?", a: "Yes, and that is a common timeline for an M340i. A front end without chips is the first thing a buyer or an appraiser looks at, and the film can stay on or be removed depending on what the next owner wants. Either way the paint underneath is factory." },
@@ -350,11 +350,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Chevrolet",
     brandPage: { name: "Corvette PPF", href: "/corvette-ppf" },
     seoTitle: "Corvette C8 PPF in Chantilly, VA | Stingray, Z06 & E-Ray Film",
-    seoDescription: "Paint protection film for the C8 Corvette in Chantilly, VA. STEK full front film for Stingray, Z06, and E-Ray, front lift cars, and what each package covers.",
+    seoDescription: "Paint protection film for the C8 Corvette in Chantilly, VA. PURE PPF Crystal full front film for Stingray, Z06, and E-Ray, front lift cars, and what each package covers.",
     eyebrow: "Chevrolet Corvette C8",
     h1: "C8 CORVETTE PROTECTION FILM",
     intro: [
-      "A C8 nose is a few inches off the pavement, the front trunk lid is wide and nearly flat, and the whole front clip is one big painted shape with no trim to hide a chip. Every Corvette that comes into our Chantilly shop unprotected has the same peppering across the lower fascia. We film Stingray, Z06, and E-Ray cars with STEK DYNOshield cut for each front end, and it is the single most common Corvette job we do.",
+      "A C8 nose is a few inches off the pavement, the front trunk lid is wide and nearly flat, and the whole front clip is one big painted shape with no trim to hide a chip. Every Corvette that comes into our Chantilly shop unprotected has the same peppering across the lower fascia. We film Stingray, Z06, and E-Ray cars with PURE PPF Crystal Series cut for each front end, and it is the single most common Corvette job we do.",
       "This page covers the panels a C8 loses first on Route 28 and the Beltway, how partial front, full front, and full front extended map onto a mid-engine body, what we do about the front lift and the splitter, and which trims change the pattern. Most owners book within the first month of ownership, and the ones who wait usually wish they had not.",
     ],
     hits: [
@@ -395,11 +395,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Mercedes-Benz",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Mercedes GLE PPF in Chantilly, VA | Full Front Paint Protection",
-    seoDescription: "Paint protection film for the Mercedes-Benz GLE in Chantilly, VA. STEK full front film for GLE 350 to AMG GLE 63 S, SUV and Coupe, and what each package covers.",
+    seoDescription: "Paint protection film for the Mercedes-Benz GLE in Chantilly, VA. PURE PPF Crystal full front film for GLE 350 to AMG GLE 63 S, SUV and Coupe, and what each package covers.",
     eyebrow: "Mercedes-Benz GLE",
     h1: "GLE PAINT PROTECTION FILM",
     intro: [
-      "The GLE is the Mercedes we film most, and the GLE 53 Coupe in our gallery is typical: a tall, upright nose with a huge grille, a flat hood, and a bumper that dealers in Tysons and Chantilly hand over without a scratch on it. That upright face is exactly what gravel on the Dulles Toll Road is aimed at. Full front STEK film on a GLE covers the hood, fenders, bumper, mirrors, lights, and pillars and is done in a day.",
+      "The GLE is the Mercedes we film most, and the GLE 53 Coupe in our gallery is typical: a tall, upright nose with a huge grille, a flat hood, and a bumper that dealers in Tysons and Chantilly hand over without a scratch on it. That upright face is exactly what gravel on the Dulles Toll Road is aimed at. Full front PURE PPF Crystal film on a GLE covers the hood, fenders, bumper, mirrors, lights, and pillars and is done in a day.",
       "What follows is where a GLE picks up chips in Northern Virginia, how the three packages fit both the SUV and the Coupe body, how we work around the parking sensors and the radar behind the star, and which trims change the bumper. The AMG cars get their own patterns, and so do the 2024 facelift models, so have the year and trim handy when you book.",
     ],
     hits: [
@@ -440,11 +440,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Toyota",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Toyota 4Runner PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Toyota 4Runner in Chantilly, VA. STEK full front film for the new body, Trailhunter and TRD trims, and what each package covers.",
+    seoDescription: "Paint protection film for the Toyota 4Runner in Chantilly, VA. PURE PPF Crystal full front film for the new body, Trailhunter and TRD trims, and what each package covers.",
     eyebrow: "Toyota 4Runner",
     h1: "4RUNNER PAINT PROTECTION FILM",
     intro: [
-      "The sixth-generation 4Runner has a tall, blunt front end and a hood you can set a toolbox on, and both of them get hammered on Route 28 and the gravel roads out past Route 50. The Trailhunter in our gallery came in the week it was delivered, which is the right call: a 4Runner that waits a season has chips in the hood and the bumper corners before its first oil change. Full front STEK film takes a day and covers the panels that matter.",
+      "The sixth-generation 4Runner has a tall, blunt front end and a hood you can set a toolbox on, and both of them get hammered on Route 28 and the gravel roads out past Route 50. The Trailhunter in our gallery came in the week it was delivered, which is the right call: a 4Runner that waits a season has chips in the hood and the bumper corners before its first oil change. Full front PURE PPF Crystal film takes a day and covers the panels that matter.",
       "This page explains where a 4Runner takes damage in Northern Virginia, what each of our three packages covers on this body, how we handle the Trailhunter's high-mount intake and the off-road trims' unpainted sections, and which trims change the pattern. If you plan to use the truck the way Toyota built it, read the extended package note before you decide.",
     ],
     hits: [
@@ -485,11 +485,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Toyota",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Toyota Tacoma PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Toyota Tacoma in Chantilly, VA. STEK full front film for the new truck, the hood scoop, TRD trims, and what each package covers.",
+    seoDescription: "Paint protection film for the Toyota Tacoma in Chantilly, VA. PURE PPF Crystal full front film for the new truck, the hood scoop, TRD trims, and what each package covers.",
     eyebrow: "Toyota Tacoma",
     h1: "TACOMA PAINT PROTECTION FILM",
     intro: [
-      "The fourth-generation Tacoma has a higher, squarer hood than the truck it replaced, and on the TRD trims it carries a scoop in the middle. That hood faces straight into whatever the dump trucks on Route 28 and I-95 are dropping. The painted bumper corners and the hood edge chip first; the lower bumper is plastic and shrugs it off. Full front STEK film on a Tacoma covers the painted pieces and is finished in a day.",
+      "The fourth-generation Tacoma has a higher, squarer hood than the truck it replaced, and on the TRD trims it carries a scoop in the middle. That hood faces straight into whatever the dump trucks on Route 28 and I-95 are dropping. The painted bumper corners and the hood edge chip first; the lower bumper is plastic and shrugs it off. Full front PURE PPF Crystal film on a Tacoma covers the painted pieces and is finished in a day.",
       "Below is where a Tacoma loses paint around Chantilly, how the three packages lay out on this truck, how we deal with the hood scoop, the sensors, and the Trailhunter's intake, and which trims use which pattern. The TRD in our gallery was filmed with a Gtechniq coating on top, which is the setup most Tacoma owners pick once they see how it washes.",
     ],
     hits: [
@@ -530,11 +530,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Ford",
     brandPage: { name: "Bronco PPF", href: "/bronco-ppf" },
     seoTitle: "Ford Bronco PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Ford Bronco in Chantilly, VA. STEK full front film for painted hood, fenders, bumper, Badlands to Raptor, and each package.",
+    seoDescription: "Paint protection film for the Ford Bronco in Chantilly, VA. PURE PPF Crystal full front film for painted hood, fenders, bumper, Badlands to Raptor, and each package.",
     eyebrow: "Ford Bronco",
     h1: "BRONCO PAINT PROTECTION FILM",
     intro: [
-      "A Bronco is built to be scratched, which is exactly why owners film the parts that are not supposed to be. The hood is flat and painted, the fenders are painted above the flares, and on most trims the front bumper has painted sections between the plastic. Those are the pieces that show every stone from Route 28 and every branch on a trail. The Bronco in our gallery got full front STEK film with a ceramic coating, and that combination is what we suggest for most of them.",
+      "A Bronco is built to be scratched, which is exactly why owners film the parts that are not supposed to be. The hood is flat and painted, the fenders are painted above the flares, and on most trims the front bumper has painted sections between the plastic. Those are the pieces that show every stone from Route 28 and every branch on a trail. The Bronco in our gallery got full front PURE PPF Crystal film with a ceramic coating, and that combination is what we suggest for most of them.",
       "This page covers where a Bronco picks up chips in Northern Virginia, what each package means on a body with removable doors and trail sights on the hood, how we handle the modular bumper and the Raptor's wider nose, and which trims change the pattern. If you take the doors off in summer, read the extended package section twice before you choose.",
     ],
     hits: [
@@ -576,7 +576,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Jeep",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Jeep Wrangler PPF in Chantilly, VA | Hood and Nose Protection",
-    seoDescription: "PPF for the Jeep Wrangler JL in Chantilly, VA. STEK film on the flat hood, grille, and A-pillars, cut around the latches and the 4xe charge door. Free quotes.",
+    seoDescription: "PPF for the Jeep Wrangler JL in Chantilly, VA. PURE PPF Crystal film on the flat hood, grille, and A-pillars, cut around the latches and the 4xe charge door. Free quotes.",
     eyebrow: "Jeep Wrangler",
     h1: "WRANGLER PAINT PROTECTION FILM",
     intro: [
@@ -587,7 +587,7 @@ export const MODEL_PAGES: ModelPage[] = [
       { title: "The flat leading edge of the hood", desc: "The JL hood is a horizontal shelf with a vertical lip at the front. Stones hit that lip head-on, and because the panel is flat, every chip is in plain view from the driver's seat." },
       { title: "Grille frame and headlight rings", desc: "The painted grille surround sits level with the tailgate of the pickup ahead of you. Gravel and ice chunks off I-66 land on the bars between the seven slots and on the round headlight bezels." },
       { title: "Windshield frame and A-pillars", desc: "With the glass that upright, grit that clears the hood hits the painted frame around it. Those pillars are thin and hard to repaint without a visible blend into the roof." },
-      { title: "Pinstriping from the trail", desc: "Branches on a fire road scratch the doors, rockers, and rear quarters in long lines. The self-healing top coat of STEK DYNOshield takes those light scratches out in the sun, which is why Wrangler owners add the door package." },
+      { title: "Pinstriping from the trail", desc: "Branches on a fire road scratch the doors, rockers, and rear quarters in long lines. The self-healing top coat of PURE PPF Crystal Series takes those light scratches out in the sun, which is why Wrangler owners add the door package." },
     ],
     coverage: [
       { pkg: "partial", note: "On most Wranglers the front bumper is textured black plastic that does not take film, so partial front here means the leading 18 inches of the hood, the painted fender tops ahead of the flares, and the mirror caps where they are body color. A visible line sits across the hood." },
@@ -621,7 +621,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Jeep",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Jeep Grand Cherokee PPF in Chantilly, VA | Full Front Film",
-    seoDescription: "PPF for the Jeep Grand Cherokee and Grand Cherokee L in Chantilly, VA. Full front STEK film cut around the radar, sensors, and 4xe charge door. Free quotes.",
+    seoDescription: "PPF for the Jeep Grand Cherokee and Grand Cherokee L in Chantilly, VA. Full front PURE PPF Crystal film cut around the radar, sensors, and 4xe charge door. Free quotes.",
     eyebrow: "Jeep Grand Cherokee",
     h1: "GRAND CHEROKEE PAINT PROTECTION FILM",
     intro: [
@@ -666,7 +666,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Cadillac",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Cadillac Escalade PPF in Chantilly, VA | Full Front Film",
-    seoDescription: "PPF for the Cadillac Escalade and ESV in Chantilly, VA. Full front STEK film for the tall hood, big headlights, and Super Cruise sensors. Free quotes.",
+    seoDescription: "PPF for the Cadillac Escalade and ESV in Chantilly, VA. Full front PURE PPF Crystal film for the tall hood, big headlights, and Super Cruise sensors. Free quotes.",
     eyebrow: "Cadillac Escalade",
     h1: "ESCALADE PAINT PROTECTION FILM",
     intro: [
@@ -699,7 +699,7 @@ export const MODEL_PAGES: ModelPage[] = [
       { q: "Does the film affect Super Cruise?", a: "No. Super Cruise relies on cameras, radar, and GPS mapping, and none of those windows are filmed. The pattern is cut around the crest radar, the grille camera, and every bumper sensor. Owners drive home on I-66 with hands-free working exactly as it did." },
       { q: "Is the Escalade too big for a one-day install?", a: "Full front is still one day, even on an ESV, because the front end is the same size. Full front extended with four long doors and rockers runs into a second day, and adding a coating on top makes it two to three." },
       { q: "Can you film the headlights?", a: "Yes, and on an Escalade we strongly suggest it. The vertical lamps are included in full front. Film keeps the lenses from pitting and yellowing, and it is far cheaper than a replacement lamp on this truck." },
-      { q: "I have a black Escalade. Will the film show?", a: "Not on a properly prepared surface. We correct the paint first so no swirls are trapped under the film, wrap every edge, and the gloss DYNOshield disappears. A satin front is available if you want a stealth look on black." },
+      { q: "I have a black Escalade. Will the film show?", a: "Not on a properly prepared surface. We correct the paint first so no swirls are trapped under the film, wrap every edge, and the gloss Crystal Series disappears. A satin front is available if you want a stealth look on black." },
       { q: "Which trims have a different front end?", a: "The Escalade-V has its own bumper and grille, and the 2025 refresh changed the fascia and lights for every trim. Sport trims use black trim in place of bright work but share the body. We cut the pattern for your exact year and trim." },
     ],
     photoMatch: /escalade/i,
@@ -711,7 +711,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Lucid",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Lucid Air PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "PPF for the Lucid Air in Chantilly, VA. Full front STEK film for the low nose, wide frunk lid, and sensor array on Pure, Touring, GT, and Sapphire. Free quotes.",
+    seoDescription: "PPF for the Lucid Air in Chantilly, VA. Full front PURE PPF Crystal film for the low nose, wide frunk lid, and sensor array on Pure, Touring, GT, and Sapphire. Free quotes.",
     eyebrow: "Lucid Air",
     h1: "LUCID AIR PAINT PROTECTION FILM",
     intro: [
@@ -743,7 +743,7 @@ export const MODEL_PAGES: ModelPage[] = [
     faqs: [
       { q: "Will the film interfere with DreamDrive or the sensors?", a: "No. The camera and radar windows in the nose are cut out of the pattern before the film ever reaches the car, and the windshield camera is not touched. Lane keeping, adaptive cruise, and the parking cameras behave exactly as they did before the install." },
       { q: "Should I film the Air before I drive it much?", a: "Yes, within the first couple of weeks is ideal. Fresh paint has nothing to hide, and the film goes on invisibly. Owners often drive straight to our Chantilly shop after delivery, and the car leaves with the nose protected the same day." },
-      { q: "Does the film show on a dark Air?", a: "Gloss DYNOshield is invisible on a corrected surface, and we correct the paint before film on every Air. Edges wrap under the lid and into the arches, so there is no line to find on Infinite Black or Quantum Grey." },
+      { q: "Does the film show on a dark Air?", a: "Gloss Crystal Series is invisible on a corrected surface, and we correct the paint before film on every Air. Edges wrap under the lid and into the arches, so there is no line to find on Infinite Black or Quantum Grey." },
       { q: "Can you add a ceramic coating to a Lucid?", a: "Yes. Gtechniq Crystal Serum Light or Ultra goes over the film and the rest of the paint so the finish beads water and washes with a rinse. Most Air owners add it, since the car's size makes hand washing a project." },
       { q: "How long does an Air take?", a: "Full front is one day. Full front extended, with the long doors and rockers, is usually two. Adding a ceramic coating over everything adds another day for the cure. We give you a firm pickup time at drop-off." },
     ],
@@ -756,7 +756,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Acura",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Acura Integra Type S PPF in Chantilly, VA | Full Front Film",
-    seoDescription: "PPF for the Acura Integra Type S in Chantilly, VA. Full front STEK film for the wide fenders, mesh grille, and vented hood, cut for the Type S. Free quotes.",
+    seoDescription: "PPF for the Acura Integra Type S in Chantilly, VA. Full front PURE PPF Crystal film for the wide fenders, mesh grille, and vented hood, cut for the Type S. Free quotes.",
     eyebrow: "Acura Integra Type S",
     h1: "INTEGRA TYPE S PAINT PROTECTION FILM",
     intro: [
@@ -800,7 +800,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Nissan",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Nissan GT-R PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "PPF for the Nissan GT-R R35 in Chantilly, VA. Full front STEK film for the wide nose, fender vents, and splitter, with Premium, T-Spec, and NISMO cuts.",
+    seoDescription: "PPF for the Nissan GT-R R35 in Chantilly, VA. Full front PURE PPF Crystal film for the wide nose, fender vents, and splitter, with Premium, T-Spec, and NISMO cuts.",
     eyebrow: "Nissan GT-R",
     h1: "GT-R PAINT PROTECTION FILM",
     intro: [
@@ -845,7 +845,7 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Rivian",
     brandPage: { name: "Rivian PPF", href: "/rivian-ppf" },
     seoTitle: "Rivian R1S PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "PPF for the Rivian R1S in Chantilly, VA. Full front STEK film for the flat hood, oval headlights, and cameras, with Gen 1 and Gen 2 patterns. Free quotes.",
+    seoDescription: "PPF for the Rivian R1S in Chantilly, VA. Full front PURE PPF Crystal film for the flat hood, oval headlights, and cameras, with Gen 1 and Gen 2 patterns. Free quotes.",
     eyebrow: "Rivian R1S",
     h1: "R1S PAINT PROTECTION FILM",
     intro: [
@@ -890,11 +890,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Ford",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Ford F-150 PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Ford F-150 in Chantilly, VA. STEK full front film for the tall hood and painted bumper, XLT to Raptor and Lightning patterns, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Ford F-150 in Chantilly, VA. PURE PPF Crystal full front film for the tall hood and painted bumper, XLT to Raptor and Lightning patterns, and what each package covers. Free quotes.",
     eyebrow: "Ford F-150",
     h1: "F-150 PAINT PROTECTION FILM",
     intro: [
-      "The F-150 is the truck in every contractor lot off Route 28 and in half the driveways in Loudoun, and it has the tallest hood of anything we film regularly. That hood sits at the height of a dump truck tailgate, so what comes off the trucks on I-95 and the Prince William Parkway lands on top of it instead of underneath. The painted bumper corners and the hood edge chip first, and on a work truck they chip within the first season. Full front STEK film covers the panels that matter and goes on in a day.",
+      "The F-150 is the truck in every contractor lot off Route 28 and in half the driveways in Loudoun, and it has the tallest hood of anything we film regularly. That hood sits at the height of a dump truck tailgate, so what comes off the trucks on I-95 and the Prince William Parkway lands on top of it instead of underneath. The painted bumper corners and the hood edge chip first, and on a work truck they chip within the first season. Full front PURE PPF Crystal film covers the panels that matter and goes on in a day.",
       "This page covers where an F-150 picks up damage around Northern Virginia, what each of our three packages means on a truck this size, how we handle the sensors, the tow mirrors, and the 2024 refresh, and which trims change the pattern. If the truck tows a trailer or sees a job site, read the extended package note before you decide.",
     ],
     hits: [
@@ -935,11 +935,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Toyota",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Toyota Tundra PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Toyota Tundra in Chantilly, VA. STEK full front film for the third-generation truck, SR5 to Capstone and TRD Pro, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Toyota Tundra in Chantilly, VA. PURE PPF Crystal full front film for the third-generation truck, SR5 to Capstone and TRD Pro, and what each package covers. Free quotes.",
     eyebrow: "Toyota Tundra",
     h1: "TUNDRA PAINT PROTECTION FILM",
     intro: [
-      "The third-generation Tundra has one of the tallest, squarest front ends on the road, with a grille that fills most of it and a hood that sits level with the bed of the truck in front of you. On Route 28 and I-95, where the dump trucks and gravel haulers run, that hood takes everything they drop. The painted bumper corners and the hood edge chip first, and a Tundra that waits a season shows it. Full front STEK film covers the painted panels and is finished in a day.",
+      "The third-generation Tundra has one of the tallest, squarest front ends on the road, with a grille that fills most of it and a hood that sits level with the bed of the truck in front of you. On Route 28 and I-95, where the dump trucks and gravel haulers run, that hood takes everything they drop. The painted bumper corners and the hood edge chip first, and a Tundra that waits a season shows it. Full front PURE PPF Crystal film covers the painted panels and is finished in a day.",
       "Below is where a Tundra loses paint around Chantilly, how our three packages lay out on this truck, how we handle the sensors, the TRD Pro hood, and the tow mirrors, and which trims use which pattern. The i-FORCE and the i-FORCE MAX hybrid share the sheet metal, so the powertrain does not change anything; the trim does.",
     ],
     hits: [
@@ -966,7 +966,7 @@ export const MODEL_PAGES: ModelPage[] = [
     ],
     faqs: [
       { q: "Does the film go over the raised section on the TRD Pro hood?", a: "Yes. The hood pattern for the TRD Pro follows the raised section so the film sits flat over every contour without stretching over a gap. It looks like paint, and the whole hood is one piece with no seam." },
-      { q: "I use the Tundra for work. Does PPF hold up?", a: "That is what it is for. Gravel lots, trailers, and brush washes all throw abuse at the front, and the film takes it instead of the paint. Light scratches heal in the sun, and the STEK DYNOshield film carries a 12-year manufacturer warranty." },
+      { q: "I use the Tundra for work. Does PPF hold up?", a: "That is what it is for. Gravel lots, trailers, and brush washes all throw abuse at the front, and the film takes it instead of the paint. Light scratches heal in the sun, and the PURE PPF Crystal Series film carries a 12-year manufacturer warranty." },
       { q: "Does PPF affect Toyota Safety Sense or the parking sensors?", a: "No. The radar behind the emblem, the sensors in the bumper, and the grille camera all have their windows cut out of the pattern. Adaptive cruise, pre-collision braking, and the panoramic camera are unchanged." },
       { q: "How long does a Tundra take?", a: "Full front is one day. The extended package on a CrewMax adds a second morning for the long rockers and four door edges, and a ceramic coating over the film adds a day. Drop off at nine and most trucks are done the same afternoon." },
       { q: "Will a lift or bigger tires change the job?", a: "Not for the film. The front patterns cover the same painted panels at any ride height. Bigger tires do throw more at the fenders and rockers, which is why lifted Tundras usually take the extended package." },
@@ -980,11 +980,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Toyota",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Toyota RAV4 PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Toyota RAV4 in Chantilly, VA. STEK full front film for the low bumper and short hood, hybrid and gas, LE to TRD Off-Road, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Toyota RAV4 in Chantilly, VA. PURE PPF Crystal full front film for the low bumper and short hood, hybrid and gas, LE to TRD Off-Road, and what each package covers. Free quotes.",
     eyebrow: "Toyota RAV4",
     h1: "RAV4 PAINT PROTECTION FILM",
     intro: [
-      "The RAV4 is the family commuter of Northern Virginia, and most of them spend their day in the right lane of I-66 or on the Dulles Toll Road behind trucks. The bumper sits lower than the rest of the SUV lineup and the hood is short, so stones that would miss a tall truck hit a RAV4 square. On white and silver you notice it late; on Blueprint, Magnetic Gray, or black you notice it the first spring. Full front STEK film on a RAV4 is a one-day install and covers every panel that takes a hit.",
+      "The RAV4 is the family commuter of Northern Virginia, and most of them spend their day in the right lane of I-66 or on the Dulles Toll Road behind trucks. The bumper sits lower than the rest of the SUV lineup and the hood is short, so stones that would miss a tall truck hit a RAV4 square. On white and silver you notice it late; on Blueprint, Magnetic Gray, or black you notice it the first spring. Full front PURE PPF Crystal film on a RAV4 is a one-day install and covers every panel that takes a hit.",
       "This page covers where a RAV4 picks up chips around Chantilly, what each of our three packages means on this body, how the film works around the sensors and the front camera, and which trims change the bumper. Hybrid, plug-in hybrid, and gas cars share the sheet metal within a generation, so the trim and the year are what we ask for when you book.",
     ],
     hits: [
@@ -1025,11 +1025,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Toyota",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Toyota Highlander PPF in Chantilly, VA | Full Front Protection",
-    seoDescription: "Paint protection film for the Toyota Highlander in Chantilly, VA. STEK full front film for the fourth-generation body, LE to Platinum and XSE, hybrid and gas, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Toyota Highlander in Chantilly, VA. PURE PPF Crystal full front film for the fourth-generation body, LE to Platinum and XSE, hybrid and gas, and what each package covers. Free quotes.",
     eyebrow: "Toyota Highlander",
     h1: "HIGHLANDER PAINT PROTECTION FILM",
     intro: [
-      "The Highlander is a three-row commuter in Northern Virginia, and it spends its week on I-495 and Route 7 and its weekends in the carpool lane at a soccer field. The nose is upright with a wide grille, the hood is long and flat, and the bumper is body color on every trim, so the whole front face takes the gravel from the trucks on Route 28. Full front STEK film on a Highlander is a one-day install and covers the hood, fenders, bumper, mirrors, lights, and pillars.",
+      "The Highlander is a three-row commuter in Northern Virginia, and it spends its week on I-495 and Route 7 and its weekends in the carpool lane at a soccer field. The nose is upright with a wide grille, the hood is long and flat, and the bumper is body color on every trim, so the whole front face takes the gravel from the trucks on Route 28. Full front PURE PPF Crystal film on a Highlander is a one-day install and covers the hood, fenders, bumper, mirrors, lights, and pillars.",
       "Below is where a Highlander picks up chips around Chantilly, how the three packages lay out on this body, how we handle the sensors and the front camera, and which trims change the bumper. The hybrid and the gas car share the sheet metal, and the larger Grand Highlander is a different vehicle with its own patterns, so tell us which one you have.",
     ],
     hits: [
@@ -1070,18 +1070,18 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Porsche",
     brandPage: { name: "Porsche PPF", href: "/porsche-ppf" },
     seoTitle: "Porsche Cayenne PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Porsche Cayenne in Chantilly, VA. Full front STEK film for the SUV and the Coupe, E-Hybrid to Turbo GT, sensor cutouts, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Porsche Cayenne in Chantilly, VA. Full front PURE PPF Crystal film for the SUV and the Coupe, E-Hybrid to Turbo GT, sensor cutouts, and what each package covers. Free quotes.",
     eyebrow: "Porsche Cayenne",
     h1: "CAYENNE PAINT PROTECTION FILM",
     intro: [
-      "The Cayenne is the Porsche we see most from the McLean and Great Falls side of the county, and nearly all of them commute on the Dulles Toll Road or I-495 through Tysons. Porsche paint is thin and the Cayenne's nose is wide and upright, with three big intakes at gravel height and a long hood above them. A chip on a Cayenne is not a touch-up job; the bumper blends into the fenders and the colors are layered. Full front STEK film keeps the factory paint in place and goes on in a day.",
+      "The Cayenne is the Porsche we see most from the McLean and Great Falls side of the county, and nearly all of them commute on the Dulles Toll Road or I-495 through Tysons. Porsche paint is thin and the Cayenne's nose is wide and upright, with three big intakes at gravel height and a long hood above them. A chip on a Cayenne is not a touch-up job; the bumper blends into the fenders and the colors are layered. Full front PURE PPF Crystal film keeps the factory paint in place and goes on in a day.",
       "This page covers where a Cayenne takes damage in Northern Virginia, what each of our three packages means on the SUV and the Coupe, how we handle the sensors and the camera, and which trims change the bumper. The 2024 facelift brought a new front end, so have the year ready when you book.",
     ],
     hits: [
       { title: "The three intakes and the painted bars between them", desc: "The Cayenne's bumper is mostly intake, and the painted lips between and above the openings take stones squarely. On the GTS and Turbo the openings are larger and the painted bars thinner." },
       { title: "The long hood", desc: "The Cayenne hood is long and nearly flat, and stones that clear the bumper land across the front third of it. On Jet Black or Carrara White it is the first thing you see as you walk up." },
       { title: "Headlights and mirrors", desc: "The headlights are large, expensive, and sit at the corners where grit hits them. The mirrors ride wide on a Cayenne and chip at the leading edge. Full front covers both." },
-      { title: "Soft paint that marks in a wash", desc: "Porsche clear coat swirls from a brush wash and marks from a careless towel. The self-healing STEK top coat is why so many Cayenne owners film the front even before the first chip." },
+      { title: "Soft paint that marks in a wash", desc: "Porsche clear coat swirls from a brush wash and marks from a careless towel. The self-healing PURE PPF Crystal top coat is why so many Cayenne owners film the front even before the first chip." },
     ],
     coverage: [
       { pkg: "partial", note: "Bumper, the first 18 inches of the hood, the fender edges, and the mirror housings. On a Cayenne the line crosses the hood in plain view, which is why few owners stop here." },
@@ -1115,18 +1115,18 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Porsche",
     brandPage: { name: "Porsche PPF", href: "/porsche-ppf" },
     seoTitle: "Porsche Macan PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Porsche Macan in Chantilly, VA. Full front STEK film for the gas Macan and the Macan Electric, T to GTS and Turbo, sensor cutouts, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Porsche Macan in Chantilly, VA. Full front PURE PPF Crystal film for the gas Macan and the Macan Electric, T to GTS and Turbo, sensor cutouts, and what each package covers. Free quotes.",
     eyebrow: "Porsche Macan",
     h1: "MACAN PAINT PROTECTION FILM",
     intro: [
-      "The Macan is the most common Porsche on the Dulles Toll Road, and its nose sits lower than the Cayenne's, which puts the intakes and the hood edge right in the gravel stream behind a truck on I-66. Porsche paint is thin on every model and the Macan is no exception; a Macan that commutes from McLean to Tysons without film has a peppered bumper within a couple of winters. Full front STEK film takes the chips instead of the paint and goes on in a day.",
+      "The Macan is the most common Porsche on the Dulles Toll Road, and its nose sits lower than the Cayenne's, which puts the intakes and the hood edge right in the gravel stream behind a truck on I-66. Porsche paint is thin on every model and the Macan is no exception; a Macan that commutes from McLean to Tysons without film has a peppered bumper within a couple of winters. Full front PURE PPF Crystal film takes the chips instead of the paint and goes on in a day.",
       "Below is where a Macan picks up damage around Northern Virginia, what each of our three packages covers on this body, how we handle the sensors and the lights, and what changed with the Macan Electric. The gas car and the electric car are different bodies with different pattern sets, so tell us which one when you book.",
     ],
     hits: [
       { title: "The wide lower intakes", desc: "The Macan's bumper is mostly openings, and the painted bars between and above them take stones squarely. On the GTS and the Turbo the openings are larger and the painted frames thinner." },
       { title: "The hood edge at gravel height", desc: "The Macan hood is lower than a full-size SUV's, so the leading edge takes hits that would go under a Cayenne. Chips in the first foot of the hood are what Macan owners come in with." },
       { title: "Headlights and mirror caps", desc: "The headlights sit high at the corners and pit from highway grit. The mirror caps chip at the leading edge. Both are included in full front and both are expensive on a Porsche." },
-      { title: "Paint that swirls from one wash", desc: "Porsche clear coat marks easily, and a Macan that sees a brush wash in Reston shows it. The self-healing STEK top coat closes the light marks in the sun." },
+      { title: "Paint that swirls from one wash", desc: "Porsche clear coat marks easily, and a Macan that sees a brush wash in Reston shows it. The self-healing PURE PPF Crystal top coat closes the light marks in the sun." },
     ],
     coverage: [
       { pkg: "partial", note: "Bumper, the first 18 inches of the hood, the fender edges, and the mirror caps. The line crosses the hood where you see it from the driver's seat, which is why few Macan owners stop here." },
@@ -1160,11 +1160,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Land Rover",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Range Rover PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Range Rover in Chantilly, VA. Full front STEK film for the L460's tall flat nose and clamshell hood, SE to SV, sensor cutouts, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Range Rover in Chantilly, VA. Full front PURE PPF Crystal film for the L460's tall flat nose and clamshell hood, SE to SV, sensor cutouts, and what each package covers. Free quotes.",
     eyebrow: "Range Rover",
     h1: "RANGE ROVER PAINT PROTECTION FILM",
     intro: [
-      "The current Range Rover has the flattest, tallest nose we film, and it is aimed straight at whatever the trucks on Route 28 and I-495 throw back. There is no slope to deflect a stone; the hood edge and the painted bumper take every hit head-on. The paint is expensive, the colors are deep, and the SV cars carry finishes that cannot be matched from a code. A chipped Range Rover nose is a repaint with blending, which is why full front STEK film is the standard first stop after delivery from the Land Rover dealers in Chantilly and Tysons.",
+      "The current Range Rover has the flattest, tallest nose we film, and it is aimed straight at whatever the trucks on Route 28 and I-495 throw back. There is no slope to deflect a stone; the hood edge and the painted bumper take every hit head-on. The paint is expensive, the colors are deep, and the SV cars carry finishes that cannot be matched from a code. A chipped Range Rover nose is a repaint with blending, which is why full front PURE PPF Crystal film is the standard first stop after delivery from the Land Rover dealers in Chantilly and Tysons.",
       "This page covers where a Range Rover takes damage in Northern Virginia, what each of our three packages means on this body, how we handle the clamshell hood, the sensors, and the cameras, and which trims change the front. Standard and long wheelbase share the nose, so the trim and the year are what we ask for.",
     ],
     hits: [
@@ -1205,18 +1205,18 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Tesla",
     brandPage: { name: "Tesla PPF", href: "/tesla-ppf" },
     seoTitle: "Tesla Model S PPF in Chantilly, VA | Full Front Paint Protection",
-    seoDescription: "Paint protection film for the Tesla Model S in Chantilly, VA. Full front STEK film for the low nose and soft Tesla paint, Long Range and Plaid, camera cutouts, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Tesla Model S in Chantilly, VA. Full front PURE PPF Crystal film for the low nose and soft Tesla paint, Long Range and Plaid, camera cutouts, and what each package covers. Free quotes.",
     eyebrow: "Tesla Model S",
     h1: "MODEL S PAINT PROTECTION FILM",
     intro: [
-      "The Model S has the lowest nose of any Tesla, and on I-66 or the Dulles Toll Road that nose sits right at the height of the gravel spray coming off the car ahead. Add Tesla's thin, soft paint and a Model S front end looks tired after one winter of salt and cinders. The Plaid cars that come through our bay are the worst for it, because they cover more miles faster. Full front STEK film takes the chips instead of the paint and goes on in a day.",
+      "The Model S has the lowest nose of any Tesla, and on I-66 or the Dulles Toll Road that nose sits right at the height of the gravel spray coming off the car ahead. Add Tesla's thin, soft paint and a Model S front end looks tired after one winter of salt and cinders. The Plaid cars that come through our bay are the worst for it, because they cover more miles faster. Full front PURE PPF Crystal film takes the chips instead of the paint and goes on in a day.",
       "This page covers where a Model S takes damage around Chantilly, what each of our three packages means on a low sedan, how the film works around the cameras, and what changed with the 2021 refresh. If the car is a Plaid, read the extended package note; the rockers on a low car take more than you would expect.",
     ],
     hits: [
       { title: "A bumper at road height", desc: "The Model S bumper sits lower than the Model 3's, and the painted lower lip is the first thing a stone meets. Most unprotected Model S cars have a peppered lower bumper by the end of the first year." },
       { title: "The long, low frunk lid", desc: "Stones that skip off the bumper land across the front half of the frunk lid. On a sedan you look down at that panel every time you walk up, and on Midnight Silver or black it shows every chip." },
       { title: "Headlights and mirror caps", desc: "The headlights sit at the corners and pit from grit at speed, and the mirror caps chip because they are plastic with thin paint. Both are included in full front." },
-      { title: "Soft paint everywhere", desc: "Tesla paint swirls from one brush wash and marks from a drying towel. The self-healing STEK top coat erases the light stuff in the sun, which is why so many Model S owners film the front before the first chip." },
+      { title: "Soft paint everywhere", desc: "Tesla paint swirls from one brush wash and marks from a drying towel. The self-healing PURE PPF Crystal top coat erases the light stuff in the sun, which is why so many Model S owners film the front before the first chip." },
     ],
     coverage: [
       { pkg: "partial", note: "Bumper, the first 18 inches of the frunk lid, the fender edges, and the mirror caps. The line crosses a long, low lid in plain view; on white it disappears, on darker colors it does not." },
@@ -1249,11 +1249,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Lexus",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Lexus RX PPF in Chantilly, VA | Full Front Paint Protection Film",
-    seoDescription: "Paint protection film for the Lexus RX in Chantilly, VA. STEK full front film for the 5th-gen RX 350, 350h, 450h+ and 500h F Sport, spindle grille and sensors, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Lexus RX in Chantilly, VA. PURE PPF Crystal full front film for the 5th-gen RX 350, 350h, 450h+ and 500h F Sport, spindle grille and sensors, and what each package covers. Free quotes.",
     eyebrow: "Lexus RX",
     h1: "RX PAINT PROTECTION FILM",
     intro: [
-      "The RX is the car most often dropped off at our Chantilly shop straight from a Lexus delivery, usually from the stores in Tysons or Chantilly, and the timing is right. The fifth-generation RX has a nose that is mostly spindle grille with a painted upper section that flows into the hood, and that painted section faces straight into the gravel on I-66 and the Toll Road. Lexus paint is good, but a chip in Caviar or Nori Green shows white, and a repaint on that blended nose is not cheap. Full front STEK film covers it and goes on in a day.",
+      "The RX is the car most often dropped off at our Chantilly shop straight from a Lexus delivery, usually from the stores in Tysons or Chantilly, and the timing is right. The fifth-generation RX has a nose that is mostly spindle grille with a painted upper section that flows into the hood, and that painted section faces straight into the gravel on I-66 and the Toll Road. Lexus paint is good, but a chip in Caviar or Nori Green shows white, and a repaint on that blended nose is not cheap. Full front PURE PPF Crystal film covers it and goes on in a day.",
       "Below is where an RX takes damage in Northern Virginia, what each of our three packages means on this body, how we handle the sensors and the front camera, and which trims change the bumper. The hybrid and the gas car share the sheet metal; the F Sport bumper is the one that changes the pattern.",
     ],
     hits: [
@@ -1294,11 +1294,11 @@ export const MODEL_PAGES: ModelPage[] = [
     make: "Honda",
     brandPage: { name: "Full Front PPF", href: "/services/ppf" },
     seoTitle: "Honda Pilot PPF in Chantilly, VA | Full Front Protection Film",
-    seoDescription: "Paint protection film for the Honda Pilot in Chantilly, VA. STEK full front film for the 4th-gen body, Sport to Elite and TrailSport, Honda Sensing cutouts, and what each package covers. Free quotes.",
+    seoDescription: "Paint protection film for the Honda Pilot in Chantilly, VA. PURE PPF Crystal full front film for the 4th-gen body, Sport to Elite and TrailSport, Honda Sensing cutouts, and what each package covers. Free quotes.",
     eyebrow: "Honda Pilot",
     h1: "PILOT PAINT PROTECTION FILM",
     intro: [
-      "The Pilot is the most common family SUV in Fairfax County, and it lives the life that comes with that: I-66 and I-495 every weekday, a school lot twice a day, and a car wash on the weekend. The fourth-generation Pilot has a tall, upright nose with a flat hood that sits at pickup height, so the gravel from the trucks on Route 28 and Route 50 lands on top of it. Full front STEK film on a Pilot is a one-day install and covers the panels that take the hits.",
+      "The Pilot is the most common family SUV in Fairfax County, and it lives the life that comes with that: I-66 and I-495 every weekday, a school lot twice a day, and a car wash on the weekend. The fourth-generation Pilot has a tall, upright nose with a flat hood that sits at pickup height, so the gravel from the trucks on Route 28 and Route 50 lands on top of it. Full front PURE PPF Crystal film on a Pilot is a one-day install and covers the panels that take the hits.",
       "This page covers where a Pilot picks up chips around Chantilly, what each of our three packages means on this body, how we handle the Honda Sensing camera and radar, and which trims change the bumper. The TrailSport has its own front end, so tell us the trim when you book.",
     ],
     hits: [

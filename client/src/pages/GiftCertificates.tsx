@@ -61,7 +61,7 @@ export default function GiftCertificates() {
             <h2 className="font-['Bebas_Neue',sans-serif] text-4xl md:text-5xl text-white mb-8">THREE GIFTS THAT OUTLAST THE HOLIDAYS</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
-                { icon: Shield, title: "Full Front PPF", sub: "For the new car", body: "Hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield with a 12-year warranty. The one gift that stops rock chips. Best given before the first salted drive.", href: "/services/ppf" },
+                { icon: Shield, title: "Full Front PPF", sub: "For the new car", body: "Hood, bumper, fenders, mirrors, and headlights in self-healing PURE PPF Crystal Series with a 12-year warranty. The one gift that stops rock chips. Best given before the first salted drive.", href: "/services/ppf" },
                 { icon: Sparkles, title: "Ceramic Coating", sub: "For the one who hates washing", body: "System X Max G+ on every painted panel, 10-year registered warranty. Brine, bugs, and road film rinse off at a touchless wash and the gloss stays.", href: "/services/ceramic-coating" },
                 { icon: Sun, title: "Ceramic Window Tint", sub: "For the commuter", body: "GeoShield ceramic film, metered to Virginia law, lifetime warranty. Cooler cabin, less glare on I-66 at sunset, no faded dashboard.", href: "/services/window-tinting" },
               ].map(({ icon: Icon, title, sub, body, href }) => (

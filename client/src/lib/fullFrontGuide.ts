@@ -18,12 +18,12 @@ export interface GuideSection {
 
 export const FULL_FRONT_GUIDE = {
   title: "Full Front PPF in Northern Virginia: The Complete Guide",
-  description: "What full front PPF covers, why the front end takes the chips, how a one-day STEK DYNOshield install works in Chantilly, VA, and the mistakes to avoid.",
+  description: "What full front PPF covers, why the front end takes the chips, how a one-day PURE PPF Crystal Series install works in Chantilly, VA, and the mistakes to avoid.",
   eyebrow: "The full front PPF specialists",
   h1: "Everything We Know About Full Front PPF",
   intro: [
     "Full front paint protection film covers every surface that faces the road at highway speed: the full hood, front bumper, both fenders, mirror caps, headlights, and A-pillars. It is the right coverage for a DMV commuter because that is where the stones land, and because the film edge hides under the hood lip instead of crossing the middle of a panel.",
-    "Skyline Customs installs full front PPF in Chantilly, VA for drivers from across Northern Virginia, Maryland, and DC. STEK DYNOshield only, computer-cut for the exact year and model, by STEK-certified technicians, in one day. This guide is what we tell customers at the counter. The short version is on our [paint protection film packages](/services/ppf) page.",
+    "Skyline Customs installs full front PPF in Chantilly, VA for drivers from across Northern Virginia, Maryland, and DC. PURE PPF Crystal Series only, computer-cut for the exact year and model, by PURE PPF-accredited technicians, in one day. This guide is what we tell customers at the counter. The short version is on our [paint protection film packages](/services/ppf) page.",
   ],
   sections: [
     {
@@ -92,11 +92,11 @@ export const FULL_FRONT_GUIDE = {
     },
     {
       id: "the-film",
-      heading: "The film: STEK DYNOshield",
+      heading: "The film: PURE PPF Crystal Series",
       blocks: [
-        { type: "p", text: "DYNOshield is a thermoplastic polyurethane film roughly eight thousandths of an inch thick, several times thicker than a factory clear coat. That thickness is what absorbs a stone. The film takes a small dent, most of which relax out on a warm day, and the paint under it never feels the impact." },
+        { type: "p", text: "Crystal Series is a thermoplastic polyurethane film roughly eight thousandths of an inch thick, several times thicker than a factory clear coat. That thickness is what absorbs a stone. The film takes a small dent, most of which relax out on a warm day, and the paint under it never feels the impact." },
         { type: "p", text: "On top is a self-healing, hydrophobic top coat. Light scratches and wash swirls close in the sun or under warm water, and water beads off the film before any coating is added. Underneath is an adhesive that bonds to clear coat and lifts cleanly with heat years later, which matters for leases and resale." },
-        { type: "p", text: "STEK backs it with a 12-year manufacturer warranty against yellowing, cracking, peeling, and delamination. We chose DYNOshield after installing other premium films on Northern Virginia daily drivers and watching them age: the top coat stays clearer on dark paint, the warranty is one plain number, and the patterns keep up with new models. The full case is in [STEK vs XPEL PPF](/stek-vs-xpel-ppf)." },
+        { type: "p", text: "PURE PPF backs it with a 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing. We chose Crystal Series after installing other premium films on Northern Virginia daily drivers and watching them age: the top coat stays clearer on dark paint, the warranty is one plain number, and the patterns keep up with new models. The full story of the film is on our [PPF service page](/services/ppf)." },
       ],
     },
     {
@@ -117,7 +117,7 @@ export const FULL_FRONT_GUIDE = {
           "Decontamination wash. Foam, two-bucket hand wash, iron and tar removers, and clay on each panel getting film. Anything left on the paint gets sealed under the film for twelve years.",
           "Paint inspection. Under high-intensity lights we check for chips, swirls, and prior repaint. A new car usually needs nothing; a two-year-old daily driver often needs a light polish first, because film locks in whatever is beneath it.",
           "Panel prep. A solvent wipe removes polish oils and wax so the adhesive bonds to bare clear coat.",
-          "Patterns plotted. The DYNOshield patterns for your exact year, model, and trim are cut on the plotter, off the car.",
+          "Patterns plotted. The Crystal Series patterns for your exact year, model, and trim are cut on the plotter, off the car.",
           "Slip solution and lay. Each piece floats onto the panel on slip solution, gets positioned, and is locked at the anchor points with tack solution.",
           "Squeegee. Firm, overlapping strokes push the solution from the center to the edges. Done fast, the haze you see a week later is trapped solution.",
           "Edge wrapping. Heat and a glove tuck the extra material under the hood lip, around the fender edge, and into the bumper gaps. Wrapped edges are what keep film down for a decade.",
@@ -145,7 +145,7 @@ export const FULL_FRONT_GUIDE = {
       heading: "Ceramic coating goes over the film, not under it",
       blocks: [
         { type: "p", text: "Film stops impacts on the panels it covers. A ceramic coating adds gloss, chemical resistance, and easy washing to all of the paint, but it is microns thick and stops no stone. The best setup for a daily driver is both: full front film, then a Gtechniq coating over the film and the bare paint together." },
-        { type: "p", text: "Film goes on first, always. A cured coating is too slick for film adhesive to grip, so coating a panel and filming it afterward means lifted edges. The sequence is wash, correction, film, then coating over everything. Gtechniq bonds well to the DYNOshield top coat, and the coated film sheds grit for years instead of weeks." },
+        { type: "p", text: "Film goes on first, always. A cured coating is too slick for film adhesive to grip, so coating a panel and filming it afterward means lifted edges. The sequence is wash, correction, film, then coating over everything. Gtechniq bonds well to the Crystal Series top coat, and the coated film sheds grit for years instead of weeks." },
         { type: "p", text: "We offer Gtechniq Crystal Serum Light with a 5-year warranty and Crystal Serum Ultra with a 7-year warranty; see the [ceramic coating page](/services/ceramic-coating) and [PPF vs ceramic coating](/ppf-vs-ceramic-coating). Adding a coating usually makes the install two days." },
       ],
     },
@@ -183,7 +183,7 @@ export const FULL_FRONT_GUIDE = {
       id: "who-we-are",
       heading: "Who we are",
       blocks: [
-        { type: "p", text: "Skyline Customs is a paint protection film, ceramic coating, and ceramic window tint shop at 4215 Walney Rd Suite 1A & B in Chantilly, VA, off Route 28 near Dulles. Full front PPF is what we do more than anything else. Our installers are STEK-certified, our bay is dust-controlled, and our Google rating is 5.0 with 160+ five-star reviews, which you can read on our [reviews page](/reviews)." },
+        { type: "p", text: "Skyline Customs is a paint protection film, ceramic coating, and ceramic window tint shop at 4215 Walney Rd Suite 1A & B in Chantilly, VA, off Route 28 near Dulles. Full front PPF is what we do more than anything else. Our installers are PURE PPF-accredited, our bay is dust-controlled, and our Google rating is 5.0 with 160+ five-star reviews, which you can read on our [reviews page](/reviews)." },
         { type: "p", text: "Fairfax, Ashburn, Reston, and Sterling are a few exits up Route 28 or Fairfax County Parkway. Arlington, Alexandria, McLean, and Tysons come out I-66 or Route 7. Bethesda, Rockville, and Silver Spring come around the Beltway. We have pages for [PPF in Fairfax](/ppf-fairfax-va), [PPF in Ashburn](/ppf-ashburn-va), [PPF in Arlington](/ppf-arlington-va), [PPF in Bethesda](/ppf-bethesda-md), and [PPF in Washington DC](/ppf-washington-dc), and the full list is on [service areas](/service-areas)." },
         { type: "p", text: "The [gallery](/gallery) has full fronts on Teslas, BMWs, a Corvette C8 Z06, a Porsche 911, a Rivian R1S, a Lucid Air, and a lineup of 4Runners, Tacomas, Broncos, and Wranglers. The [videos page](/videos) shows the install and a gravel test on a filmed fender." },
       ],
@@ -208,9 +208,9 @@ export const FULL_FRONT_GUIDE = {
     { q: "What does full front PPF cover?", a: "Full front PPF covers the full hood, the front bumper, both front fenders, the mirror caps, the headlights, and the A-pillars: every surface that faces forward at highway speed. It does not include doors, rockers, or the roof. Full front extended adds rocker panels, door edges, and door cups. Partial front covers only the bumper, the leading 18 inches of the hood, fender edges, and mirrors." },
     { q: "How much does full front PPF cost?", a: "It depends on the vehicle and the package. Full front uses similar material on most cars, so the biggest variables are body size, gloss or matte film, and whether you add a ceramic coating or extend coverage to the rockers and doors. Send us the year, make, and model through the free quote form and we reply with an exact price, usually within the hour." },
     { q: "How long does a full front PPF install take?", a: "One day at our Chantilly shop. Drop off in the morning and pick up that afternoon after a walk-around under high-intensity lights. Every install starts with a decontamination wash and a paint inspection. Adding a Gtechniq ceramic coating over the film usually makes it a two-day job, and full front extended takes one to two days." },
-    { q: "Is full front PPF worth it?", a: "For a car that drives I-66, Route 28, the Toll Road, or the Beltway and that you plan to keep, yes. One chipped hood or bumper means a repaint that never matches factory and lowers trade-in value. Full front film in self-healing STEK DYNOshield takes those hits for 12 years under warranty. It is not worth it on a car you are selling in a few months." },
-    { q: "Can you see full front PPF once it is installed?", a: "Not on a proper install. DYNOshield is optically clear with no orange peel or haze, so the only difference is slightly deeper gloss. Computer-cut patterns include extra material to wrap under the hood lip, around the fender edges, and into the bumper gaps, so there is no visible edge on the face of a panel. The seam halfway up the hood on a partial front does not exist on a full front." },
-    { q: "How long does full front PPF last?", a: "Ten to twelve years or more with hand washing. STEK DYNOshield carries a 12-year manufacturer warranty against yellowing, cracking, peeling, and delamination. At year five a properly installed full front looks like year one. At year ten you may see light pitting on the leading edge of the hood from sand, and the film still lifts cleanly with heat when it is time to replace it." },
+    { q: "Is full front PPF worth it?", a: "For a car that drives I-66, Route 28, the Toll Road, or the Beltway and that you plan to keep, yes. One chipped hood or bumper means a repaint that never matches factory and lowers trade-in value. Full front film in self-healing PURE PPF Crystal Series takes those hits for 12 years under warranty. It is not worth it on a car you are selling in a few months." },
+    { q: "Can you see full front PPF once it is installed?", a: "Not on a proper install. Crystal Series is optically clear with no orange peel or haze, so the only difference is slightly deeper gloss. Computer-cut patterns include extra material to wrap under the hood lip, around the fender edges, and into the bumper gaps, so there is no visible edge on the face of a panel. The seam halfway up the hood on a partial front does not exist on a full front." },
+    { q: "How long does full front PPF last?", a: "Ten to twelve years or more with hand washing. PURE PPF Crystal Series carries a 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing. At year five a properly installed full front looks like year one. At year ten you may see light pitting on the leading edge of the hood from sand, and the film still lifts cleanly with heat when it is time to replace it." },
     { q: "Does full front PPF cover the windshield or the roof?", a: "No. Full front stops at the A-pillars. It covers the hood, bumper, fenders, mirrors, headlights, and the pillars themselves, which catch the high stones that clear the hood. The windshield is glass and not part of a paint protection package. The roof, doors, and rockers sit behind the A-pillars; rockers and door edges are added by the extended package." },
     { q: "Should I get full front or full front extended?", a: "Full front if the car commutes on highways and parks in a driveway. Full front extended if it is a lifted truck, an SUV with wide rockers, a car that sees gravel, or a car that lives in a tight parking garage where door edges take dings. Extended adds the rocker panels, door edges, and door cups. Tell us how you drive and park and we will tell you which one." },
   ],

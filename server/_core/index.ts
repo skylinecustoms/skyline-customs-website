@@ -67,6 +67,8 @@ async function startServer() {
     "/window-tinting-chantilly-va": "/services/window-tinting",
     // Giveaway rules link that went out on social media (the giveaway has ended).
     "/october-rules": "/promo",
+    // The STEK vs XPEL comparison was retired when the shop moved to PURE PPF Crystal Series.
+    "/stek-vs-xpel-ppf": "/services/ppf",
     "/disconnected": "/",
     "/booking-page": "/get-a-quote",
     "/home": "/",

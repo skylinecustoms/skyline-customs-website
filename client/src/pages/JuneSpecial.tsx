@@ -161,7 +161,7 @@ function buildFaq(price: string, freeItems: IncludedService[], hasCorrection: bo
   const items: FaqItem[] = [
     {
       q: `What exactly is included in the ${priceText} package?`,
-      a: `STEK DYNOshield Full Front PPF is what you pay for — that covers the hood, front bumper, both fenders, side mirrors, and headlights. Included free this month: ${freeList}. Every car also gets a full decontamination wash and our walk-and-pay inspection before you pay a dime.`,
+      a: `PURE PPF Crystal Series Full Front PPF is what you pay for — that covers the hood, front bumper, both fenders, side mirrors, and headlights. Included free this month: ${freeList}. Every car also gets a full decontamination wash and our walk-and-pay inspection before you pay a dime.`,
     },
     {
       q: "What does the Walk-and-Pay Guarantee mean?",
@@ -183,7 +183,7 @@ function buildFaq(price: string, freeItems: IncludedService[], hasCorrection: bo
     },
     {
       q: "Is this really full front coverage — or just a partial kit?",
-      a: "Full front. That means the entire hood, both front fenders, the front bumper, side mirrors, and headlights. Not a partial hood, not just the bumper. The full front end in STEK DYNOshield.",
+      a: "Full front. That means the entire hood, both front fenders, the front bumper, side mirrors, and headlights. Not a partial hood, not just the bumper. The full front end in PURE PPF Crystal Series.",
     },
     {
       q: "Can I add more coverage than full front?",
@@ -513,7 +513,7 @@ function PastSpecialsSection() {
             <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-2">Past specials</p>
             <h3 className="font-display text-4xl md:text-5xl text-white tracking-wide">EVERY CAR WE'VE DONE ON A SPECIAL</h3>
             <p className="text-zinc-400 text-sm mt-3 max-w-2xl">
-              Every car from our monthly specials, each one full front STEK DYNOshield PPF with the free ceramic coating on the whole car. Real customers, real cars, the day they picked up.
+              Every car from our monthly specials, each one full front PURE PPF Crystal Series film with the free ceramic coating on the whole car. Real customers, real cars, the day they picked up.
             </p>
           </div>
           <div className="flex flex-wrap gap-2 shrink-0">
@@ -699,7 +699,7 @@ export default function JuneSpecial() {
   const hasCorrection = freeItems.some((f) => /correction/i.test(f.name));
   const hasCeramic = freeItems.some((f) => /ceramic/i.test(f.name));
   const faqItems = buildFaq(price, freeItems, hasCorrection, giveaway);
-  const paidName = paidItems[0]?.name ?? "STEK DYNOshield Full Front PPF";
+  const paidName = paidItems[0]?.name ?? "PURE PPF Crystal Series Full Front PPF";
   const freeNames = freeItems.map((f) => f.name.toLowerCase());
   const freeSentence = freeNames.length === 0 ? "" : freeNames.length === 1 ? freeNames[0] : `${freeNames.slice(0, -1).join(", ")} and ${freeNames[freeNames.length - 1]}`;
 
@@ -708,7 +708,7 @@ export default function JuneSpecial() {
   const shortTagline = tagline.replace(/\s*[—-]\s*Spots Are Limited\.?$/i, "").trim();
   const seoTitle = promo ? `${title}: Full Front PPF Deal in Chantilly, VA` : "This Month's Special | Full Front PPF Deal | Skyline Customs";
   const seoDesc = promo
-    ? `${shortTagline}. Limited spots${endDate ? `, ends ${endDate}` : ""}. STEK DYNOshield full front PPF, 12-year warranty, at Skyline Customs in Chantilly, VA.`.slice(0, 165)
+    ? `${shortTagline}. Limited spots${endDate ? `, ends ${endDate}` : ""}. PURE PPF Crystal Series full front PPF, 12-year warranty, at Skyline Customs in Chantilly, VA.`.slice(0, 165)
     : "See this month's limited-spot special on full front paint protection film and ceramic coating at Skyline Customs in Chantilly, VA.";
 
   // ---- JSON-LD structured data ------------------------------------------------
@@ -742,7 +742,7 @@ export default function JuneSpecial() {
       "name": title,
       "description": seoDesc,
       "url": canonicalUrl,
-      "brand": { "@type": "Brand", "name": "STEK" },
+      "brand": { "@type": "Brand", "name": "PURE PPF" },
       "category": "Paint Protection Film",
       "image": ["https://www.skylinecustomshop.com/images/w/2026-corvette-c8-z06-full-front-ppf-ceramic-coating-chantilly-va-960.webp"],
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": String(reviewTotal()), "bestRating": "5" },
@@ -941,7 +941,7 @@ export default function JuneSpecial() {
                 {[
                   { icon: Lock, label: "Price Locked", sub: "No hidden fees" },
                   { icon: Star, label: "5-Star Rated", sub: "700+ reviews, all platforms" },
-                  { icon: CheckCircle, label: "STEK Certified", sub: "12-yr warranty" },
+                  { icon: CheckCircle, label: "PURE PPF Accredited", sub: "12-yr warranty" },
                 ].map(({ icon: Icon, label, sub }, i) => (
                   <div key={i} className="border border-zinc-800 bg-[#0D0D0D] p-4 text-center">
                     <Icon className="w-5 h-5 text-[#E85D04] mx-auto mb-2" />
@@ -985,7 +985,7 @@ export default function JuneSpecial() {
               <div>
                 <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">Real customers, real cars</p>
                 <h2 className="font-display text-4xl md:text-5xl text-white">WHO GOT THE PROMO DONE</h2>
-                <p className="text-zinc-400 mt-3 text-sm max-w-2xl">Every car here finished its {title} this month: full front STEK DYNOshield PPF with the free ceramic coating on the whole car. Spots are limited, so the list stays short.</p>
+                <p className="text-zinc-400 mt-3 text-sm max-w-2xl">Every car here finished its {title} this month: full front PURE PPF Crystal Series film with the free ceramic coating on the whole car. Spots are limited, so the list stays short.</p>
               </div>
               {!soldOut && (
                 <a href={quoteUrl} data-cta="promo-claim" className={`${BTN_PRIMARY} shrink-0 w-full md:w-auto`}>
@@ -1121,7 +1121,7 @@ export default function JuneSpecial() {
                 <div className="border-l-2 border-[#E85D04] pl-5">
                   <p className="font-display text-xl text-white mb-1">{paidName}</p>
                   <p className="text-zinc-400 text-sm leading-relaxed">
-                    Hood, fenders, mirrors, and front bumper in Stek DYNOshield. Self-healing, optically clear. Backed by our 12-Year No-Chip Promise.
+                    Hood, fenders, mirrors, and front bumper in PURE PPF Crystal Series. Self-healing, optically clear. Backed by our 12-Year No-Chip Promise.
                   </p>
                 </div>
               </div>
@@ -1195,7 +1195,7 @@ export default function JuneSpecial() {
                 <Gift className="absolute -right-6 -bottom-6 w-40 h-40 text-black/10" strokeWidth={1} />
                 <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3 text-black/70">The prize</p>
                 <p className="font-display text-5xl leading-none mb-4">FULL BODY PPF,<br />ON US</p>
-                <p className="text-black/90 text-sm leading-relaxed mb-5 relative">Every painted panel wrapped in self-healing STEK DYNOshield with the 12-year warranty. Same film, same walk-and-pay inspection, no invoice.</p>
+                <p className="text-black/90 text-sm leading-relaxed mb-5 relative">Every painted panel wrapped in self-healing PURE PPF Crystal Series with the 12-year warranty. Same film, same walk-and-pay inspection, no invoice.</p>
                 <p className="text-black/70 text-xs font-bold tracking-wide uppercase relative">One winner · Drawing {giveaway.drawingDate} · Rules below</p>
               </div>
             </div>
@@ -1242,7 +1242,7 @@ export default function JuneSpecial() {
                 <span className="mt-1 w-5 h-5 shrink-0 bg-[#E85D04]" aria-hidden="true" />
                 <div>
                   <p className="font-display text-2xl text-white leading-none mb-1">{paidName}</p>
-                  <p className="text-zinc-400 text-sm leading-relaxed">Hood, front bumper, both fenders, mirrors, and headlights, the panels that take every rock chip, in self-healing STEK DYNOshield with the 12-year manufacturer warranty.</p>
+                  <p className="text-zinc-400 text-sm leading-relaxed">Hood, front bumper, both fenders, mirrors, and headlights, the panels that take every rock chip, in self-healing PURE PPF Crystal Series with the 12-year manufacturer warranty.</p>
                 </div>
               </div>
               {hasCeramic && (
@@ -1282,7 +1282,7 @@ export default function JuneSpecial() {
               {
                 photo: "/images/w/2026-corvette-c8-z06-full-front-ppf-ceramic-coating-chantilly-va-960.webp",
                 alt: "Corvette C8 Z06 with full front paint protection film installed at Skyline Customs in Chantilly, VA",
-                title: "STEK DYNOshield PPF",
+                title: "PURE PPF Crystal Series film",
                 sub: "Full front coverage",
                 free: false,
                 items: ["Full hood", "Full front bumper", "Both fenders", "Side mirrors", "Headlights", "12-year manufacturer warranty"],
@@ -1330,7 +1330,7 @@ export default function JuneSpecial() {
             <div className="mt-8 border border-[#E85D04]/40 bg-[#140C07]">
               <div className="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 divide-x divide-[#E85D04]/20 [&>div:nth-child(3)]:border-l-0 md:[&>div:nth-child(3)]:border-l">
                 <div className="p-5 md:p-6 text-center">
-                  <p className="text-zinc-400 text-[11px] font-bold tracking-[0.25em] uppercase mb-2">{paidName.replace(/^STEK DYNOshield\s*/i, "")}</p>
+                  <p className="text-zinc-400 text-[11px] font-bold tracking-[0.25em] uppercase mb-2">{paidName.replace(/^PURE PPF Crystal Series\s*/i, "")}</p>
                   <p className="font-display text-3xl md:text-4xl text-white leading-none">{fmt(Number(price) || 0)}</p>
                 </div>
                 <div className="p-5 md:p-6 text-center">
@@ -1431,7 +1431,7 @@ export default function JuneSpecial() {
                 step: "03",
                 icon: Layers,
                 title: "PPF Install",
-                body: "Stek DYNOshield applied to the full front end. Computer-cut patterns, no bulk edges, optically clear finish.",
+                body: "PURE PPF Crystal Series applied to the full front end. Computer-cut patterns, no bulk edges, optically clear finish.",
               },
               hasCeramic
                 ? {
@@ -1532,15 +1532,15 @@ export default function JuneSpecial() {
       </section>
 
       {/* ================================================================
-          STEK CALLOUT
+          PURE PPF CALLOUT
       ================================================================ */}
       <section className="py-14 md:py-16 bg-[#0D0D0D]">
         <div className="container max-w-4xl text-center">
           <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Film</p>
-          <h2 className="font-display text-5xl text-white mb-4">STEK DYNOshield</h2>
+          <h2 className="font-display text-5xl text-white mb-4">PURE PPF Crystal Series</h2>
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
-            Not all PPF is the same. STEK DYNOshield is a premium thermoplastic polyurethane film with a self-healing top coat, hydrophobic surface, and optical clarity that makes it virtually invisible on your paint. Backed by a{" "}
-            <strong className="text-white">12-year manufacturer warranty</strong> against yellowing, cracking, peeling, and delamination.
+            Not all PPF is the same. PURE PPF Crystal Series is a premium thermoplastic polyurethane film with a self-healing top coat, hydrophobic surface, and optical clarity that makes it virtually invisible on your paint. Backed by a{" "}
+            <strong className="text-white">12-year manufacturer warranty</strong> against bubbling, cracking, delamination, and yellowing.
           </p>
           <Link href="/services/ppf" className="text-[#E85D04] font-bold tracking-widest uppercase text-sm underline underline-offset-2 decoration-1 hover:decoration-2 flex items-center justify-center gap-2">
             Learn more about our PPF installation <ArrowRight className="w-4 h-4" />

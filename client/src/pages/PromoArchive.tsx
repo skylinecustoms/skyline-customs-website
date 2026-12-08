@@ -74,7 +74,7 @@ function SlotCard({
 const FAQ_ITEMS = [
   {
     q: "What exactly is included in the package?",
-    a: "Stek DYNOshield Full Front PPF is what you pay for -- that covers the hood, front bumper, both fenders, side mirrors, and headlights. Included free: 9H Ceramic Coating on the full vehicle ($1,000 value), Full Paint Correction ($600 value), Door-Edge Guard Strips ($200 value), and A-Pillar Wrap ($300 value). That's $2,100 in additional work we include because it's the only way to do the job right.",
+    a: "Full Front PPF is what you pay for -- that covers the hood, front bumper, both fenders, side mirrors, and headlights. Included free: 9H Ceramic Coating on the full vehicle ($1,000 value), Full Paint Correction ($600 value), Door-Edge Guard Strips ($200 value), and A-Pillar Wrap ($300 value). That's $2,100 in additional work we include because it's the only way to do the job right.",
   },
   {
     q: "What does the Walk-and-Pay Guarantee mean?",
@@ -294,7 +294,7 @@ export default function PromoArchive({ archivedSlug }: { archivedSlug: string })
                   <div className="space-y-2 text-sm text-zinc-400">
                     <div className="flex items-center gap-2">
                       <CheckCircle className="w-4 h-4 text-[#E85D04] shrink-0" />
-                      <span>Stek DYNOshield Full Front PPF</span>
+                      <span>Full Front PPF</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0" />

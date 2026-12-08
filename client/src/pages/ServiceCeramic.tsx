@@ -422,7 +422,7 @@ export default function ServiceCeramic() {
         <div className="container"><YearsOfSunDemo /></div>
       </section>
 
-      {/* The coating we use: System X Max G+, the way the PPF page shows STEK */}
+      {/* The coating we use: System X Max G+, the way the PPF page shows PURE PPF */}
       <section className="py-24 bg-[#111]" id="system-x">
         <div className="container max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">

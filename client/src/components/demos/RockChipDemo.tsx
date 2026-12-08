@@ -50,7 +50,7 @@ export default function RockChipDemo({ eyebrow = "Paint protection film", cta = 
         {film ? `Tap the car to throw a rock, or turn on highway mode. The film takes every hit, and every hit is a ${money(CHIP_COST)} touch-up you don't pay for.`
           : `Same rocks, bare paint. Every hit leaves a chip that stays, and every chip is about ${money(CHIP_COST)} to touch up. Watch the bill add up.`}
       </p>
-      <Toggle label="Film" value={film ? 1 : 0} onChange={(v) => { setFilm(v === 1); touch(); }} options={[{ v: 1, title: "With PPF", sub: "STEK film" }, { v: 0, title: "No PPF", sub: "Bare paint" }]} />
+      <Toggle label="Film" value={film ? 1 : 0} onChange={(v) => { setFilm(v === 1); touch(); }} options={[{ v: 1, title: "With PPF", sub: "PURE PPF Crystal film" }, { v: 0, title: "No PPF", sub: "Bare paint" }]} />
       <div className="flex flex-wrap gap-2">
         <Stat label="Rocks hit" value={stats.hits} />
         <Stat label="Chips in paint" value={stats.chips} tone="accent" />

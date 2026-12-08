@@ -70,17 +70,17 @@ function variantPreload(photoUrl: string): Partial<PageMeta> {
 export const STATIC_META: Record<string, PageMeta> = {
   "/": {
     title: `${SITE_NAME} | Full Front PPF, Ceramic & Tint in Chantilly, VA`,
-    description: "Northern Virginia's full front PPF specialists. STEK DYNOshield, 12-year warranty, 160+ five-star reviews in Chantilly, VA. See this month's special and get a free quote.",
+    description: "Northern Virginia's full front PPF specialists. PURE PPF Crystal Series, 12-year warranty, 160+ five-star reviews in Chantilly, VA. See this month's special and get a free quote.",
     canonical: `${BASE_URL}/`,
   },
   "/services": {
     title: `Services | Full Front PPF, Ceramic & Tint | ${SITE_NAME}`,
-    description: "Full front PPF, ceramic coating, and ceramic window tint from Skyline Customs in Chantilly, VA. STEK certified, 12-year film warranty. See this month's special.",
+    description: "Full front PPF, ceramic coating, and ceramic window tint from Skyline Customs in Chantilly, VA. PURE PPF accredited, 12-year film warranty. See this month's special.",
     canonical: `${BASE_URL}/services`,
   },
   "/services/ppf": {
-    title: "Full Front PPF in Chantilly, VA | Paint Protection Film Near You | STEK",
-    description: "Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing STEK DYNOshield, 12-year warranty. 160+ five-star reviews. Partial and extended options. Free quotes.",
+    title: "Full Front PPF in Chantilly, VA | Paint Protection Film Near You | PURE PPF",
+    description: "Full front paint protection film near you in Chantilly, VA: hood, bumper, fenders, mirrors, and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. 160+ five-star reviews. Partial and extended options. Free quotes.",
     canonical: `${BASE_URL}/services/ppf`,
   },
   "/ppf-cost": {
@@ -110,52 +110,52 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/tesla-ppf": {
     title: "Tesla Full Front PPF in Northern Virginia | Model 3, Y, S & X",
-    description: "Tesla paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for Model 3, Y, S, X, and Cybertruck. 12-year warranty. Free quotes.",
+    description: "Tesla paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for Model 3, Y, S, X, and Cybertruck. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/tesla-ppf`,
   },
   "/tesla-model-y-ppf": {
     title: "Tesla Model Y PPF in Chantilly, VA | Full Front Paint Protection",
-    description: "Paint protection film for the Tesla Model Y in Chantilly, VA. Full front STEK film cut around the cameras, the soft-paint problem explained, and what each package covers. Free quotes.",
+    description: "Paint protection film for the Tesla Model Y in Chantilly, VA. Full front PURE PPF Crystal film cut around the cameras, the soft-paint problem explained, and what each package covers. Free quotes.",
     canonical: `${BASE_URL}/tesla-model-y-ppf`,
   },
   "/tesla-model-3-ppf": {
     title: "Tesla Model 3 PPF in Chantilly, VA | Full Front Paint Protection",
-    description: "Paint protection film for the Tesla Model 3 in Chantilly, VA. Full front STEK film for the low bumper and thin paint, Highland and pre-refresh patterns, and what each package covers. Free quotes.",
+    description: "Paint protection film for the Tesla Model 3 in Chantilly, VA. Full front PURE PPF Crystal film for the low bumper and thin paint, Highland and pre-refresh patterns, and what each package covers. Free quotes.",
     canonical: `${BASE_URL}/tesla-model-3-ppf`,
   },
   "/cybertruck-ppf": {
     title: "Cybertruck Full Front PPF in Chantilly, VA | Stainless Steel Film",
-    description: "Paint protection film for the Tesla Cybertruck in Chantilly, VA. Clear or satin STEK film on the stainless panels stops scratches and fingerprints. Free quotes.",
+    description: "Paint protection film for the Tesla Cybertruck in Chantilly, VA. Clear or satin PURE PPF Crystal film on the stainless panels stops scratches and fingerprints. Free quotes.",
     canonical: `${BASE_URL}/cybertruck-ppf`,
   },
   "/porsche-911-ppf": {
     title: "Porsche 911 PPF in Chantilly, VA | Full Front Paint Protection",
-    description: "Paint protection film for the Porsche 911 in Chantilly, VA. Full front STEK film for the 992 and 991, front-lift and sensor cutouts, PTS paint, and what each package covers. Free quotes.",
+    description: "Paint protection film for the Porsche 911 in Chantilly, VA. Full front PURE PPF Crystal film for the 992 and 991, front-lift and sensor cutouts, PTS paint, and what each package covers. Free quotes.",
     canonical: `${BASE_URL}/porsche-911-ppf`,
   },
   "/bmw-ppf": {
     title: "BMW Full Front PPF in Northern Virginia | 3 Series, X5, iX & M",
-    description: "BMW paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
+    description: "BMW paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
     canonical: `${BASE_URL}/bmw-ppf`,
   },
   "/porsche-ppf": {
     title: "Porsche Full Front PPF in Northern Virginia | 911, Taycan, Macan",
-    description: "Porsche paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for 911, Cayman, Taycan, Macan, and Cayenne. 12-year warranty. Free quotes.",
+    description: "Porsche paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 911, Cayman, Taycan, Macan, and Cayenne. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/porsche-ppf`,
   },
   "/corvette-ppf": {
     title: "Corvette Full Front PPF in Northern Virginia | C8, Z06 & E-Ray",
-    description: "Corvette paint protection film in Chantilly, VA. Full front STEK DYNOshield for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
+    description: "Corvette paint protection film in Chantilly, VA. Full front PURE PPF Crystal Series for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/corvette-ppf`,
   },
   "/rivian-ppf": {
     title: "Rivian R1T & R1S Full Front PPF in Northern Virginia",
-    description: "Rivian R1T and R1S paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut around the cameras and sensors. 12-year warranty. Free quotes.",
+    description: "Rivian R1T and R1S paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut around the cameras and sensors. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/rivian-ppf`,
   },
   "/bronco-ppf": {
     title: "Ford Bronco Full Front PPF in Northern Virginia | Skyline Customs",
-    description: "Ford Bronco paint protection film in Chantilly, VA. STEK DYNOshield for Bronco, Raptor and Bronco Sport: full front plus rocker and fender coverage. 12-year warranty.",
+    description: "Ford Bronco paint protection film in Chantilly, VA. PURE PPF Crystal Series for Bronco, Raptor and Bronco Sport: full front plus rocker and fender coverage. 12-year warranty.",
     canonical: `${BASE_URL}/bronco-ppf`,
   },
   "/ppf-vs-ceramic-coating": {
@@ -211,7 +211,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== CENTREVILLE VA =====
   "/ppf-centreville-va": {
     title: `Full Front PPF Centreville VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Centreville, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Centreville, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-centreville-va`,
   },
   "/ceramic-coating-centreville-va": {
@@ -227,7 +227,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== HERNDON VA =====
   "/ppf-herndon-va": {
     title: `Full Front PPF Herndon VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Herndon, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Herndon, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-herndon-va`,
   },
   "/ceramic-coating-herndon-va": {
@@ -243,7 +243,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== FAIRFAX VA =====
   "/ppf-fairfax-va": {
     title: `Full Front PPF Fairfax VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Fairfax, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Fairfax, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-fairfax-va`,
   },
   "/ceramic-coating-fairfax-va": {
@@ -259,7 +259,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== VIENNA VA =====
   "/ppf-vienna-va": {
     title: `Full Front PPF Vienna VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Vienna, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Vienna, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-vienna-va`,
   },
   "/ceramic-coating-vienna-va": {
@@ -275,7 +275,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== RESTON VA =====
   "/ppf-reston-va": {
     title: `Full Front PPF Reston VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Reston, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Reston, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-reston-va`,
   },
   "/ceramic-coating-reston-va": {
@@ -291,7 +291,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== MCLEAN VA =====
   "/ppf-mclean-va": {
     title: `Full Front PPF McLean VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for McLean, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for McLean, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-mclean-va`,
   },
   "/ceramic-coating-mclean-va": {
@@ -307,7 +307,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== TYSONS VA =====
   "/ppf-tysons-va": {
     title: `Full Front PPF Tysons VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Tysons, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Tysons, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-tysons-va`,
   },
   "/ceramic-coating-tysons-va": {
@@ -323,7 +323,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== ALEXANDRIA VA =====
   "/ppf-alexandria-va": {
     title: `Full Front PPF Alexandria VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Alexandria, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Alexandria, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-alexandria-va`,
   },
   "/ceramic-coating-alexandria-va": {
@@ -339,7 +339,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== ARLINGTON VA =====
   "/ppf-arlington-va": {
     title: `Full Front PPF Arlington VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Arlington, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Arlington, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-arlington-va`,
   },
   "/ceramic-coating-arlington-va": {
@@ -355,7 +355,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== FALLS CHURCH VA =====
   "/ppf-falls-church-va": {
     title: `Full Front PPF Falls Church VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Falls Church, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Falls Church, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-falls-church-va`,
   },
   "/ceramic-coating-falls-church-va": {
@@ -371,7 +371,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== SPRINGFIELD VA =====
   "/ppf-springfield-va": {
     title: `Full Front PPF Springfield VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Springfield, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Springfield, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-springfield-va`,
   },
   "/ceramic-coating-springfield-va": {
@@ -387,7 +387,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== MANASSAS VA =====
   "/ppf-manassas-va": {
     title: `Full Front PPF Manassas VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Manassas, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Manassas, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-manassas-va`,
   },
   "/ceramic-coating-manassas-va": {
@@ -403,7 +403,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== WOODBRIDGE VA =====
   "/ppf-woodbridge-va": {
     title: `Full Front PPF Woodbridge VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Woodbridge, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Woodbridge, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-woodbridge-va`,
   },
   "/ceramic-coating-woodbridge-va": {
@@ -419,7 +419,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== STAFFORD VA =====
   "/ppf-stafford-va": {
     title: `Full Front PPF Stafford VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Stafford, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Stafford, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-stafford-va`,
   },
   "/ceramic-coating-stafford-va": {
@@ -435,7 +435,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   // ===== FREDERICKSBURG VA =====
   "/ppf-fredericksburg-va": {
     title: `Full Front PPF Fredericksburg VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Fredericksburg, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Fredericksburg, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-fredericksburg-va`,
   },
   "/ceramic-coating-fredericksburg-va": {
@@ -450,7 +450,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-sterling-va": {
     title: `Full Front PPF Sterling VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Sterling, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Sterling, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-sterling-va`,
   },
   "/ceramic-coating-sterling-va": {
@@ -465,7 +465,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-ashburn-va": {
     title: `Full Front PPF Ashburn VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Ashburn, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Ashburn, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-ashburn-va`,
   },
   "/ceramic-coating-ashburn-va": {
@@ -480,7 +480,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-oakton-va": {
     title: `Full Front PPF Oakton VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Oakton, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Oakton, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-oakton-va`,
   },
   "/ceramic-coating-oakton-va": {
@@ -495,7 +495,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-burke-va": {
     title: `Full Front PPF Burke VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Burke, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Burke, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-burke-va`,
   },
   "/ceramic-coating-burke-va": {
@@ -510,7 +510,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-gainesville-va": {
     title: `Full Front PPF Gainesville VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Gainesville, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Gainesville, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-gainesville-va`,
   },
   "/ceramic-coating-gainesville-va": {
@@ -525,7 +525,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ppf-leesburg-va": {
     title: `Full Front PPF Leesburg VA | Paint Protection Film Near Me`,
-    description: "Full front PPF for Leesburg, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing STEK DYNOshield, 12-year warranty. Free quotes.",
+    description: "Full front PPF for Leesburg, VA drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/ppf-leesburg-va`,
   },
   "/ceramic-coating-leesburg-va": {
@@ -594,7 +594,7 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
         return {
           ...STATIC_META["/promo"],
           title: `${promo.title}: Full Front PPF Deal in Chantilly, VA`,
-          description: `${deal}. Limited spots${promo.endDate ? `, ends ${promo.endDate}` : ""}. STEK DYNOshield, 12-year warranty. Skyline Customs, Chantilly, VA.`,
+          description: `${deal}. Limited spots${promo.endDate ? `, ends ${promo.endDate}` : ""}. PURE PPF Crystal Series, 12-year warranty. Skyline Customs, Chantilly, VA.`,
         };
       }
     } catch { /* fall back to the static entry */ }
@@ -632,7 +632,7 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
       const intro = note ? note.intro.split(". ")[0].replace(/\.$/, "") : `${svc} on a ${job.car} at Skyline Customs in Chantilly, VA`;
       return {
         title: withBrand(`${job.car} ${svc} in Chantilly, VA`),
-        description: `${intro}. What we covered and why it fits this car. STEK film, 12-year warranty. Free quotes in Chantilly, VA.`,
+        description: `${intro}. What we covered and why it fits this car. PURE PPF Crystal film, 12-year warranty. Free quotes in Chantilly, VA.`,
         canonical: `${BASE_URL}/gallery/${job.slug}`,
         preloadImage: job.photoUrl,
         ...variantPreload(job.photoUrl),

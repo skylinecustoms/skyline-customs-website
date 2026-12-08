@@ -59,7 +59,7 @@ export default function TeslaPPF() {
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
         title="Tesla PPF Northern Virginia | Model 3, Y, S, X & Cybertruck Paint Protection"
-        description="Tesla paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for Model 3, Model Y, Model S, Model X, and Cybertruck. 12-year warranty. Free quotes."
+        description="Tesla paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for Model 3, Model Y, Model S, Model X, and Cybertruck. 12-year warranty. Free quotes."
         canonical={`${BASE_URL}/tesla-ppf`}
         jsonLd={[
           {
@@ -106,7 +106,7 @@ export default function TeslaPPF() {
             TESLA<br /><span className="text-[#E85D04]">PPF</span>
           </h1>
           <p className="text-zinc-300 text-lg md:text-xl max-w-2xl leading-relaxed mb-6">
-            Tesla paint is thin. Northern Virginia roads are not kind. Self-healing STEK DYNOshield, computer-cut for your exact model, installed in a dust-free bay in Chantilly.
+            Tesla paint is thin. Northern Virginia roads are not kind. Self-healing PURE PPF Crystal Series, computer-cut for your exact model, installed in a dust-free bay in Chantilly.
           </p>
           <div className="flex flex-wrap gap-3 mb-6">
             {["Free quotes within the hour", "12-Year Warranty", "Cut around every camera & sensor", "5.0 ★ Google Rating"].map((b) => (
@@ -162,7 +162,7 @@ export default function TeslaPPF() {
               ))}
             </div>
           </div>
-          <p className="text-zinc-400 text-sm mt-6">Selected: <span className="text-white font-medium">{active.name}</span>. All packages in STEK DYNOshield, priced by free quote and confirmed at in-person inspection. Stealth (matte) film available on request.</p>
+          <p className="text-zinc-400 text-sm mt-6">Selected: <span className="text-white font-medium">{active.name}</span>. All packages in PURE PPF Crystal Series, priced by free quote and confirmed at in-person inspection. Stealth (matte) film available on request.</p>
         </div>
       </section>
 
@@ -188,7 +188,7 @@ export default function TeslaPPF() {
         <div className="container">
           <div className="grid md:grid-cols-3 gap-px bg-zinc-800">
             {[
-              { icon: Shield, title: "STEK DYNOshield", desc: "Self-healing top coat, 12-year manufacturer warranty against yellowing, cracking, and peeling." },
+              { icon: Shield, title: "PURE PPF Crystal Series", desc: "Self-healing top coat, 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing." },
               { icon: Zap, title: "Computer-Cut Patterns", desc: "Model-specific patterns trimmed around cameras, sensors, and the charge port. No blades on your paint." },
               { icon: Star, title: "Walk-and-Pay", desc: "We inspect every edge with you under high-intensity lighting before you pay a dime." },
             ].map(({ icon: Icon, title, desc }) => (

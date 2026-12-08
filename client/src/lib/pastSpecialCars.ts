@@ -52,7 +52,7 @@ export function pastSpecialCars(specials: Special[] | undefined, gallery: Galler
     .sort((a, b) => String(b.createdAt ?? "").localeCompare(String(a.createdAt ?? "")));
   for (const g of galleryCars) {
     const name = g.alt.replace(/\s*[-—]\s*full front ppf.*$/i, "").trim();
-    push({ key: carKey(g.alt), photoUrl: g.photoUrl, name, description: g.carDescription?.trim() || "Full front STEK DYNOshield PPF + free full-car ceramic coating", badge: "Past special", alt: `${g.alt} at Skyline Customs in Chantilly, VA` });
+    push({ key: carKey(g.alt), photoUrl: g.photoUrl, name, description: g.carDescription?.trim() || "Full front PPF + free full-car ceramic coating", badge: "Past special", alt: `${g.alt} at Skyline Customs in Chantilly, VA` });
   }
   return out;
 }

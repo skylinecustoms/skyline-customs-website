@@ -57,7 +57,7 @@ export const EXOTIC_CERAMIC = {
       heading: "Pairing the coating with paint protection film",
       paragraphs: [
         "A coating resists chemicals, UV, and light swirls. It does not stop a stone from chipping a front bumper at 70 mph on I-66. On a car you drive, the combination that works is full front paint protection film on the hood, bumper, fenders, mirrors, and headlights, with the ceramic coating over the film and the rest of the paint. The film takes the impacts, the coating keeps everything slick and easy to wash, and both are done in the same visit.",
-        "Most exotic owners in the DMV book exactly that: full front STEK DYNOshield plus a full-car coating. If the car is a garage queen that only sees Cars and Coffee, the coating alone is often enough. Tell us how the car is used and we will say which one it needs.",
+        "Most exotic owners in the DMV book exactly that: full front PURE PPF Crystal Series plus a full-car coating. If the car is a garage queen that only sees Cars and Coffee, the coating alone is often enough. Tell us how the car is used and we will say which one it needs.",
       ],
     },
     {

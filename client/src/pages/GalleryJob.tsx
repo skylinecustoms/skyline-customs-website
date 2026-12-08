@@ -69,7 +69,7 @@ const FAQS = (job: Job) => {
     },
     {
       q: "Which film do you use, and what is the warranty?",
-      a: "We install STEK paint protection film with a 12-year manufacturer warranty against yellowing, cracking, peeling, and bubbling. The top coat self-heals light scratches with heat from the sun or warm water.",
+      a: "We install PURE PPF Crystal Series paint protection film with a 12-year manufacturer warranty against yellowing, cracking, peeling, and bubbling. The top coat self-heals light scratches with heat from the sun or warm water.",
     },
     {
       q: `Can I get a quote for my own ${job.car}?`,
@@ -120,7 +120,7 @@ export default function GalleryJob() {
   const relatedJobs = [...related, ...more];
   const note = galleryJobNote(job.slug);
   const faqs = [...(note ? [note.faq] : []), ...FAQS(job)];
-  const description = `${services} on a ${job.car} at Skyline Customs in Chantilly, VA. What we covered and why it fits this car. STEK film, 12-year warranty. Free quotes.`;
+  const description = `${services} on a ${job.car} at Skyline Customs in Chantilly, VA. What we covered and why it fits this car. PURE PPF Crystal film, 12-year warranty. Free quotes.`;
   const dateCreated = job.createdAt ? new Date(job.createdAt).toISOString().slice(0, 10) : undefined;
 
   return (
@@ -237,7 +237,7 @@ export default function GalleryJob() {
                 {hasPpf && (
                   <div className="border border-zinc-800 p-4">
                     <dt className="text-zinc-400 text-xs uppercase tracking-widest mb-1">Film</dt>
-                    <dd className="text-white font-semibold">STEK, 12-year warranty</dd>
+                    <dd className="text-white font-semibold">PURE PPF, 12-year warranty</dd>
                   </div>
                 )}
                 {hasCeramic && (
@@ -263,7 +263,7 @@ export default function GalleryJob() {
               {note?.process && <p className="text-zinc-300 leading-relaxed mb-5">{note.process}</p>}
               <ol className="space-y-3 text-zinc-300 text-sm">
                 <li><span className="text-[#E85D04] font-bold mr-2">01</span>Two-bucket wash, iron decontamination, and clay bar so nothing is trapped under the film.</li>
-                {hasPpf && <li><span className="text-[#E85D04] font-bold mr-2">02</span>Computer-cut STEK patterns for the {job.car}, with edges wrapped or tucked where the panel allows so there is no visible edge.</li>}
+                {hasPpf && <li><span className="text-[#E85D04] font-bold mr-2">02</span>Computer-cut PURE PPF's patterns for the {job.car}, with edges wrapped or tucked where the panel allows so there is no visible edge.</li>}
                 {hasPpf && <li><span className="text-[#E85D04] font-bold mr-2">03</span>Wet install, squeegee-out, and a heat set on every edge so the film stays put through Virginia summers and car washes.</li>}
                 {hasCeramic && <li><span className="text-[#E85D04] font-bold mr-2">{hasPpf ? "04" : "02"}</span>Panel wipe and ceramic coating applied to the film and the paint, then cured indoors before the car goes home.</li>}
                 <li><span className="text-[#E85D04] font-bold mr-2">{hasPpf && hasCeramic ? "05" : hasPpf || hasCeramic ? "03" : "02"}</span>Final inspection under our lights, aftercare walkthrough, and warranty registration.</li>

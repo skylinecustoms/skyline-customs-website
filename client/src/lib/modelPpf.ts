@@ -25,7 +25,7 @@ export interface VehicleBrand {
 
 const shared = {
   install: { q: "How long does the install take?", a: "Full front is usually one day; full front extended one to two days. Every job starts with a decontamination wash and ends with our walk-and-pay inspection under high-intensity lighting before you pay." },
-  warranty: { q: "What warranty comes with the film?", a: "STEK DYNOshield carries a 12-year manufacturer warranty against yellowing, cracking, and peeling, and it self-heals light scratches and swirl marks with heat." },
+  warranty: { q: "What warranty comes with the film?", a: "PURE PPF Crystal Series carries a 12-year manufacturer warranty against bubbling, cracking, delamination, and yellowing, and it self-heals light scratches and swirl marks with heat." },
   ceramic: { q: "Should I add a ceramic coating on top?", a: "Yes. A coating over the film keeps it hydrophobic, protects it from UV and bird droppings, and makes the whole car easier to wash. Our monthly specials often bundle the two." },
 };
 
@@ -33,7 +33,7 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "bmw", name: "BMW", headline: "PPF",
     seoTitle: "BMW Full Front PPF in Northern Virginia | 3 Series, X5, iX & M",
-    seoDescription: "BMW paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
+    seoDescription: "BMW paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
     intro: "BMW's modern clear coat is thin, the front bumpers are large and low, and the kidney grilles and lower intakes take the brunt of every highway mile on I-66 and the Toll Road. Film on the front end is the single most common request we get from BMW owners in Northern Virginia, from M340i daily drivers to iX EVs.",
     photoMatch: /bmw/i,
     videoIds: ["ZvVdjXH06ug"],
@@ -53,10 +53,10 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
     ],
     faqs: [
       { q: "Does PPF affect BMW's warranty?", a: "No. Paint protection film is a removable product that does not alter the vehicle or its paint. It has no effect on BMW's new-vehicle or paint warranty." },
-      { q: "Which BMWs do you film most often in Northern Virginia?", a: "The M340i, X5, iX, and M850i lead, followed by the X3, 5 Series, and M3 and M4. Every one gets a computer-cut STEK DYNOshield pattern for its exact bumper, grille surround, and mirror caps, so there is no hand-trimming on the paint." },
+      { q: "Which BMWs do you film most often in Northern Virginia?", a: "The M340i, X5, iX, and M850i lead, followed by the X3, 5 Series, and M3 and M4. Every one gets a computer-cut PURE PPF Crystal Series pattern for its exact bumper, grille surround, and mirror caps, so there is no hand-trimming on the paint." },
       { q: "Should I film the kidney grille surround and the headlights?", a: "Yes, both are in every full front package. The grille surround on current 3, 4, and X models is the first panel to show chips, and the headlights on an M car are expensive; the film covers them in the same self-healing layer as the hood and bumper." },
       { q: "I lease my BMW. Is PPF still worth it?", a: "Often more so. The film takes the chips for the lease term and peels off cleanly at turn-in, so the car goes back with factory paint and no excess-wear charge for a sandblasted bumper. Most lease customers choose full front for that reason." },
-      { q: "Can you protect frozen or matte BMW paint?", a: "Yes. We use stealth (matte) STEK film that preserves the satin look of BMW Individual frozen colors while adding the same self-healing protection." },
+      { q: "Can you protect frozen or matte BMW paint?", a: "Yes. We use stealth (matte) PURE PPF Crystal film that preserves the satin look of BMW Individual frozen colors while adding the same self-healing protection." },
       { q: "How much does BMW PPF cost?", a: "Pricing depends on the vehicle and how much you cover, and we confirm every number at an in-person inspection. Send us the year, make, model, and the coverage you want through the free quote form and we reply with an exact price, usually within the hour." },
       shared.install, shared.warranty, shared.ceramic,
     ],
@@ -64,7 +64,7 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "porsche", name: "Porsche", headline: "PPF",
     seoTitle: "Porsche Full Front PPF in Northern Virginia | 911, Taycan, Macan",
-    seoDescription: "Porsche paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut for 911, Cayman, Taycan, Macan, and Cayenne. 12-year warranty. Free quotes.",
+    seoDescription: "Porsche paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 911, Cayman, Taycan, Macan, and Cayenne. 12-year warranty. Free quotes.",
     intro: "Porsche owners in Northern Virginia drive their cars, whether that means a Cayenne on the Beltway every day, a 911 to Skyline Drive on Sunday, or a GT car to Summit Point for a track day. Wide front bumpers, exposed radiator intakes, and painted rocker panels mean the film needs to cover more than a partial kit does, and most Porsche customers choose full front with rockers.",
     photoMatch: /porsche/i,
     videoIds: ["ZvVdjXH06ug"],
@@ -91,7 +91,7 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "corvette", name: "Corvette", headline: "PPF",
     seoTitle: "Corvette Full Front PPF in Northern Virginia | C8, Z06 & E-Ray",
-    seoDescription: "Corvette paint protection film in Chantilly, VA. Full front STEK DYNOshield for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
+    seoDescription: "Corvette paint protection film in Chantilly, VA. Full front PURE PPF Crystal Series for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
     intro: "The mid-engine C8 puts a low, wide nose and a front splitter inches off the pavement, right where every pebble on I-66 and Route 28 lands. We've filmed C8 Stingrays, Z06s, and E-Rays in the Chantilly bay, and Corvette owners are the group most likely to protect the front end from day one.",
     photoMatch: /corvette|c8/i,
     videoIds: ["euOKAH_QStE", "U0hjC5pdMZM"],
@@ -116,7 +116,7 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "rivian", name: "Rivian", headline: "PPF",
     seoTitle: "Rivian R1T & R1S Full Front PPF in Northern Virginia",
-    seoDescription: "Rivian R1T and R1S paint protection film in Chantilly, VA. Self-healing STEK DYNOshield, computer-cut around the cameras and sensors. 12-year warranty. Free quotes.",
+    seoDescription: "Rivian R1T and R1S paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut around the cameras and sensors. 12-year warranty. Free quotes.",
     intro: "Rivians get used the way they were designed to be: gravel roads out past Leesburg, trailheads in Shenandoah, and daily commutes on the Dulles Toll Road. The tall front end, wide fenders, and painted rocker area on the R1T and R1S take constant abuse, and because Rivian paint is only available in a handful of colors, keeping the original finish matters for resale.",
     photoMatch: /rivian/i,
     videoIds: [],
@@ -140,8 +140,8 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "bronco", name: "Bronco", headline: "PPF",
     seoTitle: "Ford Bronco Full Front PPF in Northern Virginia | Skyline Customs",
-    seoDescription: "Ford Bronco paint protection film in Chantilly, VA. STEK DYNOshield for Bronco, Raptor and Bronco Sport: full front plus rocker and fender coverage. 12-year warranty.",
-    intro: "Broncos live two lives in Northern Virginia: commuting on I-66 during the week and running trails, beaches, and gravel on the weekend. Fender flares, rocker panels, and the flat hood take the abuse, and with the doors and roof coming off, the door edges and jambs get more wear than on any other vehicle we see. We've filmed and tinted Broncos in the Chantilly bay, and the same STEK DYNOshield film covers all of it.",
+    seoDescription: "Ford Bronco paint protection film in Chantilly, VA. PURE PPF Crystal Series for Bronco, Raptor and Bronco Sport: full front plus rocker and fender coverage. 12-year warranty.",
+    intro: "Broncos live two lives in Northern Virginia: commuting on I-66 during the week and running trails, beaches, and gravel on the weekend. Fender flares, rocker panels, and the flat hood take the abuse, and with the doors and roof coming off, the door edges and jambs get more wear than on any other vehicle we see. We've filmed and tinted Broncos in the Chantilly bay, and the same PURE PPF Crystal Series film covers all of it.",
     photoMatch: /bronco/i,
     videoIds: ["FsQ8yZxh4Es"],
     models: [

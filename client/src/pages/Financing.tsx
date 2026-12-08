@@ -115,7 +115,7 @@ export default function Financing() {
             <div className="border border-zinc-800 bg-[#0A0A0A] p-8">
               <Shield className="w-8 h-8 text-[#E85D04] mb-4" />
               <p className="text-white font-semibold mb-2">Same warranty, same work</p>
-              <p className="text-zinc-400 text-sm leading-relaxed">Paying over time changes nothing about the job: the STEK 12-year film warranty, the System X 10-year coating warranty, and the lifetime tint warranty all register to your car the same way.</p>
+              <p className="text-zinc-400 text-sm leading-relaxed">Paying over time changes nothing about the job: the PURE PPF 12-year film warranty, the System X 10-year coating warranty, and the lifetime tint warranty all register to your car the same way.</p>
             </div>
           </div>
         </section>
