@@ -163,6 +163,10 @@ function buildFaq(price: string, freeItems: IncludedService[], hasCorrection: bo
       q: `What exactly is included in the ${priceText} package?`,
       a: `PURE PPF Crystal Series Full Front PPF is what you pay for — that covers the hood, front bumper, both fenders, side mirrors, and headlights. Included free this month: ${freeList}. Every car also gets a full decontamination wash and our walk-and-pay inspection before you pay a dime.`,
     },
+    ...(freeItems.some((f) => /ceramic/i.test(f.name)) ? [{
+      q: "Which ceramic coating is included?",
+      a: "System X Pro+, the professional 9H coating with a 6-year registered warranty, on every painted panel including the film. Skyline Customs is a certified System X dealer. If you want the 10-year System X Max G+ instead, ask when you book and we will quote the upgrade.",
+    }] : []),
     {
       q: "What does the Walk-and-Pay Guarantee mean?",
       a: "Before you pay the balance, we walk every panel with you under high-intensity lighting. If anything isn't right — an edge lifting, a bubble, anything — we fix it before you pay. If you're not satisfied, you don't pay.",
@@ -179,7 +183,7 @@ function buildFaq(price: string, freeItems: IncludedService[], hasCorrection: bo
       q: "How long does the install take?",
       a: hasCorrection
         ? "Plan for 2–3 days. Day 1 is decontamination and paint correction. Day 2 is the PPF installation. Day 3 is ceramic coating application and final inspection. We'll give you a specific timeline when you book."
-        : "Plan for 2–3 days. Day 1 is decontamination and surface prep. Day 2 is the PPF installation. Day 3 is the ceramic coating and final inspection. We'll give you a specific timeline when you book.",
+        : "Plan for 2–3 days. Day 1 is decontamination and surface prep. Day 2 is the PPF installation. Day 3 is the System X Pro+ ceramic coating and final inspection. We'll give you a specific timeline when you book.",
     },
     {
       q: "Is this really full front coverage — or just a partial kit?",
@@ -1250,7 +1254,7 @@ export default function JuneSpecial() {
                   <span className="mt-1 w-5 h-5 shrink-0 border border-zinc-500 bg-white/15" aria-hidden="true" />
                   <div>
                     <p className="font-display text-2xl text-white leading-none mb-1">Ceramic coating <span className="text-[#E85D04] text-sm tracking-widest align-middle ml-1">FREE</span></p>
-                    <p className="text-zinc-400 text-sm leading-relaxed">Every painted panel on the car, over the film too. Water beads off, UV cannot fade it, and a wash takes ten minutes.</p>
+                    <p className="text-zinc-400 text-sm leading-relaxed">System X Pro+ with a 6-year warranty on every painted panel, over the film too. Water beads off, UV cannot fade it, and a wash takes ten minutes.</p>
                   </div>
                 </div>
               )}
@@ -1299,9 +1303,9 @@ export default function JuneSpecial() {
                 photo: "/images/w/2024-mercedes-gle-53-amg-coupe-full-front-ppf-ceramic-coating-chantilly-va-960.webp",
                 alt: "Mercedes GLE 53 AMG with a full-car ceramic coating at Skyline Customs in Chantilly, VA",
                 title: "Ceramic Coating",
-                sub: "Whole car, included",
+                sub: "System X Pro+, whole car",
                 free: true,
-                items: ["Every painted panel", "Hydrophobic top coat", "UV protection", "Deeper gloss", "Easier washing", "Included at no charge"],
+                items: ["System X Pro+, 6-year warranty", "Every painted panel", "Hydrophobic top coat", "UV protection", "Deeper gloss", "Included at no charge"],
               }] : []),
             ].map((card) => (
               <div key={card.title} className="border border-zinc-800 bg-[#0A0A0A] overflow-hidden flex flex-col">
@@ -1438,7 +1442,7 @@ export default function JuneSpecial() {
                     step: "04",
                     icon: Shield,
                     title: "Ceramic + Inspection",
-                    body: "Ceramic coating applied over the PPF and across the full vehicle. Final walk-and-pay inspection under high-intensity lighting.",
+                    body: "System X Pro+ ceramic coating applied over the PPF and across the full vehicle. Final walk-and-pay inspection under high-intensity lighting.",
                   }
                 : {
                     step: "04",
