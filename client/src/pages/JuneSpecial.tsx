@@ -1254,7 +1254,7 @@ export default function JuneSpecial() {
                   <span className="mt-1 w-5 h-5 shrink-0 border border-zinc-500 bg-white/15" aria-hidden="true" />
                   <div>
                     <p className="font-display text-2xl text-white leading-none mb-1">Ceramic coating <span className="text-[#E85D04] text-sm tracking-widest align-middle ml-1">FREE</span></p>
-                    <p className="text-zinc-400 text-sm leading-relaxed">System X Pro+ with a 6-year warranty on every painted panel, over the film too. Water beads off, UV cannot fade it, and a wash takes ten minutes.</p>
+                    <p className="text-zinc-400 text-sm leading-relaxed">System X Pro+ on every painted panel, over the film too. Water beads off, UV cannot fade it, and a wash takes ten minutes.</p>
                   </div>
                 </div>
               )}
@@ -1305,7 +1305,7 @@ export default function JuneSpecial() {
                 title: "Ceramic Coating",
                 sub: "System X Pro+, whole car",
                 free: true,
-                items: ["System X Pro+, 6-year warranty", "Every painted panel", "Hydrophobic top coat", "UV protection", "Deeper gloss", "Included at no charge"],
+                items: ["System X Pro+ ceramic", "Every painted panel", "Hydrophobic top coat", "UV protection", "Deeper gloss", "Included at no charge"],
               }] : []),
             ].map((card) => (
               <div key={card.title} className="border border-zinc-800 bg-[#0A0A0A] overflow-hidden flex flex-col">
