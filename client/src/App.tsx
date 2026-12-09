@@ -10,12 +10,7 @@ import { X } from "lucide-react";
 import { installEngagementTracking, pageViewSent, trackPageView } from "@/lib/analytics";
 import { installAliveButtons } from "@/lib/aliveButtons";
 import TextUsButton from "@/components/TextUsButton";
-import { CITIES, CITY_ORDER, cityPath, cityServices } from "@/lib/localSeo";
-import { MODEL_PAGES } from "@/lib/modelPages";
-import { AUDIENCE_PAGES } from "@/lib/audiencePages";
 import { ES_PAGES } from "@/lib/es";
-import { COMPARISON_PAGES } from "@/lib/comparisons";
-import { BODY_TYPE_PAGES } from "@/lib/bodyTypePages";
 
 // ─── Announcement Banner (controlled via Telegram bot /announce command) ─────
 function ScrollToTop() {
@@ -49,7 +44,6 @@ const Videos = lazy(() => import("./pages/Videos"));
 const Faq = lazy(() => import("./pages/Faq"));
 const Reviews = lazy(() => import("./pages/Reviews"));
 const TeslaPPF = lazy(() => import("./pages/TeslaPPF"));
-const ModelPPF = lazy(() => import("./pages/ModelPPF"));
 const BmwPPF = lazy(() => import("./pages/BmwPPF"));
 const PorschePPF = lazy(() => import("./pages/PorschePPF"));
 const CorvettePPF = lazy(() => import("./pages/CorvettePPF"));
@@ -73,11 +67,10 @@ const BlogIndex = lazy(() => import("./pages/BlogIndex"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const ServiceAreas = lazy(() => import("./pages/ServiceAreas"));
 const JuneSpecial = lazy(() => import("./pages/JuneSpecial"));
-const PromoArchive = lazy(() => import("./pages/PromoArchive"));
-// City × service landing pages: one route per city per service, generated from lib/localSeo.ts
-const LocalServicePage = lazy(() => import("./components/LocalServicePage"));
-const AudiencePage = lazy(() => import("./components/AudiencePage"));
 const SpanishServicePage = lazy(() => import("./components/SpanishServicePage"));
+// Model, body-type, audience, comparison, city × service and past-special pages resolve from the slug
+// inside this lazy chunk, so their copy-heavy data modules stay out of the main bundle.
+const SlugRouter = lazy(() => import("./components/SlugRouter"));
 const EsPromo = lazy(() => import("./pages/EsPromo"));
 const FleetPPF = lazy(() => import("./pages/FleetPPF"));
 const FullFrontPPF = lazy(() => import("./pages/FullFrontPPF"));
@@ -87,8 +80,6 @@ const CeramicPromo = lazy(() => import("./pages/CeramicPromo"));
 const TintPromo = lazy(() => import("./pages/TintPromo"));
 const GiftCertificates = lazy(() => import("./pages/GiftCertificates"));
 const Financing = lazy(() => import("./pages/Financing"));
-const ComparisonPageLazy = lazy(() => import("./components/ComparisonPage"));
-const VehiclePPFPageLazy = lazy(() => import("./components/VehiclePPFPage"));
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -103,21 +94,6 @@ function Router() {
       <Route path={"/faq"} component={Faq} />
       <Route path={"/reviews"} component={Reviews} />
       <Route path={"/tesla-ppf"} component={TeslaPPF} />
-      {MODEL_PAGES.map((m) => (
-        <Route key={m.slug} path={`/${m.slug}-ppf`}>{() => <ModelPPF slug={m.slug} />}</Route>
-      ))}
-      {/* PPF by body type (/truck-ppf, /ev-ppf, /suv-ppf) */}
-      {BODY_TYPE_PAGES.map((b) => (
-        <Route key={b.slug} path={`/${b.slug}-ppf`}>{() => <VehiclePPFPageLazy brand={b} />}</Route>
-      ))}
-      {/* Bases, federal workplaces, and dealer-delivery areas */}
-      {AUDIENCE_PAGES.map((a) => (
-        <Route key={a.path} path={a.path}>{() => <AudiencePage data={a} />}</Route>
-      ))}
-      {/* Comparison guides */}
-      {COMPARISON_PAGES.map((c) => (
-        <Route key={c.path} path={c.path}>{() => <ComparisonPageLazy data={c} />}</Route>
-      ))}
       {/* Spanish pages */}
       {ES_PAGES.map((p) => (
         <Route key={p.path} path={p.path}>{() => <SpanishServicePage data={p} />}</Route>
@@ -163,14 +139,6 @@ function Router() {
         <Redirect to="/" />
       </Route>
 
-      {/* City × service local SEO landing pages (VA, MD, DC), generated from lib/localSeo.ts */}
-      {CITY_ORDER.flatMap((city) =>
-        cityServices(CITIES[city]).filter(() => !CITIES[city].isHome).map((svc) => (
-          <Route key={cityPath(svc, city)} path={cityPath(svc, city)}>
-            {() => <LocalServicePage city={city} service={svc} />}
-          </Route>
-        ))
-      )}
 
       {/* Service Areas hub */}
       <Route path={'/service-areas'} component={ServiceAreas} />
@@ -199,17 +167,11 @@ function Router() {
       <Route path={'/privacy-policy-112467'} component={PrivacyPolicy} />
       <Route path={'/terms-of-service'} component={TermsOfService} />
 
-      {/* Promo archive pages -- e.g. /june-special, /july-special, /august-special */}
-      {/* MUST stay BELOW all static named routes so it doesn't swallow them */}
-      <Route path={'/:archivedSlug'}>
-        {(params) => {
-          const slug = params.archivedSlug ?? '';
-          // Match month-special slugs (e.g. june-special) AND month-year slugs (e.g. june-2026, july-2026)
-          if (/^[a-z]+-special$/.test(slug) || /^[a-z]+-\d{4}$/.test(slug)) {
-            return <PromoArchive archivedSlug={slug} />;
-          }
-          return <NotFound />;
-        }}
+      {/* Generated pages by slug: model and body-type PPF pages, audience pages, comparison guides,
+          city × service pages, past specials (/june-special, /july-2026). MUST stay BELOW every
+          static named route so it does not swallow them. */}
+      <Route path={'/:slug'}>
+        {(params) => <SlugRouter slug={params.slug ?? ''} />}
       </Route>
 
       {/* Final fallback */}

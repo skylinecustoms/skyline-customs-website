@@ -11,6 +11,10 @@ export interface BlogPost {
   date: string;
   /** Set when an article has been substantially refreshed; shown as the modified date. */
   updated?: string;
+  /** Page language; English when omitted. Spanish posts are left out of the English lists. */
+  lang?: "en" | "es";
+  /** Slug of the same article in the other language, for hreflang. */
+  alternateSlug?: string;
   readTime: string;
   category: string;
   heroImage: string;
@@ -26,7 +30,10 @@ export interface BlogSection {
   content: string | string[] | BlogTable | BlogCta | BlogImage;
 }
 
+import { TINT_LAW_POSTS } from "@/lib/blogTintLaw";
+
 export const blogPosts: BlogPost[] = [
+  ...TINT_LAW_POSTS,
   {
     slug: "window-tinting-near-me-chantilly-va",
     title: "Window Tinting Near Me: Why Chantilly, VA Drivers Choose Skyline Customs",
@@ -78,7 +85,8 @@ export const blogPosts: BlogPost[] = [
     title: "Virginia Tint Laws 2026: Legal Tint in VA and Is 5% Legal?",
     excerpt: "Legal tint in VA for 2026: 50% on front side windows, 35% on a sedan's rear glass, and any darkness behind the front doors of SUVs and trucks, 5% included.",
     date: "March 23, 2026",
-    updated: "November 30, 2026",
+    updated: "December 9, 2026",
+    alternateSlug: "ley-de-polarizado-en-virginia-2026",
     readTime: "5 min read",
     category: "Window Tinting",
     heroImage: "/images/tint_2_9df4da50.webp",
@@ -135,15 +143,15 @@ export const blogPosts: BlogPost[] = [
       { type: "p", content: "Every tint job at Skyline Customs is a legal shade of GeoShield Pro Nano Ceramic, computer-cut for your exact car and backed by a nationwide lifetime warranty, installed in two to four hours at our shop in Chantilly. Most of our tint customers drive in from [Tysons](/window-tinting-tysons-va), [Manassas](/window-tinting-manassas-va), [Woodbridge](/window-tinting-woodbridge-va), [Alexandria](/window-tinting-alexandria-va), [Fairfax](/window-tinting-fairfax-va), and [Ashburn](/window-tinting-ashburn-va), and we check the VLT on every window before you leave so an inspection is never a question. The [window tinting page](/services/window-tinting) covers the shades and the film." },
       { type: "h2", content: "Frequently Asked Questions" },
       { type: "h3", content: "Is 5% tint legal in VA?" },
-      { type: "p", content: "Only on the rear side windows and back glass of an SUV, truck, or van, where Virginia allows any darkness behind the front doors. On a sedan, 5% is illegal anywhere: the rear windows must stay at 35% VLT or lighter. Five percent is never legal on front side windows or the windshield on any vehicle, with or without a medical exemption." },
+      { type: "p", content: "Only on the rear side windows and back glass of an SUV, truck, or van, where Virginia allows any darkness behind the front doors. On a sedan, 5% is illegal anywhere: the rear windows must stay at 35% VLT or lighter. Five percent is never legal on front side windows or the windshield on any vehicle, with or without a medical exemption. Full answer: [is 5% tint legal in Virginia](/blog/is-5-percent-tint-legal-in-virginia)." },
       { type: "h3", content: "What is the legal tint limit in Virginia?" },
       { type: "p", content: "Front side windows: 50% on every vehicle. Rear side windows and back glass: 35% on a sedan, any darkness on an SUV, truck, or van. That is why the most common legal setup we install is a 50% ceramic film on the front doors with 20% behind them on an SUV, or 35% all around on a sedan." },
       { type: "h3", content: "Is 20% tint legal in Virginia?" },
-      { type: "p", content: "Yes, but only behind the front doors of an SUV, truck, or van. 20% is illegal on a sedan's rear side windows and back glass (the limit there is 35%), and on the front side windows of any vehicle, where Virginia's window tint law requires 50% or lighter. The most common legal 20% setup we install is 20% on an SUV's rear windows with 50% on the front doors." },
+      { type: "p", content: "Yes, but only behind the front doors of an SUV, truck, or van. 20% is illegal on a sedan's rear side windows and back glass (the limit there is 35%), and on the front side windows of any vehicle, where Virginia's window tint law requires 50% or lighter. The most common legal 20% setup we install is 20% on an SUV's rear windows with 50% on the front doors. Full answer: [is 20% tint legal in Virginia](/blog/is-20-percent-tint-legal-in-virginia)." },
       { type: "h3", content: "Is 35% tint legal in VA?" },
-      { type: "p", content: "Yes on the rear side windows and back glass of every vehicle: 35% is the limit on a sedan and well within the rules on an SUV, truck, or van. No on the front side windows, where Virginia requires 50% or lighter on all vehicles." },
+      { type: "p", content: "Yes on the rear side windows and back glass of every vehicle: 35% is the limit on a sedan and well within the rules on an SUV, truck, or van. No on the front side windows, where Virginia requires 50% or lighter on all vehicles. Full answer: [is 35% tint legal in Virginia](/blog/is-35-percent-tint-legal-in-virginia)." },
       { type: "h3", content: "What tint is legal on front windows in Virginia?" },
-      { type: "p", content: "50% VLT or lighter on the driver and passenger windows of every car, SUV, truck, and van, measured with the glass and film together. A 50% ceramic film is the darkest legal choice, and it still blocks 99% of UV and most of the heat." },
+      { type: "p", content: "50% VLT or lighter on the driver and passenger windows of every car, SUV, truck, and van, measured with the glass and film together. A 50% ceramic film is the darkest legal choice, and it still blocks 99% of UV and most of the heat. Full answer: [is 50% tint legal in Virginia](/blog/is-50-percent-tint-legal-in-virginia)." },
       { type: "h3", content: "Can I tint my windshield in Virginia?" },
       { type: "p", content: "Only the top five inches, down to the AS-1 line, with non-reflective film. Full windshield tinting is illegal in Virginia. A clear ceramic windshield film that blocks heat and UV without darkening the glass is a legal alternative, and we can quote it with your tint." },
       { type: "h3", content: "Does factory privacy glass count toward the VLT limit?" },

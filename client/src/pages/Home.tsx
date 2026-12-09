@@ -12,11 +12,11 @@ import { useGoogleRating } from "@/lib/reviews";
 import ActivePromoBanner from "@/components/ActivePromoBanner";
 import BrandMarquee from "@/components/BrandMarquee";
 import CompareLinks from "@/components/CompareLinks";
-import VehicleLinks from "@/components/VehicleLinks";
 import { SUPPLIERS, VEHICLE_MAKES } from "@shared/brands";
 import { responsiveImage, variantUrl } from "@/lib/responsiveImage";
 import { withLiveReviews } from "@shared/live";
 const VideoSection = lazy(() => import("@/components/VideoSection"));
+const VehicleLinks = lazy(() => import("@/components/VehicleLinks"));
 // Below the fold: the form (and its year/make/model lists) loads in its own chunk, not the main bundle.
 const QuoteSection = lazy(() => import("@/components/QuoteSection"));
 const InstagramSection = lazy(() => import("@/components/InstagramSection"));
@@ -488,7 +488,7 @@ export default function Home() {
           <div className="space-y-4 text-zinc-400 leading-relaxed">
             <p>
               Skyline Customs is a paint protection film, ceramic coating and window tint shop at 4215 Walney Rd, Suite 1A &amp; B,
-              Chantilly, VA 20151, just off Route 28. Most of our work is <Link href="/services/ppf" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">full front PPF</Link>:
+              Chantilly, VA 20151, just off Route 28. Most of our work is <Link href="/full-front-ppf" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">full front PPF</Link>:
               PURE PPF Crystal Series film on the full hood, bumper, fenders, mirrors and headlights, with a 12-year manufacturer warranty.
             </p>
             <p>
@@ -622,7 +622,7 @@ export default function Home() {
         </div>
       </section>
 
-      <VehicleLinks />
+      <Suspense fallback={<div className="min-h-[7rem] bg-[#0A0A0A]" />}><VehicleLinks /></Suspense>
       <CompareLinks />
 
       <LatestFromBlog />

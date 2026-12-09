@@ -109,8 +109,8 @@ export const STATIC_META: Record<string, PageMeta> = {
     canonical: `${BASE_URL}/faq`,
   },
   "/tesla-ppf": {
-    title: "Tesla Full Front PPF in Northern Virginia | Model 3, Y, S & X",
-    description: "Tesla paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for Model 3, Y, S, X, and Cybertruck. 12-year warranty. Free quotes.",
+    title: "Tesla PPF Near Me: Model 3, Y, S, X & Cybertruck | Chantilly, VA",
+    description: "Tesla PPF near you in Northern Virginia: self-healing PURE PPF Crystal Series, computer-cut for Model 3, Model Y, Model S, Model X, and Cybertruck at our Chantilly shop. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/tesla-ppf`,
   },
   "/tesla-model-y-ppf": {
@@ -134,7 +134,7 @@ export const STATIC_META: Record<string, PageMeta> = {
     canonical: `${BASE_URL}/porsche-911-ppf`,
   },
   "/bmw-ppf": {
-    title: "BMW Full Front PPF in Northern Virginia | 3 Series, X5, iX & M",
+    title: "BMW PPF Near Me: 3 Series, X5, iX & M | Northern Virginia",
     description: "BMW paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
     canonical: `${BASE_URL}/bmw-ppf`,
   },
@@ -144,7 +144,7 @@ export const STATIC_META: Record<string, PageMeta> = {
     canonical: `${BASE_URL}/porsche-ppf`,
   },
   "/corvette-ppf": {
-    title: "Corvette Full Front PPF in Northern Virginia | C8, Z06 & E-Ray",
+    title: "Corvette PPF Near Me: C8, Z06 & E-Ray | Northern Virginia",
     description: "Corvette paint protection film in Chantilly, VA. Full front PURE PPF Crystal Series for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
     canonical: `${BASE_URL}/corvette-ppf`,
   },
@@ -581,6 +581,15 @@ export async function resolveMetaForPath(urlPath: string): Promise<PageMeta> {
   return { ...meta, title: withLiveReviews(fitTitle(SEO_TITLES[path] ?? meta.title)), description: withLiveReviews(fitDescription(SEO_DESCRIPTIONS[path] ?? meta.description)) };
 }
 
+/** hreflang pair for a static article that exists in English and Spanish. */
+function blogAlternates(post: { slug: string; lang?: string; alternateSlug?: string }): Pick<PageMeta, "alternates"> {
+  const twin = post.alternateSlug ? staticBlogPosts.find((p) => p.slug === post.alternateSlug) : staticBlogPosts.find((p) => p.alternateSlug === post.slug);
+  if (!twin) return {};
+  const en = (post.lang ?? "en") === "en" ? post : twin;
+  const es = en === post ? twin : post;
+  return { alternates: [{ lang: "en", href: `/blog/${en.slug}` }, { lang: "es", href: `/blog/${es.slug}` }, { lang: "x-default", href: `/blog/${en.slug}` }] };
+}
+
 async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
   // Strip query string
   const cleanPath = urlPath.split("?")[0].split("#")[0];
@@ -689,7 +698,9 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
         preloadImage: staticPost.heroImage,
         ogImage: staticPost.heroImage,
         ogType: "article",
-        ...(Number.isNaN(Date.parse(staticPost.date)) ? {} : { publishedTime: new Date(staticPost.date).toISOString(), modifiedTime: new Date(staticPost.date).toISOString() }),
+        ...(Number.isNaN(Date.parse(staticPost.date)) ? {} : { publishedTime: new Date(staticPost.date).toISOString(), modifiedTime: new Date(staticPost.updated ?? staticPost.date).toISOString() }),
+        ...(staticPost.lang === "es" ? { lang: "es" } : {}),
+        ...blogAlternates(staticPost),
       };
     }
   }

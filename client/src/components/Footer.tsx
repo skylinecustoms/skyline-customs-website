@@ -1,7 +1,9 @@
 import { Link } from "wouter";
 import { getLive, hoursLine, reviewsPlus } from "@shared/live";
 import { Phone, Mail, MapPin, Instagram, Youtube } from "lucide-react";
-import { CITIES, CITY_ORDER, cityPath } from "@/lib/localSeo";
+import { lazy, Suspense } from "react";
+
+const FooterCities = lazy(() => import("@/components/FooterCities"));
 
 export default function Footer() {
   return (
@@ -71,7 +73,7 @@ export default function Footer() {
                 { label: "PPF Cost Guide", href: "/ppf-cost" },
                 { label: "Tesla PPF", href: "/tesla-ppf" },
                 { label: "PPF vs Ceramic Coating", href: "/ppf-vs-ceramic-coating" },
-                { label: "Partial vs Full Front PPF", href: "/partial-front-vs-full-front-ppf" },
+                { label: "Full Front PPF Guide", href: "/full-front-ppf" },
                 { label: "Ceramic Coating vs Wax", href: "/ceramic-coating-vs-wax" },
                 { label: "Tint Types Compared", href: "/ceramic-vs-carbon-vs-dyed-tint" },
                 { label: "PPF for Trucks", href: "/truck-ppf" },
@@ -108,18 +110,7 @@ export default function Footer() {
             <h3 className="font-display text-lg text-[oklch(0.96_0.008_85)] tracking-wider mb-5">
               AREAS WE SERVE
             </h3>
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
-              {CITY_ORDER.filter((city) => !CITIES[city]?.isHome).map((city) => (
-                <li key={city}>
-                  <Link
-                    href={cityPath("ppf", city)}
-                    className="text-[oklch(0.66_0.01_285)] text-sm hover:text-brand-orange transition-colors"
-                  >
-                    {city}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <Suspense fallback={<ul className="grid grid-cols-2 gap-x-4 gap-y-2 min-h-[12rem]" aria-busy="true" />}><FooterCities /></Suspense>
             <Link href="/service-areas" className="inline-block mt-4 text-brand-orange text-xs font-mono-brand uppercase tracking-widest underline underline-offset-2 decoration-1 hover:decoration-2">
               All service areas
             </Link>

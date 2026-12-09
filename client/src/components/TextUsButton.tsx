@@ -28,7 +28,7 @@ export default function TextUsButton() {
 
   // Check for a sticky bar after each route change (the bars mount with their page).
   useEffect(() => {
-    setHidden(/^\/(get-a-quote|contact|thank-you|admin)/.test(path));
+    setHidden(/^\/(get-a-quote|contact|thank-you|admin|privacy-policy|terms-of-service|sms-terms)/.test(path));
     const check = () => {
       const bar = document.querySelector<HTMLElement>("[data-sticky-bar]");
       // A bar that has slid away sits below the viewport (Tailwind moves it with `translate`, not `transform`).

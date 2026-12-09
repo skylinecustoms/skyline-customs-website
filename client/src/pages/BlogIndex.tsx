@@ -33,7 +33,7 @@ export default function BlogIndex() {
       content: [] as BlogSection[], // the list carries no bodies (blog.list returns summaries)
     }));
     const dbSlugs = new Set(dbMapped.map((p) => p.slug));
-    const staticFiltered = staticPosts.filter((p) => !dbSlugs.has(p.slug));
+    const staticFiltered = staticPosts.filter((p) => !dbSlugs.has(p.slug) && (p.lang ?? "en") === "en");
     return [...dbMapped, ...staticFiltered];
   }, [dbPosts]);
 

@@ -452,6 +452,12 @@ export default function ServiceTint() {
             Want the full rules, including SUV rear glass, 5% limo tint, medical exemptions, and fines? Read{" "}
             <Link href="/blog/virginia-window-tint-laws-2026" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Legal Tint in VA: the 2026 Virginia window tint laws</Link>.
           </p>
+          <p className="text-zinc-400 text-sm mt-3">
+            Quick answers by shade:{" "}
+            {[["5%", "is-5-percent-tint-legal-in-virginia"], ["20%", "is-20-percent-tint-legal-in-virginia"], ["35%", "is-35-percent-tint-legal-in-virginia"], ["50%", "is-50-percent-tint-legal-in-virginia"]].map(([pct, slug], i) => (
+              <span key={slug}>{i > 0 ? " · " : ""}<Link href={`/blog/${slug}`} className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">is {pct} tint legal in Virginia</Link></span>
+            ))}
+          </p>
         </div>
       </section>
 

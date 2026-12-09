@@ -191,4 +191,5 @@ export const CERAMIC_VS_WAX: ComparisonData = {
 };
 
 /** The comparison guides that are routed from data (the two older ones have their own pages). */
-export const COMPARISON_PAGES: ComparisonData[] = [PARTIAL_VS_FULL_FRONT, CERAMIC_VS_WAX];
+/** Pages with their own URL. PARTIAL_VS_FULL_FRONT now lives inside /full-front-ppf (its old URL redirects there). */
+export const COMPARISON_PAGES: ComparisonData[] = [CERAMIC_VS_WAX];

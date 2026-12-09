@@ -32,7 +32,7 @@ const shared = {
 export const VEHICLE_BRANDS: VehicleBrand[] = [
   {
     slug: "bmw", name: "BMW", headline: "PPF",
-    seoTitle: "BMW Full Front PPF in Northern Virginia | 3 Series, X5, iX & M",
+    seoTitle: "BMW PPF Near Me: 3 Series, X5, iX & M | Northern Virginia",
     seoDescription: "BMW paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for 3 Series, M3, 5 Series, X3, X5, iX, and M models. 12-year warranty.",
     intro: "BMW's modern clear coat is thin, the front bumpers are large and low, and the kidney grilles and lower intakes take the brunt of every highway mile on I-66 and the Toll Road. Film on the front end is the single most common request we get from BMW owners in Northern Virginia, from M340i daily drivers to iX EVs.",
     photoMatch: /bmw/i,
@@ -90,7 +90,7 @@ export const VEHICLE_BRANDS: VehicleBrand[] = [
   },
   {
     slug: "corvette", name: "Corvette", headline: "PPF",
-    seoTitle: "Corvette Full Front PPF in Northern Virginia | C8, Z06 & E-Ray",
+    seoTitle: "Corvette PPF Near Me: C8, Z06 & E-Ray | Northern Virginia",
     seoDescription: "Corvette paint protection film in Chantilly, VA. Full front PURE PPF Crystal Series for C8 Stingray, Z06, E-Ray, and C7, computer-cut and self-healing. 12-year warranty. Free quotes.",
     intro: "The mid-engine C8 puts a low, wide nose and a front splitter inches off the pavement, right where every pebble on I-66 and Route 28 lands. We've filmed C8 Stingrays, Z06s, and E-Rays in the Chantilly bay, and Corvette owners are the group most likely to protect the front end from day one.",
     photoMatch: /corvette|c8/i,

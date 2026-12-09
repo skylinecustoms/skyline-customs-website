@@ -19,6 +19,7 @@ import CeramicPromoBanner from "@/components/CeramicPromoBanner";
 import TintPromoBanner from "@/components/TintPromoBanner";
 import VehicleLinks from "@/components/VehicleLinks";
 import TintInstallBlock from "@/components/TintInstallBlock";
+import GettingHere from "@/components/GettingHere";
 import ActivePromoBanner from "@/components/ActivePromoBanner";
 import { Shield, MapPin, Phone, Star, CheckCircle, ArrowRight, ChevronDown } from "lucide-react";
 import { useState } from "react";
@@ -270,6 +271,9 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
           <p className="text-zinc-400 text-sm mt-4">{svc.roadsBenefit}</p>
         </div>
       </section>
+
+      {/* The drive, directions, hours and a click-to-load map: real local detail Google can tell apart */}
+      {!city.isHome && <GettingHere city={city} serviceLabel={svc.label} />}
 
       {/* Tint pages: the film, the legal shades for this state, and the packages */}
       {serviceKey === "tint" && <TintInstallBlock city={city} />}

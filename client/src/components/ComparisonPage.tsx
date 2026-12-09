@@ -4,7 +4,8 @@
  */
 import { useState } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Check, ChevronDown, Minus, Phone, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Phone } from "lucide-react";
+import ComparisonTable from "@/components/ComparisonTable";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
@@ -38,19 +39,6 @@ export interface ComparisonData {
   videoIntro?: string;
   breadcrumb: string;
   related: { label: string; href: string }[];
-}
-
-function Mark({ cell }: { cell: Cell }) {
-  const icon =
-    cell.mark === "yes" ? <Check className="w-4 h-4 text-green-400 shrink-0" /> :
-    cell.mark === "no" ? <X className="w-4 h-4 text-red-400 shrink-0" /> :
-    cell.mark === "partial" ? <Minus className="w-4 h-4 text-yellow-400 shrink-0" /> : null;
-  return (
-    <span className="inline-flex items-start gap-2">
-      {icon && <span className="mt-0.5">{icon}</span>}
-      <span>{cell.text}</span>
-    </span>
-  );
 }
 
 export default function ComparisonPage({ data }: { data: ComparisonData }) {
@@ -128,28 +116,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
         <div className="container max-w-5xl">
           <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-2">Side by side</p>
           <h2 className="font-['Bebas_Neue',sans-serif] text-4xl md:text-5xl text-white mb-8">THE HONEST COMPARISON</h2>
-          <div className="overflow-x-auto -mx-4 px-4">
-            <table className="w-full min-w-[640px] text-sm border-collapse">
-              <thead>
-                <tr className="border-b border-zinc-700">
-                  <th className="text-left text-zinc-400 font-normal py-3 pr-4 w-[22%]">Factor</th>
-                  {data.columns.map((c) => (
-                    <th key={c.key} className="text-left text-white font-bold py-3 pr-4">{c.name}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {data.rows.map((r) => (
-                  <tr key={r.label} className="border-b border-zinc-800 align-top">
-                    <th scope="row" className="text-left text-zinc-300 font-semibold py-4 pr-4">{r.label}</th>
-                    {data.columns.map((c) => (
-                      <td key={c.key} className="text-zinc-400 py-4 pr-4 leading-relaxed"><Mark cell={r.cells[c.key]} /></td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ComparisonTable columns={data.columns} rows={data.rows} />
         </div>
       </section>
 

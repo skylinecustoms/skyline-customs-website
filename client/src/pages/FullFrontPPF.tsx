@@ -16,6 +16,8 @@ import CoverageDiagram from "@/components/CoverageDiagram";
 import CompareLinks from "@/components/CompareLinks";
 import { FULL_FRONT_GUIDE } from "@/lib/fullFrontGuide";
 import { GuideBlockView, renderInline } from "@/components/GuideBlocks";
+import ComparisonTable from "@/components/ComparisonTable";
+import { PARTIAL_VS_FULL_FRONT } from "@/lib/comparisons";
 import { PPF_PACKAGES } from "@/lib/ppf";
 import { MODEL_PAGES } from "@/lib/modelPages";
 import { CITIES, CITY_ORDER, cityPath, cityServices } from "@/lib/localSeo";
@@ -29,6 +31,8 @@ const plain = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/
 
 export default function FullFrontPPF() {
   const g = FULL_FRONT_GUIDE;
+  // The partial-vs-full comparison page merged into this guide; its questions ride along.
+  const faqs = [...g.faqs, ...PARTIAL_VS_FULL_FRONT.faqs.filter((f) => !g.faqs.some((x) => x.q === f.q))];
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const canonical = `${BASE_URL}${PATH}`;
   const wordCount = [...g.intro, ...g.sections.flatMap((s) => s.blocks.map((b) => (b.type === "ul" || b.type === "ol" ? b.items.join(" ") : b.text)))].join(" ").split(/\s+/).length;
@@ -57,7 +61,7 @@ export default function FullFrontPPF() {
             "articleSection": g.sections.map((s) => s.heading),
             "abstract": plain(g.intro[0]),
           },
-          { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })) },
+          { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })) },
           { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
             { "@type": "ListItem", "position": 2, "name": "Paint Protection Film", "item": `${BASE_URL}/services/ppf` },
@@ -97,7 +101,7 @@ export default function FullFrontPPF() {
               <ul className="space-y-2 mb-6">
                 {(fullFront?.coverage ?? []).map((c) => <li key={c} className="flex items-start gap-3 text-zinc-300"><CheckCircle className="w-4 h-4 text-[#E85D04] mt-1 shrink-0" />{c}</li>)}
               </ul>
-              <p className="text-zinc-400 text-sm">Partial front stops at the leading 18 inches of the hood. Full front extended adds the rockers and door edges. <Link href="/partial-front-vs-full-front-ppf" className="text-[#E85D04] underline underline-offset-2">Compare the three packages.</Link></p>
+              <p className="text-zinc-400 text-sm">Partial front stops at the leading 18 inches of the hood. Full front extended adds the rockers and door edges. <a href="#partial-vs-full-vs-extended" className="text-[#E85D04] underline underline-offset-2">Compare the three packages.</a></p>
             </div>
           </div>
         </section>
@@ -118,6 +122,21 @@ export default function FullFrontPPF() {
                   <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-2">{String(i + 1).padStart(2, "0")}</p>
                   <h2 className="font-['Bebas_Neue',sans-serif] text-4xl md:text-5xl text-white mb-5 leading-none">{s.heading}</h2>
                   {s.blocks.map((b, j) => <GuideBlockView key={j} b={b} />)}
+                  {s.id === "partial-vs-full-vs-extended" && (
+                    <div className="mt-8 not-prose">
+                      <p className="text-[#E85D04] text-xs font-bold tracking-[0.3em] uppercase mb-3">Side by side</p>
+                      <ComparisonTable columns={PARTIAL_VS_FULL_FRONT.columns} rows={PARTIAL_VS_FULL_FRONT.rows} caption="Partial front vs full front vs full front extended PPF" />
+                      <div className="grid sm:grid-cols-3 gap-px bg-zinc-800 mt-8">
+                        {PARTIAL_VS_FULL_FRONT.columns.map((c) => (
+                          <div key={c.key} className="bg-[#0A0A0A] p-5">
+                            <p className="text-white font-bold">{c.name}</p>
+                            <p className="text-zinc-500 text-xs mt-0.5 mb-2">{c.sub}</p>
+                            <p className="text-zinc-400 text-sm leading-relaxed">{c.bestFor}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </section>
               ))}
             </article>
@@ -129,7 +148,7 @@ export default function FullFrontPPF() {
           <div className="container max-w-3xl">
             <h2 className="font-['Bebas_Neue',sans-serif] text-4xl md:text-5xl text-white mb-8">FULL FRONT PPF QUESTIONS</h2>
             <div className="divide-y divide-zinc-800 border-y border-zinc-800">
-              {g.faqs.map((f, i) => (
+              {faqs.map((f, i) => (
                 <div key={f.q}>
                   <button type="button" onClick={() => setOpenFaq(openFaq === i ? null : i)} aria-expanded={openFaq === i} className="w-full flex items-center justify-between gap-4 py-5 text-left text-white font-semibold">
                     <span>{f.q}</span>

@@ -69,6 +69,8 @@ async function startServer() {
     "/october-rules": "/promo",
     // The STEK vs XPEL comparison was retired when the shop moved to PURE PPF Crystal Series.
     "/stek-vs-xpel-ppf": "/services/ppf",
+    // Partial vs full front is a section of the full front guide; one hub page for "full front ppf".
+    "/partial-front-vs-full-front-ppf": "/full-front-ppf#partial-vs-full-vs-extended",
     "/disconnected": "/",
     "/booking-page": "/get-a-quote",
     "/home": "/",

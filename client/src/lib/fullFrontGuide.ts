@@ -62,7 +62,7 @@ export const FULL_FRONT_GUIDE = {
           "Full front: full hood, bumper, both fenders, mirrors, headlights, A-pillars. One day. Right for any car that commutes, road-trips, or sits in traffic behind trucks. It is what most of our customers choose.",
           "Full front extended: everything in full front plus rocker panels, door edges, and door cups. One to two days. Right for lifted trucks, SUVs with wide rockers, anything that sees gravel, and cars parked in tight garages. Our most complete package.",
         ] },
-        { type: "p", text: "The row-by-row version is at [partial front vs full front PPF](/partial-front-vs-full-front-ppf). Our one-line answer: full front, unless the car never leaves the neighborhood or the rockers get hit as often as the bumper." },
+        { type: "p", text: "The row-by-row comparison is in the table below. Our one-line answer: full front, unless the car never leaves the neighborhood or the rockers get hit as often as the bumper." },
       ],
     },
     {

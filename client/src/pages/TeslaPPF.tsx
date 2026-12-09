@@ -14,6 +14,7 @@ import SEO from "@/components/SEO";
 import Testimonials from "@/components/Testimonials";
 import TeslaPPFDiagram from "@/components/TeslaPPFDiagram";
 import VehicleLinks from "@/components/VehicleLinks";
+import NearYouCities from "@/components/NearYouCities";
 import QuoteSection from "@/components/QuoteSection";
 import VideoCarousel from "@/components/VideoCarousel";
 import { VIDEOS } from "@/lib/videos";
@@ -58,8 +59,8 @@ export default function TeslaPPF() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
-        title="Tesla PPF Northern Virginia | Model 3, Y, S, X & Cybertruck Paint Protection"
-        description="Tesla paint protection film in Chantilly, VA. Self-healing PURE PPF Crystal Series, computer-cut for Model 3, Model Y, Model S, Model X, and Cybertruck. 12-year warranty. Free quotes."
+        title="Tesla PPF Near Me: Model 3, Y, S, X & Cybertruck | Chantilly, VA"
+        description="Tesla PPF near you in Northern Virginia: self-healing PURE PPF Crystal Series, computer-cut for Model 3, Model Y, Model S, Model X, and Cybertruck at our Chantilly shop. 12-year warranty. Free quotes."
         canonical={`${BASE_URL}/tesla-ppf`}
         jsonLd={[
           {
@@ -232,6 +233,7 @@ export default function TeslaPPF() {
         </div>
       </section>
 
+      <NearYouCities brand="Tesla" />
       <Testimonials title="WHAT TESLA OWNERS SAY ABOUT OUR PPF" />
 
       {/* Quote form right on the page, make already filled in */}

@@ -144,6 +144,12 @@ export default function SpanishServicePage({ data }: { data: EsServicePage }) {
                 </div>
               ))}
             </div>
+            {data.service === "tint" && (
+              <p className="text-zinc-400 text-sm mt-8">
+                ¿Quiere la ley completa, con el 5% en SUV, las exenciones médicas y las multas? Lea{" "}
+                <Link href="/blog/ley-de-polarizado-en-virginia-2026" className="text-[#E85D04] underline underline-offset-2 decoration-1 hover:decoration-2">Ley de polarizado en Virginia 2026</Link>.
+              </p>
+            )}
           </div>
         </section>
 

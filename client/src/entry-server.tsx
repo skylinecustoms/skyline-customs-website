@@ -63,6 +63,7 @@ export function render(url: string, preload: Preload = {}, timeoutMs = 8000): Pr
   return new Promise((resolve, reject) => {
     let html = "";
     let settled = false;
+    let piped = false;
     const sink = new Writable({
       write(chunk, _enc, cb) { html += chunk.toString(); cb(); },
       final(cb) { cb(); if (!settled) { settled = true; resolve({ html, state: superjson.stringify(dehydrate(queryClient)) }); } },
@@ -85,6 +86,9 @@ export function render(url: string, preload: Preload = {}, timeoutMs = 8000): Pr
       {
         onAllReady() {
           clearTimeout(timer);
+          // React can report all-ready more than once when a lazy boundary resolves after the shell; the stream pipes once.
+          if (piped) return;
+          piped = true;
           stream.pipe(sink);
         },
         onShellError(err) { clearTimeout(timer); if (!settled) { settled = true; reject(err); } },

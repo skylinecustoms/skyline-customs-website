@@ -19,6 +19,7 @@ import QuoteSection from "@/components/QuoteSection";
 import { trpc } from "@/lib/trpc";
 import { withJobSlugs } from "@shared/galleryJobs";
 import { responsiveImage } from "@/lib/responsiveImage";
+import NearYouCities from "@/components/NearYouCities";
 
 const BASE_URL = "https://www.skylinecustomshop.com";
 const ICONS = [Shield, Zap, Star];
@@ -198,6 +199,7 @@ export default function VehiclePPFPage({ brand }: { brand: VehicleBrand }) {
         </div>
       </section>
 
+      {!brand.bodyType && <NearYouCities brand={brand.name} />}
       <Testimonials title={`WHAT ${brand.name.toUpperCase()} OWNERS SAY ABOUT OUR PPF`} />
 
       {/* Quote form right on the page, make (and model where the page is one) already filled in */}

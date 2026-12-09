@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 const LINKS = [
   { href: "/ppf-vs-ceramic-coating", label: "PPF vs ceramic coating", sub: "Chips vs gloss: which one you actually need" },
-  { href: "/partial-front-vs-full-front-ppf", label: "Partial front vs full front PPF", sub: "Why the film line on the hood is the whole argument" },
+  { href: "/full-front-ppf#partial-vs-full-vs-extended", label: "Partial front vs full front PPF", sub: "Where the film should stop, row by row, inside the full front guide" },
   { href: "/ceramic-vs-carbon-vs-dyed-tint", label: "Ceramic vs carbon vs dyed tint", sub: "Heat rejection, fading, price, and Virginia law" },
 ];
 

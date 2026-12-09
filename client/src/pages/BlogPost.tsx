@@ -174,6 +174,8 @@ export default function BlogPost() {
         excerpt: dbPost.excerpt,
         date: dbPost.date,
         updated: undefined as string | undefined,
+        lang: undefined as "en" | "es" | undefined,
+        alternateSlug: undefined as string | undefined,
         readTime: dbPost.readTime,
         category: dbPost.category,
         heroImage: dbPost.heroImage,
@@ -183,6 +185,16 @@ export default function BlogPost() {
     }
     return staticPost ?? null;
   }, [dbPost, staticPost]);
+
+  // hreflang pair when the article exists in both languages (static posts only).
+  const alternates = useMemo(() => {
+    if (!post) return undefined;
+    const twin = post.alternateSlug ? staticPosts.find((p) => p.slug === post.alternateSlug) : staticPosts.find((p) => p.alternateSlug === post.slug);
+    if (!twin) return undefined;
+    const en = (post.lang ?? "en") === "en" ? post : twin;
+    const es = en === post ? twin : post;
+    return [{ lang: "en", href: `/blog/${en.slug}` }, { lang: "es", href: `/blog/${es.slug}` }, { lang: "x-default", href: `/blog/${en.slug}` }];
+  }, [post]);
 
   // FAQ schema from the post itself: every h3 under a "Frequently Asked Questions" heading, with the paragraph that follows it.
   const faqSchema = useMemo(() => {
@@ -206,11 +218,11 @@ export default function BlogPost() {
     const all = [
       ...(dbList ?? []).map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt, date: p.date, category: p.category, heroImage: p.heroImage, heroImageAlt: p.heroImageAlt })),
       ...staticPosts.filter((p) => !(dbList ?? []).some((d) => d.slug === p.slug)),
-    ].filter((p) => p.slug !== slug);
+    ].filter((p) => p.slug !== slug && ((p as { lang?: string }).lang ?? "en") === (post?.lang ?? "en"));
     const same = all.filter((p) => p.category === post?.category);
     const rest = all.filter((p) => p.category !== post?.category);
     return [...same, ...rest].slice(0, 3);
-  }, [dbList, slug, post?.category]);
+  }, [dbList, slug, post?.category, post?.lang]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -257,6 +269,8 @@ export default function BlogPost() {
         canonical={`https://www.skylinecustomshop.com/blog/${post.slug}`}
         ogImage={post.heroImage}
         ogType="article"
+        lang={post.lang ?? "en"}
+        alternates={alternates}
         jsonLd={[{
           "@context": "https://schema.org",
           "@type": "BlogPosting",
@@ -358,7 +372,7 @@ export default function BlogPost() {
           <aside className="lg:w-72 flex-shrink-0">
             <div className="lg:sticky lg:top-24 space-y-6">
               {/* CTA Card: this month's special when one is running, otherwise the quote form */}
-              <PromoCtaCard category={post.category} />
+              {post.lang !== "es" && <PromoCtaCard category={post.category} />}
 
               {/* Services */}
               <div className="bg-[#111] border border-white/10 p-6">
@@ -481,7 +495,7 @@ export default function BlogPost() {
 
       </main>
       <Footer />
-      <StickyContactBar quoteHref={post.category === "Window Tinting" ? "/get-a-quote?service=tint" : post.category === "Ceramic Coating" ? "/get-a-quote?service=ceramic" : "/get-a-quote?service=ppf"} service={post.category === "Window Tinting" ? "tint" : post.category === "Ceramic Coating" ? "ceramic" : "ppf"} title="Skyline Customs, Chantilly, VA" note="Free quote, usually within the hour" cta="blog" />
+      {post.lang === "es" ? <StickyContactBar quoteHref="/es/polarizado#cotizar" quoteLabel="COTIZAR" service="tint" title="Skyline Customs, Chantilly, VA" note="Cotización gratis, normalmente en menos de una hora" cta="blog-es" /> : <StickyContactBar quoteHref={post.category === "Window Tinting" ? "/get-a-quote?service=tint" : post.category === "Ceramic Coating" ? "/get-a-quote?service=ceramic" : "/get-a-quote?service=ppf"} service={post.category === "Window Tinting" ? "tint" : post.category === "Ceramic Coating" ? "ceramic" : "ppf"} title="Skyline Customs, Chantilly, VA" note="Free quote, usually within the hour" cta="blog" />}
     </div>
   );
 }
