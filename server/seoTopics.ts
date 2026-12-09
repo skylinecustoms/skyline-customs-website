@@ -33,7 +33,7 @@ export interface SeoTopics { generatedAt: string; window: { start: string; end: 
 
 const STOP = new Set(["a", "an", "the", "in", "on", "of", "for", "to", "is", "it", "my", "your", "and", "or", "va", "near", "me", "do", "does", "can", "i", "you", "with", "what", "how", "much", "why", "vs"]);
 const words = (s: string) => s.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter((w) => w && !STOP.has(w));
-const serviceOf = (q: string): SeoTopic["service"] => (/\btint|tinting|vlt\b/i.test(q) ? "tint" : /ceramic coat|coating|gtechniq|system x/i.test(q) ? "ceramic" : /\bppf\b|paint protection|clear bra|film/i.test(q) ? "ppf" : "other");
+const serviceOf = (q: string): SeoTopic["service"] => (/\btint|tinting|vlt\b/i.test(q) ? "tint" : /ceramic coat|coating|system x|gtechniq/i.test(q) ? "ceramic" : /\bppf\b|paint protection|clear bra|film/i.test(q) ? "ppf" : "other");
 const pathOf = (url: string) => url.replace(/^https?:\/\/(www\.)?skylinecustomshop\.com/, "").split("?")[0].replace(/\/$/, "") || "/";
 const day = (offset: number) => new Date(Date.now() - offset * 864e5).toISOString().slice(0, 10);
 

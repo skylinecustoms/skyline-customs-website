@@ -4,8 +4,8 @@
  * coating dmv" and "ceramic coating service dmv" landing on the home page
  * with no dedicated answer; this page is that answer.
  *
- * Rules: no prices (the special's own price lives in its banner), Gtechniq
- * Crystal Serum Light (5-year) and Ultra (7-year) on the standard packages,
+ * Rules: no prices (the special's own price lives in its banner), System X
+ * Pro+ (6-year) and Max G+ (10-year) on the standard packages,
  * no full-body PPF wording.
  */
 
@@ -22,13 +22,13 @@ export const EXOTIC_CERAMIC = {
   path: "/exotic-car-ceramic-coating",
   title: "Exotic & Luxury Car Ceramic Coating in the DMV | Chantilly, VA",
   description:
-    "Ceramic coating for exotic and luxury cars across Northern Virginia, DC and Maryland: paint correction, then Gtechniq Crystal Serum Ultra, 7-year warranty. Porsche, Corvette, BMW M, AMG, Ferrari, Lamborghini, McLaren.",
+    "Ceramic coating for exotic and luxury cars across Northern Virginia, DC and Maryland: paint correction, then System X Max G+, 10-year warranty. Porsche, Corvette, BMW M, AMG, Ferrari, Lamborghini, McLaren.",
   hero: "/images/ceramic_1_53c9aefc.webp",
   eyebrow: "Exotic, luxury & performance",
   h1: ["EXOTIC CAR", "CERAMIC COATING"],
   intro: [
     "An exotic or luxury car in the DMV lives a hard life for something that cost that much. It sits in a Tysons or Bethesda parking garage dripping with condensation, it crawls the Beltway behind dump trucks, it gets washed by whoever is closest, and it picks up swirls, water spots, and bug etching that show on a black or deep red finish from across the lot. A ceramic coating is the fix for all of that on a car that deserves better than wax.",
-    "Skyline Customs coats Porsches, Corvettes, BMW M cars, AMGs, and the occasional Ferrari, Lamborghini, and McLaren at our shop in Chantilly, twenty minutes from Tysons and forty from downtown DC. Every coating starts with paint correction, the coating is Gtechniq Crystal Serum Ultra with a seven-year warranty, and the car cures indoors overnight before it goes back out.",
+    "Skyline Customs coats Porsches, Corvettes, BMW M cars, AMGs, and the occasional Ferrari, Lamborghini, and McLaren at our shop in Chantilly, twenty minutes from Tysons and forty from downtown DC. Every coating starts with paint correction, the coating is System X Max G+ with a ten-year warranty, and the car cures indoors overnight before it goes back out.",
   ],
   brands: [
     { name: "Porsche", note: "911, Taycan, Cayman and Boxster, Macan, Cayenne. Soft paint that swirls at the first bad wash and shows every spot on black or Chalk.", match: /porsche|911|taycan|cayman|boxster|macan|cayenne/i, ppfHref: "/porsche-ppf" },
@@ -50,7 +50,7 @@ export const EXOTIC_CERAMIC = {
       heading: "What the process looks like at Skyline Customs",
       paragraphs: [
         "Day one is prep. The car gets a hand wash, an iron and tar decontamination, and a clay bar, then it comes inside under the lights. We measure paint thickness on every panel before correction, because exotics are often repainted or have thin factory clear, and we correct only as much as the paint can afford. Stage one removes light swirls; stage two and three take out deeper marks and holograms on a car that has been through a few bad details.",
-        "Day two is the coating. Gtechniq Crystal Serum Ultra goes on panel by panel in a controlled environment, then the car sits indoors overnight to cure. Glass, wheels, and trim can be coated at the same time so the whole car behaves the same way in the rain. You walk every panel under the lights with us before you pay the balance, and you leave with care instructions and the warranty registered in your name.",
+        "Day two is the coating. System X Max G+ goes on panel by panel in a controlled environment, then the car sits indoors overnight to cure. Glass, wheels, and trim can be coated at the same time so the whole car behaves the same way in the rain. You walk every panel under the lights with us before you pay the balance, and you leave with care instructions and the warranty registered in your name.",
       ],
     },
     {
@@ -68,7 +68,7 @@ export const EXOTIC_CERAMIC = {
     },
   ],
   faqs: [
-    { q: "Which ceramic coating do you use on exotic and luxury cars?", a: "Gtechniq Crystal Serum Ultra, the professional-only coating with a seven-year warranty, over paint that has been machine corrected. For a car that will be sold within a few years, Crystal Serum Light with a five-year warranty is the lighter option. Matte and Frozen finishes get a matte-specific coating that does not add gloss." },
+    { q: "Which ceramic coating do you use on exotic and luxury cars?", a: "System X Max G+, the professional-only coating with a ten-year registered warranty, over paint that has been machine corrected. For a car that will be sold within a few years, System X Pro+ with a six-year warranty is the lighter option. Matte and Frozen finishes get a matte-specific coating that does not add gloss." },
     { q: "How much does it cost to ceramic coat an exotic car in the DMV?", a: "It depends on the coating, the size of the car, and how much paint correction the finish needs, which we can only judge in person under the lights. Send the year, make, model, and color through the quote form, with a note about the paint's condition, and we reply with an exact price, usually within the hour." },
     { q: "Will paint correction damage my thin clear coat?", a: "Not when it is measured. We take paint thickness readings on every panel before any polishing and correct only as far as the paint allows. Soft Porsche and BMW paint, single-stage colors, and previously repainted panels all get a lighter touch, and we tell you up front which marks will come out and which should stay." },
     { q: "Can you coat a matte or Frozen finish?", a: "Yes. Matte paint cannot be polished, so the coating is the only real protection for it. We use a matte-specific coating that keeps the satin look while adding the same chemical, UV, and water-spot resistance as a gloss coating." },

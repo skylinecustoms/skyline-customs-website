@@ -20,13 +20,13 @@ export const CERAMIC_OFF_TXT = `$${(CERAMIC_SPECIAL.was - CERAMIC_SPECIAL.price)
 export const SYSTEM_X = {
   name: "System X Max G+",
   maker: "System X",
-  dealer: "Skyline Customs is a certified System X dealer, and the 10-year warranty is only valid when a certified dealer installs the coating.",
+  dealer: "Skyline Customs is a certified System X dealer, and the 10-year warranty is only valid when a certified dealer installs and registers the coating.",
   benefits: [
-    { title: "Graphene-Infused Ceramic", desc: "Max G+ adds graphene to the SiO2 ceramic, which lowers the surface temperature of the paint and cuts water spotting, the weak point of older coatings." },
-    { title: "10-Year Registered Warranty", desc: "Registered to your VIN with System X against chemical staining, UV fading, and water spotting for ten years, and it transfers if you sell." },
-    { title: "9H+ Hardness", desc: "A hard, slick glass layer over the clear coat: wash marring, light scratches, and etching from bugs and bird droppings stop at the coating." },
+    { title: "Hyper Gloss MAX Resin", desc: "Max G+ is built on System X's MAX resin system at 9 microns, roughly twice the thickness of a standard pro coating, for a finish System X rates about 30% glossier with far better gloss retention." },
+    { title: "10-Year Registered Warranty", desc: "Registered to your VIN with System X against chemical staining, UV fading, and water spotting for ten years. A quick yearly inspection at our shop keeps it valid." },
+    { title: "True 9H Hardness", desc: "SGS lab tested at 9H pencil hardness and Boeing spec approved. A hard, slick glass layer over the clear coat: wash marring, light scratches, and etching from bugs and bird droppings stop at the coating." },
     { title: "Extreme Hydrophobics", desc: "Water beads and sheets off, pulling road film with it. A salted winter drive rinses clean at a touchless wash." },
-    { title: "Chemical and UV Resistance", desc: "Brine, bug acids, bird droppings, tree sap, and harsh soaps do not stain it, and the sun does not dull the gloss." },
+    { title: "Chemical and UV Resistance", desc: "Rated outstanding for chemical resistance with over 400 hours of salt-spray testing: brine, bug acids, bird droppings, tree sap, and harsh soaps do not stain it, and the sun does not dull the gloss." },
     { title: "Deep, Lasting Gloss", desc: "A candy-like depth over corrected paint that stays through the warranty, not a season. No wax, no sealant, ever again." },
   ],
 } as const;

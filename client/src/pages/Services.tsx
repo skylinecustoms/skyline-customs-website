@@ -51,9 +51,9 @@ const services: { id: string; number: string; title: string; subtitle: string; i
       "Warranty options up to 7 years",
     ],
     packages: [
-      { name: "Ceramic (No Correction)", note: "Gtechniq CSL + Exo — new/like-new paint only, 7-year warranty" },
-      { name: "Crystal Package (5 Year)", note: "Stage 2 correction + Gtechniq 5yr coating + paint & glass" },
-      { name: "Ultimate Coating (7 Year)", note: "Stage 3 correction + Gtechniq/Exo 7yr + paint, glass, trim & wheels" },
+      { name: "Ceramic (No Correction)", note: "System X Pro+ or Max G+ — new/like-new paint only, 6- or 10-year warranty" },
+      { name: "Pro+ Package (6 Year)", note: "Stage 2 correction + System X Pro+ 6yr coating + paint & glass" },
+      { name: "Ultimate Coating (10 Year)", note: "Stage 3 correction + System X Max G+ 10yr + paint, glass, trim & wheels" },
     ],
     bookingService: "ceramic" as BookingService,
     href: "/services/ceramic-coating",
@@ -200,7 +200,7 @@ export default function Services() {
             </div>
             <div className="bg-[oklch(0.12_0.005_285)] p-6">
               <h3 className="font-display text-2xl text-[oklch(0.96_0.008_85)] mb-3">Add a ceramic coating for easy care</h3>
-              <p className="text-[oklch(0.65_0.008_85)] text-sm leading-relaxed">A coating does not stop chips, but it stops the chemical damage: pollen, bird droppings, sap, salt, and UV. It makes washing a rinse, adds gloss, and lasts five to seven years with Gtechniq. The ideal setup is film on the front and coating over everything, which we do in one two-day visit. Our <Link href="/ppf-vs-ceramic-coating" className="text-brand-orange underline underline-offset-2 decoration-1 hover:decoration-2">PPF vs ceramic guide</Link> explains which to pick if you can only do one.</p>
+              <p className="text-[oklch(0.65_0.008_85)] text-sm leading-relaxed">A coating does not stop chips, but it stops the chemical damage: pollen, bird droppings, sap, salt, and UV. It makes washing a rinse, adds gloss, and carries a 6- or 10-year warranty with System X. The ideal setup is film on the front and coating over everything, which we do in one two-day visit. Our <Link href="/ppf-vs-ceramic-coating" className="text-brand-orange underline underline-offset-2 decoration-1 hover:decoration-2">PPF vs ceramic guide</Link> explains which to pick if you can only do one.</p>
             </div>
             <div className="bg-[oklch(0.12_0.005_285)] p-6">
               <h3 className="font-display text-2xl text-[oklch(0.96_0.008_85)] mb-3">Tint for heat, glare, and privacy</h3>

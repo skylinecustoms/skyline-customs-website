@@ -21,11 +21,11 @@ export const CERTIFICATIONS: Certification[] = [
     warranty: "Nationwide lifetime warranty against fading, bubbling, and peeling.",
   },
   {
-    name: "Gtechniq",
-    short: "Gtechniq",
-    url: "https://gtechniq.com/",
-    product: "Crystal Serum Light & EXO ceramic coatings",
-    what: "Professional-only ceramic coatings applied after paint correction for gloss, chemical resistance, and easy washing.",
-    warranty: "5-year (Crystal) and 7-year (Ultimate) warranties.",
+    name: "System X Ceramic Protection",
+    short: "System X",
+    url: "https://www.systemx.com/",
+    product: "Pro+ (6-year) & Max G+ (10-year) ceramic coatings",
+    what: "Professional-only 9H ceramic coatings, SGS tested and Boeing spec approved, applied after paint correction for gloss, chemical resistance, and easy washing. Certified System X dealer.",
+    warranty: "6-year (Pro+) and 10-year (Max G+) registered warranties.",
   },
 ];

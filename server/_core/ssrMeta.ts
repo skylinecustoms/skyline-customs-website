@@ -90,7 +90,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/services/ceramic-coating": {
     title: "Ceramic Coating in Chantilly, VA | Northern Virginia Coating Shop",
-    description: "Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes.",
+    description: "Professional ceramic coating near you in Chantilly, VA: paint correction first, then System X Pro+ (6-year) or Max G+ (10-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes.",
     canonical: `${BASE_URL}/services/ceramic-coating`,
   },
   "/services/window-tinting": {
@@ -455,7 +455,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-sterling-va": {
     title: `Ceramic Coating Sterling VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Sterling, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Sterling, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-sterling-va`,
   },
   "/window-tinting-sterling-va": {
@@ -470,7 +470,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-ashburn-va": {
     title: `Ceramic Coating Ashburn VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Ashburn, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Ashburn, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-ashburn-va`,
   },
   "/window-tinting-ashburn-va": {
@@ -485,7 +485,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-oakton-va": {
     title: `Ceramic Coating Oakton VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Oakton, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Oakton, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-oakton-va`,
   },
   "/window-tinting-oakton-va": {
@@ -500,7 +500,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-burke-va": {
     title: `Ceramic Coating Burke VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Burke, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Burke, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-burke-va`,
   },
   "/window-tinting-burke-va": {
@@ -515,7 +515,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-gainesville-va": {
     title: `Ceramic Coating Gainesville VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Gainesville, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Gainesville, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-gainesville-va`,
   },
   "/window-tinting-gainesville-va": {
@@ -530,7 +530,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   },
   "/ceramic-coating-leesburg-va": {
     title: `Ceramic Coating Leesburg VA | Car Ceramic Coating Near Me | ${SITE_NAME}`,
-    description: "Professional ceramic coating for Leesburg, VA drivers. Gtechniq graphene and SiO2 coatings with paint correction and 5–7 year protection. Free quotes.",
+    description: "Professional ceramic coating for Leesburg, VA drivers. System X Pro+ and Max G+ coatings with paint correction and 6 to 10 year warranties. Free quotes.",
     canonical: `${BASE_URL}/ceramic-coating-leesburg-va`,
   },
   "/window-tinting-leesburg-va": {
@@ -728,7 +728,7 @@ STATIC_META["/exotic-car-ceramic-coating"] = { title: EXOTIC_CERAMIC.title, desc
 STATIC_META["/ceramic-coating-guide"] = { title: CERAMIC_GUIDE.title, description: CERAMIC_GUIDE.description, canonical: `${BASE_URL}/ceramic-coating-guide`, ogImage: "/images/ceramic_1_53c9aefc.webp", ogType: "article" };
 STATIC_META["/full-front-ppf"] = { title: FULL_FRONT_GUIDE.title, description: FULL_FRONT_GUIDE.description, canonical: `${BASE_URL}/full-front-ppf`, ogImage: "/images/toyota-4runner-trailhunter-2026-full-front-ppf-ceramic-coating-chantilly-va.jpg", ogType: "article" };
 STATIC_META["/promo-tint"] = { title: "$100 Off Ceramic Window Tint in Chantilly, VA | $500 Rear, $650 Full Car", description: "Window tint special: four sides + rear for $500 (was $600) or the full car with a clear ceramic windshield film for $650 (was $750). GeoShield Pro Nano Ceramic, Virginia-legal shades, lifetime warranty. Limited slots this month at Skyline Customs, Chantilly, VA.", canonical: `${BASE_URL}/promo-tint`, ogImage: "/images/tint-full-windshield_f5c08a9c.webp", preloadImage: "/images/tint-full-windshield_f5c08a9c.webp" };
-STATIC_META["/promo-ceramic"] = { title: "$495 Ceramic Coating Special in Chantilly, VA | $1,000 Off, 10-year Warranty", description: "System X ceramic coating on the paint for $495, regular $1,495, $1,000 off this month. 9H hardness, SGS lab certified, 10-year transferable warranty. Limited install slots this month at Skyline Customs, Chantilly, VA.", canonical: `${BASE_URL}/promo-ceramic`, ogImage: "/images/ceramic_1_53c9aefc.webp", preloadImage: "/images/ceramic_1_53c9aefc.webp" };
+STATIC_META["/promo-ceramic"] = { title: "$495 Ceramic Coating Special in Chantilly, VA | $1,000 Off, 10-year Warranty", description: "System X ceramic coating on the paint for $495, regular $1,495, $1,000 off this month. 9H hardness, SGS lab certified, 10-year registered warranty. Limited install slots this month at Skyline Customs, Chantilly, VA.", canonical: `${BASE_URL}/promo-ceramic`, ogImage: "/images/ceramic_1_53c9aefc.webp", preloadImage: "/images/ceramic_1_53c9aefc.webp" };
 STATIC_META["/gift-certificates"] = { title: "Gift Certificates for PPF, Ceramic Coating & Window Tint | Skyline Customs", description: "Give full front paint protection film, a ceramic coating, or window tint from Skyline Customs in Chantilly, VA. Any service or amount, emailed the same day, good for 12 months. Request one online.", canonical: `${BASE_URL}/gift-certificates` };
 STATIC_META["/financing"] = { title: "Pay Over Time for PPF, Ceramic Coating & Tint | Klarna, Afterpay, Affirm", description: "Split your paint protection film, ceramic coating, or window tint into payments with Klarna, Afterpay, or Affirm at Skyline Customs in Chantilly, VA. Refundable 20% deposit, balance at pickup, soft credit check.", canonical: `${BASE_URL}/financing` };
 STATIC_META["/fleet-ppf"] = { title: "Fleet PPF, Tint & Ceramic Coating in Northern Virginia | Skyline Customs", description: "Paint protection film, window tint, and ceramic coating for fleets, dealerships, and company vehicles across Virginia, Maryland, and DC. Standing schedules, one invoice, one warranty file. Per-unit pricing in one business day.", canonical: `${BASE_URL}/fleet-ppf` };

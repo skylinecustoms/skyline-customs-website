@@ -455,7 +455,7 @@ export default function Home() {
         <h2 id="brands-heading" className="sr-only">Brands we install and vehicle makes we have protected</h2>
         <div className="container max-w-6xl">
           <p className="font-mono-brand text-[10px] uppercase tracking-[0.3em] text-zinc-400 mb-2">
-            Certified installer for PURE PPF, Gtechniq, GeoShield and PURE PPF <span className="text-zinc-700">·</span> cars we've protected, from the <Link href="/gallery" className="text-zinc-400 hover:text-brand-orange normal-case tracking-normal">gallery</Link>
+            Certified installer for PURE PPF, System X and GeoShield <span className="text-zinc-700">·</span> cars we've protected, from the <Link href="/gallery" className="text-zinc-400 hover:text-brand-orange normal-case tracking-normal">gallery</Link>
           </p>
         </div>
         <BrandMarquee items={[...SUPPLIERS, ...VEHICLE_MAKES]} duration={90} ariaLabel="Brands Skyline Customs installs and vehicle makes it has protected" />
@@ -492,7 +492,7 @@ export default function Home() {
               PURE PPF Crystal Series film on the full hood, bumper, fenders, mirrors and headlights, with a 12-year manufacturer warranty.
             </p>
             <p>
-              We also install <Link href="/services/ceramic-coating" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">Gtechniq ceramic coatings</Link> (5 and 7 year) with paint
+              We also install <Link href="/services/ceramic-coating" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">System X ceramic coatings</Link> (6 and 10 year) with paint
               correction, and <Link href="/services/window-tinting" className="text-white underline underline-offset-4 decoration-zinc-600 hover:text-brand-orange hover:decoration-brand-orange">GeoShield ceramic window tint</Link> metered to Virginia's legal limits.
               Drivers come from Centreville, South Riding, Herndon, Fairfax, Reston, Ashburn and Tysons. We're open Monday to Friday, 9 AM to 6 PM,
               and rated 5.0 on Google.

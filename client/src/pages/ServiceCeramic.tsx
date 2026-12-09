@@ -52,7 +52,7 @@ const benefits = [
   {
     icon: Clock,
     title: "Long-Term Durability",
-    desc: "Unlike wax that lasts weeks, a professionally applied ceramic coating lasts years — with warranty options up to 7 years.",
+    desc: "Unlike wax that lasts weeks, a professionally applied ceramic coating lasts years — with warranty options up to 10 years.",
   },
   {
     icon: Award,
@@ -97,7 +97,7 @@ const process = [
 const faqs = [
   {
     q: "How long does ceramic coating last?",
-    a: "A professionally applied ceramic coating lasts 2–7+ years depending on the product tier and maintenance. We offer warranty options up to 7 years.",
+    a: "A professionally applied ceramic coating lasts 2–10+ years depending on the product tier and maintenance. We offer warranty options up to 10 years.",
   },
   {
     q: "Does ceramic coating prevent scratches?",
@@ -112,8 +112,8 @@ const faqs = [
     a: "Yes — and it's the ideal time. New cars still benefit from paint correction to remove transport scratches and dealer swirls before coating.",
   },
   {
-    q: "What's the difference between 5-year and 7-year coating?",
-    a: "Higher-tier coatings use more advanced formulations with greater hardness (9H+), thicker layering, and stronger hydrophobic properties. The 7-year tier is our flagship product for clients who want maximum long-term protection.",
+    q: "What's the difference between the 6-year and 10-year coating?",
+    a: "Both are 9H System X ceramics applied after paint correction. Max G+, the 10-year tier, is built on a thicker resin system, about 9 microns against 5 for Pro+, with a glossier finish, stronger chemical resistance, and better gloss retention, so it is our flagship for owners who keep their cars long term. Pro+ is the better value for a lease or a car you plan to replace in a few years.",
   },
   {
     q: "Is there a deposit for ceramic coating?",
@@ -127,11 +127,11 @@ const faqs = [
 
 const packages = [
   {
-    name: "Crystal Package",
-    warranty: "5-Year Warranty",
-    desc: "Gtechniq Crystal Serum Light — Stage 1 Correction",
+    name: "Pro+ Package",
+    warranty: "6-Year Warranty",
+    desc: "System X Pro+ — Stage 1 Correction",
     features: [
-      "Gtechniq Crystal Serum Light (CSL)",
+      "System X Pro+ ceramic coating (9H, SGS tested)",
       "Stage 1 Paint Correction",
       "Full Exterior Paint Protection",
       "Glass Coating",
@@ -144,10 +144,10 @@ const packages = [
   },
   {
     name: "Ultimate Coating",
-    warranty: "7-Year Warranty",
-    desc: "Gtechniq CSL + EXO Combo — Stage 2 Correction",
+    warranty: "10-Year Warranty",
+    desc: "System X Max G+ — Stage 2 Correction",
     features: [
-      "Gtechniq Crystal Serum Light + EXO Combo",
+      "System X Max G+ ceramic coating (9H, 9 micron)",
       "Stage 2 Paint Correction",
       "Full Exterior Paint Protection",
       "Glass Coating",
@@ -190,7 +190,7 @@ export default function ServiceCeramic() {
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
         title="Ceramic Coating in Chantilly, VA | Northern Virginia Coating Shop"
-        description="Professional ceramic coating near you in Chantilly, VA: paint correction first, then Gtechniq Crystal Serum Light (5-year) or Ultra (7-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes."
+        description="Professional ceramic coating near you in Chantilly, VA: paint correction first, then System X Pro+ (6-year) or Max G+ (10-year). 160+ five-star Google reviews. Drivers from Fairfax, Loudoun, and Prince William. Free quotes."
         canonical="https://www.skylinecustomshop.com/services/ceramic-coating"
         jsonLd={[
           {
@@ -212,19 +212,19 @@ export default function ServiceCeramic() {
             }
           },
           "areaServed": "Chantilly, VA and Northern Virginia",
-          "description": "Professional ceramic coating providing long-lasting gloss, hydrophobic protection, and UV resistance. Available in 2, 5, and 7-year packages.",
+          "description": "Professional ceramic coating providing long-lasting gloss, hydrophobic protection, and UV resistance. Available in 6-year and 10-year packages.",
           "review": [
             {
               "@type": "Review",
               "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
               "author": { "@type": "Person", "name": "Hassan A." },
-              "reviewBody": "Had the 5-year ceramic coating done on my Audi RS5. The water beading is insane and the paint looks like it's wet all the time. Skyline did an exceptional job."
+              "reviewBody": "Had the ceramic coating done on my Audi RS5. The water beading is insane and the paint looks like it's wet all the time. Skyline did an exceptional job."
             },
             {
               "@type": "Review",
               "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
               "author": { "@type": "Person", "name": "Rachel M." },
-              "reviewBody": "Got the 7-year package on my Range Rover. The team was incredibly thorough with the paint correction before applying the coating. My car looks better than the day I bought it."
+              "reviewBody": "Got the top coating package on my Range Rover. The team was incredibly thorough with the paint correction before applying the coating. My car looks better than the day I bought it."
             },
             {
               "@type": "Review",
@@ -317,7 +317,7 @@ export default function ServiceCeramic() {
               <ul className="hidden sm:block space-y-2 mb-6 text-sm text-zinc-200">
                 {[
                   "System X Max G+ on every painted panel, certified dealer install",
-                  "Registered 10-year transferable warranty",
+                  "Registered 10-year System X warranty",
                   "Full wash and decontamination before the coating goes on",
                   "Walk-and-pay: inspect every panel before you pay the balance",
                 ].map((t) => (
@@ -430,7 +430,7 @@ export default function ServiceCeramic() {
               <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Coating We Use</p>
               <h2 className="font-['Bebas_Neue',sans-serif] text-5xl md:text-6xl text-white leading-none mb-6">SYSTEM X<br /><span className="text-[#E85D04]">MAX G+</span></h2>
               <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-                Not all ceramic is the same. We install <strong className="text-white">{SYSTEM_X.name}</strong>, a graphene-infused professional coating with a ten-year registered warranty, chosen because it holds its gloss and its hydrophobics through Northern Virginia winters, not one season.
+                Not all ceramic is the same. We install <strong className="text-white">{SYSTEM_X.name}</strong>, a professional 9H coating with a ten-year registered warranty, chosen because it holds its gloss and its hydrophobics through Northern Virginia winters, not one season.
               </p>
               <p className="text-zinc-400 leading-relaxed mb-8">{SYSTEM_X.dealer}</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -447,7 +447,7 @@ export default function ServiceCeramic() {
                 <div className="w-20 h-1 bg-[#E85D04] mb-8" />
                 <p className="font-['Bebas_Neue',sans-serif] text-8xl text-white leading-none mb-2">10</p>
                 <p className="font-['Bebas_Neue',sans-serif] text-3xl text-[#E85D04] tracking-widest mb-6">YEAR WARRANTY</p>
-                <p className="text-zinc-400 text-sm max-w-xs leading-relaxed">Registered to your VIN with System X against chemical staining, UV fading, and water spotting, and transferable to the next owner.</p>
+                <p className="text-zinc-400 text-sm max-w-xs leading-relaxed">Registered to your VIN with System X against chemical staining, UV fading, and water spotting. A yearly inspection at our shop keeps it valid.</p>
                 <div className="w-20 h-1 bg-[#E85D04] mt-8" />
                 <p className="text-zinc-400 text-xs tracking-widest uppercase mt-6">Certified System X Dealer</p>
               </div>

@@ -75,7 +75,7 @@ export default function ExoticCeramic() {
             </h1>
             {d.intro.map((p) => <p key={p.slice(0, 30)} className="text-zinc-300 text-lg md:text-xl leading-relaxed max-w-3xl mb-5">{p}</p>)}
             <div className="flex flex-wrap gap-3 mb-8">
-              {["Paint correction first", "Gtechniq Crystal Serum Ultra, 7-year warranty", "Matte & Frozen safe", "Indoors start to finish"].map((b) => (
+              {["Paint correction first", "System X Max G+, 10-year warranty", "Matte & Frozen safe", "Indoors start to finish"].map((b) => (
                 <span key={b} className="flex items-center gap-1.5 text-sm text-zinc-300 border border-zinc-700 px-3 py-1.5"><CheckCircle className="w-3.5 h-3.5 text-[#E85D04]" />{b}</span>
               ))}
             </div>

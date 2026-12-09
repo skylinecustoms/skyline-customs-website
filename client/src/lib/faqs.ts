@@ -52,11 +52,11 @@ export const FAQ_GROUPS: FaqGroup[] = [
     items: [
       { q: "How long does ceramic coating last?", a: "A professionally applied ceramic coating lasts 2–7+ years depending on the product tier and maintenance. We offer warranty options up to 7 years." },
       { q: "Does ceramic coating prevent scratches?", a: "Ceramic coating adds hardness and chemical resistance but is not a substitute for PPF against rock chips and deep scratches. For maximum protection, we recommend PPF first, then ceramic coating on top." },
-      { q: "How much does ceramic coating cost?", a: "It depends on the package (Crystal with a 5-year warranty or Ultimate with a 7-year warranty), how much paint correction your paint needs, and vehicle size. Request a free quote and we reply with an exact price for your car." },
+      { q: "How much does ceramic coating cost?", a: "It depends on the package (System X Pro+ with a 6-year warranty or Max G+ with a 10-year warranty), how much paint correction your paint needs, and vehicle size. Request a free quote and we reply with an exact price for your car." },
       { q: "How do I maintain a ceramic-coated car?", a: "Hand wash or touchless wash only — no automatic brushes. Use a pH-neutral shampoo and avoid parking under trees for long stretches. That's it; the coating does the rest." },
       { q: "Can I wash my car right after ceramic coating?", a: "Wait 7 days so the coating fully cures. After that, regular washing is fine — the hydrophobic surface makes it easier than ever." },
       { q: "Can ceramic coating be applied to a new car?", a: "Yes — and it's the ideal time. New cars still benefit from paint correction to remove transport scratches and dealer swirls before coating." },
-      { q: "What's the difference between the 5-year and 7-year coating?", a: "Higher-tier coatings use more advanced formulations with greater hardness, thicker layering, and stronger hydrophobic properties. The 7-year tier is our flagship for clients who want maximum long-term protection." },
+      { q: "What's the difference between the 6-year and 10-year coating?", a: "Both are 9H System X ceramics. Max G+, the 10-year tier, is built on a thicker resin system, about 9 microns against 5 for Pro+, with a glossier finish and stronger chemical resistance. It is our flagship for clients who want maximum long-term protection." },
     ],
   },
   {

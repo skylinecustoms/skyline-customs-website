@@ -102,7 +102,7 @@ export default function TermsOfService() {
                   { service: "Ceramic Window Tint (TintX Ceramic Series)", warranty: "Lifetime warranty for as long as the Client owns the vehicle (manufacturer defects — bubbling, peeling, fading only)" },
                   { service: "Ceramic Window Tint (GeoShield Pro Nano Ceramic)", warranty: "Lifetime warranty for as long as the Client owns the vehicle (manufacturer defects — bubbling, peeling, fading only)" },
                   { service: "Ceramic Coating — No Correction Package", warranty: "7-Year warranty" },
-                  { service: "Ceramic Coating — Crystal Package (Gtechniq Crystal Serum)", warranty: "5-Year warranty" },
+                  { service: "Ceramic Coating — Pro+ Package (System X Pro+)", warranty: "6-Year warranty" },
                   { service: "Ceramic Coating — Ultimate Package", warranty: "7-Year warranty" },
                   { service: "Paint Protection Film (PURE PPF Crystal Series)", warranty: "12-Year manufacturer warranty against bubbling, cracking, delamination, and yellowing" },
                 ].map((row, i) => (

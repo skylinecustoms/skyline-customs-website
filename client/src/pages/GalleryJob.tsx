@@ -243,7 +243,7 @@ export default function GalleryJob() {
                 {hasCeramic && (
                   <div className="border border-zinc-800 p-4">
                     <dt className="text-zinc-400 text-xs uppercase tracking-widest mb-1">Coating</dt>
-                    <dd className="text-white font-semibold">Gtechniq ceramic</dd>
+                    <dd className="text-white font-semibold">Professional ceramic coating</dd>
                   </div>
                 )}
               </dl>

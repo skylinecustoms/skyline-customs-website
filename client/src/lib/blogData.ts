@@ -155,7 +155,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "spring-ceramic-coating-northern-virginia",
     title: "Spring Prep: Why Ceramic Coating Is a Must-Have for Your Car in Northern Virginia",
-    excerpt: "Pollen, acid rain, road salt and stronger sun hit Northern Virginia paint every spring. How a Gtechniq ceramic coating protects it, and why to pair it with PPF.",
+    excerpt: "Pollen, acid rain, road salt and stronger sun hit Northern Virginia paint every spring. How a System X ceramic coating protects it, and why to pair it with PPF.",
     date: "March 2, 2026",
     updated: "September 19, 2026",
     readTime: "6 min read",
@@ -168,7 +168,7 @@ export const blogPosts: BlogPost[] = [
       { type: "blockquote", content: "A professionally installed ceramic coating protects your paint for five to seven years. One spring of pollen and acid rain on bare clear coat can leave etching that never fully polishes out." },
       { type: "h2", content: "What Is Ceramic Coating?" },
       { type: "p", content: "Ceramic coating is a liquid polymer that chemically bonds to your vehicle's clear coat. Wax sits on top of the paint and washes away in weeks. A ceramic coating becomes part of the surface, creating a hard, hydrophobic layer that resists UV, chemical stains, bird droppings, tree sap, and light scratches from washing." },
-      { type: "p", content: "At Skyline Customs we install Gtechniq coatings. Crystal Serum Light is our five-year coating and the most popular choice. Crystal Serum Ultra is the seven-year flagship for owners who want the hardest, longest-lasting protection. Both are finished with EXO for the slick, glossy top layer that makes the car look freshly detailed every time it rains." },
+      { type: "p", content: "At Skyline Customs we install System X coatings as a certified dealer. Pro+ is our six-year coating and the most popular choice. Max G+ is the ten-year flagship for owners who want the hardest, longest-lasting protection, with about twice the film thickness and a glossier finish. Both leave the slick, glossy surface that makes the car look freshly detailed every time it rains." },
       { type: "h2", content: "Why Spring Is the Best Time to Apply Ceramic Coating" },
       { type: "h3", content: "1. Beat the Pollen Season" },
       { type: "p", content: "Oak, birch, and grass pollen coat every surface in Northern Virginia from late February through May. On bare paint, pollen mixed with morning dew turns mildly acidic and etches into the clear coat. On a coated car, pollen sits on top of the coating and rinses off with a hose." },
@@ -181,8 +181,8 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", content: "How Long Does Ceramic Coating Last?" },
       { type: "p", content: "A professional coating installed after proper prep lasts years. A consumer spray coating lasts a few months at best. The difference is preparation: decontamination, clay bar, and machine polishing so the coating bonds to a clean, corrected surface. At Skyline Customs every coating includes paint correction." },
       { type: "ul", content: [
-        "Gtechniq Crystal Serum Light + EXO: five-year coating with Stage 1 paint correction. Our most popular package.",
-        "Gtechniq Crystal Serum Ultra + EXO: seven-year coating with Stage 2 correction, for maximum hardness and gloss.",
+        "System X Pro+: six-year coating with Stage 1 paint correction. Our most popular package.",
+        "System X Max G+: ten-year coating with Stage 2 correction, for maximum thickness and gloss.",
         "Lifetime craftsmanship warranty on our installation, on top of the manufacturer coating warranty.",
         "A proper maintenance wash every few weeks keeps the coating performing for its full life.",
       ] },

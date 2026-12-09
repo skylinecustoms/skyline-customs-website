@@ -20,7 +20,7 @@ const BASE_URL = "https://www.skylinecustomshop.com";
 const PATH = "/ppf-cost";
 
 const BUNDLES = [
-  { name: "Full Front PPF + Ceramic Coating", note: "Film on the front, Gtechniq coating on the whole car. Quoted as one package." },
+  { name: "Full Front PPF + Ceramic Coating", note: "Film on the front, System X coating on the whole car. Quoted as one package." },
   { name: "Full Front PPF + GeoShield Ceramic Tint", note: "Front-end film plus full-car ceramic window tint." },
   { name: "Full Front PPF + Ceramic + Tint", note: "Our most popular combination: chips, gloss, and heat handled in one visit.", popular: true },
   { name: "Full Front Extended PPF + Ceramic Coating", note: "Rockers and door edges filmed too, then the whole car coated. For trucks, SUVs, and cars you plan to keep." },

@@ -15,7 +15,7 @@ export interface EsServicePage {
   h1: string;            // UPPERCASE
   intro: string[];       // 2 paragraphs, 60–100 words
   included: { title: string; desc: string }[];  // 4 benefit cards
-  packages: { name: string; desc: string }[];   // ppf: the 3 PPF packages; ceramic: Crystal Serum Light (5 años) and Ultra (7 años); tint: ventanas laterales, paquete trasero, carro completo (windows, not paint), parabrisas
+  packages: { name: string; desc: string }[];   // ppf: the 3 PPF packages; ceramic: System X Pro+ (6 años) and Max G+ (10 años); tint: ventanas laterales, paquete trasero, carro completo (windows, not paint), parabrisas
   process: { title: string; desc: string }[];   // 4 steps
   faqs: { q: string; a: string }[];             // 6, answers 35–70 words; the tint page includes the Virginia law and that Maryland/DC differ
   cta: { heading: string; text: string };
@@ -81,13 +81,13 @@ export const ES_PAGES: EsServicePage[] = [
     path: "/es/recubrimiento-ceramico",
     enPath: "/services/ceramic-coating",
     service: "ceramic",
-    title: "Recubrimiento Cerámico Gtechniq en Chantilly, VA | Skyline Customs",
-    description: "Recubrimiento cerámico profesional Gtechniq con garantía de 5 o 7 años, aplicado en Chantilly, VA. Brillo profundo, lavado fácil y protección contra el sol.",
+    title: "Recubrimiento Cerámico System X en Chantilly, VA | Skyline Customs",
+    description: "Recubrimiento cerámico profesional System X con garantía de 6 o 10 años, aplicado en Chantilly, VA. Brillo profundo, lavado fácil y protección contra el sol.",
     eyebrow: "Recubrimiento cerámico",
     h1: "BRILLO QUE DURA AÑOS, NO SEMANAS",
     intro: [
       "Una cera se va en pocas semanas. Un recubrimiento cerámico profesional se enlaza con el barniz de su pintura y forma una capa dura y repelente al agua que mantiene el carro brillante y fácil de lavar durante años. El lodo, la lluvia ácida, la savia de los árboles y el excremento de pájaros resbalan en lugar de marcar la pintura.",
-      "Trabajamos con Gtechniq Crystal Serum Light, con garantía de 5 años, y Crystal Serum Ultra, con garantía de 7 años. El recubrimiento se aplica sobre la película de protección de pintura y sobre el resto de la carrocería, después de una descontaminación completa y la corrección de pintura necesaria, en nuestro taller de Chantilly, Virginia.",
+      "Trabajamos con System X Pro+, con garantía de 6 años, y System X Max G+, con garantía de 10 años, como instalador certificado de System X. El recubrimiento se aplica sobre la película de protección de pintura y sobre el resto de la carrocería, después de una descontaminación completa y la corrección de pintura necesaria, en nuestro taller de Chantilly, Virginia.",
     ],
     included: [
       { title: "Brillo profundo", desc: "El recubrimiento crea una superficie parecida al vidrio que realza la profundidad y el reflejo del color más allá de lo que logra cualquier cera o sellador." },
@@ -96,8 +96,8 @@ export const ES_PAGES: EsServicePage[] = [
       { title: "Protección contra el sol", desc: "Bloquea la radiación UV que decolora y oxida la pintura, para que el color se mantenga como el día que salió del concesionario." },
     ],
     packages: [
-      { name: "Crystal Serum Light (5 años)", desc: "El recubrimiento profesional de Gtechniq con garantía de 5 años. Incluye descontaminación y un pulido de corrección de una etapa antes de aplicarlo." },
-      { name: "Crystal Serum Ultra (7 años)", desc: "La fórmula más dura y duradera de Gtechniq, con garantía de 7 años y corrección de pintura de dos etapas. Para quien quiere la máxima protección a largo plazo." },
+      { name: "System X Pro+ (6 años)", desc: "El recubrimiento profesional de System X con garantía de 6 años. Incluye descontaminación y un pulido de corrección de una etapa antes de aplicarlo." },
+      { name: "System X Max G+ (10 años)", desc: "La fórmula más gruesa y duradera de System X, con garantía de 10 años y corrección de pintura de dos etapas. Para quien quiere la máxima protección a largo plazo." },
     ],
     process: [
       { title: "Evaluación de la pintura", desc: "Inspeccionamos el estado de la pintura bajo luces controladas para definir cuánta corrección necesita antes del recubrimiento." },
@@ -106,11 +106,11 @@ export const ES_PAGES: EsServicePage[] = [
       { title: "Aplicación y curado", desc: "Después de limpiar cada panel con alcohol isopropílico, el recubrimiento se aplica por secciones, se nivela y se cura bajo lámparas infrarrojas. Usted lo revisa bajo luces antes de pagar." },
     ],
     faqs: [
-      { q: "¿Cuánto dura un recubrimiento cerámico?", a: "Depende del producto y del cuidado. Gtechniq Crystal Serum Light tiene garantía de 5 años y Crystal Serum Ultra de 7 años. Con lavado a mano o sin contacto y un champú de pH neutro, el recubrimiento mantiene su brillo y su efecto repelente durante toda la garantía, sin necesidad de encerar." },
+      { q: "¿Cuánto dura un recubrimiento cerámico?", a: "Depende del producto y del cuidado. System X Pro+ tiene garantía de 6 años y System X Max G+ de 10 años. Con lavado a mano o sin contacto y un champú de pH neutro, el recubrimiento mantiene su brillo y su efecto repelente durante toda la garantía, sin necesidad de encerar." },
       { q: "¿El recubrimiento cerámico evita rayones y piedras?", a: "Aporta dureza y resistencia química, pero no sustituye a la película de protección de pintura frente a piedras y rayones profundos. Para la protección más completa recomendamos PPF en el frente y recubrimiento cerámico sobre toda la carrocería. El recubrimiento se adhiere muy bien sobre la película Crystal Series." },
       { q: "¿Cómo cuido un carro con recubrimiento cerámico?", a: "Lávelo a mano o en un lavado sin contacto; evite los túneles con cepillos. Use un champú de pH neutro, no aplique cera encima y procure no estacionar bajo árboles por periodos largos. Espere siete días después de la aplicación antes del primer lavado para que el recubrimiento termine de curar." },
       { q: "¿Vale la pena en un carro nuevo?", a: "Sí, y es el mejor momento. Los carros nuevos suelen traer rayones del transporte y remolinos del lavado en el concesionario, que se pulen antes de aplicar el recubrimiento. Así la pintura queda sellada en su mejor estado desde el primer día en lugar de empezar a deteriorarse con el sol de Virginia." },
-      { q: "¿Cuál es la diferencia entre el de 5 y el de 7 años?", a: "Crystal Serum Ultra utiliza una fórmula más dura, con capas más gruesas y un efecto repelente más fuerte que Crystal Serum Light, y por eso Gtechniq lo garantiza por 7 años en lugar de 5. También incluye una corrección de pintura de dos etapas. Es la opción para quien piensa quedarse con el carro muchos años." },
+      { q: "¿Cuál es la diferencia entre el de 6 y el de 10 años?", a: "Max G+ utiliza una fórmula más gruesa, con casi el doble de espesor, más brillo y una resistencia química superior a Pro+, y por eso System X lo garantiza por 10 años en lugar de 6. También incluye una corrección de pintura de dos etapas. Es la opción para quien piensa quedarse con el carro muchos años." },
       { q: "¿Necesito dejar un depósito para reservar?", a: "Después de aprobar la cotización, se reserva la fecha con un depósito del 20 por ciento que se descuenta del total. Es completamente reembolsable si cambia de planes. El resto se paga al entregar el carro, una vez que haya revisado cada panel bajo las luces. Aceptamos Klarna, Afterpay y Affirm para pagar a plazos." },
     ],
     cta: {

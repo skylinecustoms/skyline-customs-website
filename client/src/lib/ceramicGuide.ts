@@ -10,12 +10,12 @@ export type { GuideBlock, GuideSection };
 
 export const CERAMIC_GUIDE = {
   title: "Ceramic Coating in Northern Virginia: The Complete Guide",
-  description: "What a ceramic coating does and does not do, why paint correction comes first, how a Gtechniq install works in Chantilly, VA, and how to care for it after.",
+  description: "What a ceramic coating does and does not do, why paint correction comes first, how a System X install works in Chantilly, VA, and how to care for it after.",
   eyebrow: "The ceramic coating guide",
   h1: "Everything We Know About Ceramic Coatings",
   intro: [
     "A ceramic coating is a liquid glass layer that bonds to your clear coat and stays there for years. It makes the paint deeper and glossier, sheds water and dirt so the car washes in minutes, and stands between the clear coat and everything that etches it: bird droppings, bug splatter, winter brine, spring pollen, and the sun. It does not stop a rock chip. That job belongs to film.",
-    "Skyline Customs installs ceramic coatings in Chantilly, VA, off Route 28 near Dulles, for drivers from across Northern Virginia, Maryland, and DC. Gtechniq Crystal Serum Light and Crystal Serum Ultra, professional-only coatings applied by trained installers with a registered warranty, after the paint has been corrected under lights. This guide is what we tell customers at the counter; the short version is on our [ceramic coating page](/services/ceramic-coating).",
+    "Skyline Customs installs ceramic coatings in Chantilly, VA, off Route 28 near Dulles, for drivers from across Northern Virginia, Maryland, and DC. System X Pro+ and Max G+, professional-only coatings applied by a certified System X dealer with a registered warranty, after the paint has been corrected under lights. This guide is what we tell customers at the counter; the short version is on our [ceramic coating page](/services/ceramic-coating).",
   ],
   sections: [
     {
@@ -67,7 +67,7 @@ export const CERAMIC_GUIDE = {
       heading: "Paint correction comes first, always",
       blocks: [
         { type: "p", text: "A coating is optically clear, so it hides nothing. Whatever the paint looks like under the lights the minute before the coating goes on is what it will look like for the next five or seven years. Swirls become glossier swirls. Water spots stay." },
-        { type: "p", text: "Correction is machine polishing under high-intensity lights to remove those defects first. Our Crystal package includes a Stage 1 correction, a single polishing step that removes light swirls on most paint. The Ultimate package includes a Stage 2 correction, compounding followed by polishing, for deeper swirls, etching, or holograms from a previous detail." },
+        { type: "p", text: "Correction is machine polishing under high-intensity lights to remove those defects first. Our Pro+ package includes a Stage 1 correction, a single polishing step that removes light swirls on most paint. The Ultimate package includes a Stage 2 correction, compounding followed by polishing, for deeper swirls, etching, or holograms from a previous detail." },
         { type: "p", text: "New cars are not exempt. A car that came off a transport truck and through a dealer wash usually has light swirls and a few deeper marks on the hood, and dealers do not correct paint before delivery. We inspect every car at drop-off and tell you what it needs. We will not coat over defects to make a quote cheaper; the owner pays twice that way." },
       ],
     },
@@ -75,20 +75,20 @@ export const CERAMIC_GUIDE = {
       id: "the-coatings-we-install",
       heading: "The coatings we install",
       blocks: [
-        { type: "p", text: "Our standard packages use Gtechniq, a professional-only coating line that is not sold to the public. Every install is done by a trained installer and registered with the manufacturer, so the warranty is tied to your car." },
-        { type: "h3", text: "Gtechniq Crystal Serum Light" },
-        { type: "p", text: "Crystal Serum Light is our five-year coating and the one most customers choose. It is hard, slick, and forgiving of the real world: brine on I-95 in January, pollen in April, whatever falls out of the trees in Reston in August. Our Crystal package pairs it with a Stage 1 correction and a glass coating." },
-        { type: "h3", text: "Gtechniq Crystal Serum Ultra" },
-        { type: "p", text: "Crystal Serum Ultra is the seven-year flagship for owners who want the hardest, longest-lasting coating Gtechniq makes. It goes on with a Stage 2 correction in our Ultimate package, which also coats the glass, trim, and wheels. Both coatings are finished with the Gtechniq EXO top layer for the slick surface you feel the first time you dry the car." },
-        { type: "p", text: "This month we are also running a System X ceramic coating on the paint, 9H and SGS lab certified, with a ten-year registered transferable warranty, at $495 instead of the regular $1,495, $1,000 off. Paint only, no wheel coating or correction bundled in. The details are on [this month's ceramic special](/promo-ceramic)." },
+        { type: "p", text: "Our standard packages use System X, a professional-only coating line that is not sold to the public. Skyline Customs is a certified System X dealer: every install is done by a trained installer and registered with System X, so the warranty is tied to your car." },
+        { type: "h3", text: "System X Pro+" },
+        { type: "p", text: "Pro+ is our six-year coating and the one most customers choose. A 9H, SGS-tested ceramic that is hard, slick, and forgiving of the real world: brine on I-95 in January, pollen in April, whatever falls out of the trees in Reston in August. Our Pro+ package pairs it with a Stage 1 correction and a glass coating." },
+        { type: "h3", text: "System X Max G+" },
+        { type: "p", text: "Max G+ is the ten-year flagship for owners who want the hardest, longest-lasting coating System X makes: about twice the film thickness of Pro+ and a measurably glossier finish. It goes on with a Stage 2 correction in our Ultimate package, which also coats the glass, trim, and wheels. Both coatings leave the slick surface you feel the first time you dry the car." },
+        { type: "p", text: "This month we are also running a System X ceramic coating on the paint, 9H and SGS lab certified, with a ten-year registered warranty, at $495 instead of the regular $1,495, $1,000 off. Paint only, no wheel coating or correction bundled in. The details are on [this month's ceramic special](/promo-ceramic)." },
       ],
     },
     {
       id: "coating-over-ppf",
       heading: "Coating over film: the combination we recommend most",
       blocks: [
-        { type: "p", text: "Paint protection film stops impacts on the panels it covers. A coating adds gloss, chemical resistance, and easy washing to every panel, but it stops no stone. The setup that covers both is film on the front and a coating over everything: PURE PPF Crystal Series on the hood, bumper, fenders, mirrors, headlights, and A-pillars, then Gtechniq over the film and the bare paint together." },
-        { type: "p", text: "Film goes on first, always. A cured coating is too slick for film adhesive to grip, so coating a car and filming it later means lifted edges within a year. The sequence is wash, correction, film, then coating over everything. Gtechniq bonds well to the Crystal Series top coat, and coated film sheds grit and bug splatter for years instead of weeks." },
+        { type: "p", text: "Paint protection film stops impacts on the panels it covers. A coating adds gloss, chemical resistance, and easy washing to every panel, but it stops no stone. The setup that covers both is film on the front and a coating over everything: PURE PPF Crystal Series on the hood, bumper, fenders, mirrors, headlights, and A-pillars, then System X over the film and the bare paint together." },
+        { type: "p", text: "Film goes on first, always. A cured coating is too slick for film adhesive to grip, so coating a car and filming it later means lifted edges within a year. The sequence is wash, correction, film, then coating over everything. System X bonds well to the Crystal Series top coat, and coated film sheds grit and bug splatter for years instead of weeks." },
         { type: "p", text: "Adding the coating usually turns a one-day full front install into two days. The coverage is in the [full front PPF guide](/full-front-ppf), the packages are on our [paint protection film](/services/ppf) page, and [PPF vs ceramic coating](/ppf-vs-ceramic-coating) lays the two side by side." },
       ],
     },
@@ -98,7 +98,7 @@ export const CERAMIC_GUIDE = {
       blocks: [
         { type: "p", text: "A glass coating is a hydrophobic layer bonded to the windshield and every window. At speed on the Dulles Toll Road, rain beads and blows off before the wipers get to it, and oncoming headlights stop smearing across a wet windshield at night. Frost scrapes off in a couple of passes." },
         { type: "p", text: "A wheel coating goes on the face and barrel of all four wheels. Brake dust is hot iron that bakes onto a bare wheel and needs an acid cleaner to remove. On a coated wheel it rinses off, and the finish is protected from the pitting uncoated wheels show after a few winters of brine." },
-        { type: "p", text: "The glass coating is included in both Gtechniq packages, and the wheel coating in the Ultimate package. Ask about adding wheels to the Crystal package; it is the add-on customers thank us for most." },
+        { type: "p", text: "The glass coating is included in both System X packages, and the wheel coating in the Ultimate package. Ask about adding wheels to the Pro+ package; it is the add-on customers thank us for most." },
       ],
     },
     {
@@ -143,7 +143,7 @@ export const CERAMIC_GUIDE = {
       id: "how-long-it-lasts-in-northern-virginia",
       heading: "How long a coating lasts in Northern Virginia",
       blocks: [
-        { type: "p", text: "Crystal Serum Light is warrantied for five years and Crystal Serum Ultra for seven, and a properly installed coating on a hand-washed car reaches those numbers. What shortens the life is what lands on the car and how long it stays." },
+        { type: "p", text: "Pro+ is warrantied for six years and Max G+ for ten, and a properly installed coating on a hand-washed car reaches those numbers. What shortens the life is what lands on the car and how long it stays." },
         { type: "ul", items: [
           "Winter brine. VDOT pre-treats I-95, I-66, and the Beltway before every storm, and the brine dries into a white film that holds moisture against the paint. A rinse within a few days of each storm is the biggest thing a winter commuter can do.",
           "Spring pollen. The yellow dust that coats every car in Fairfax and Loudoun in April is mildly acidic when wet. On a coating it rinses off.",
@@ -187,9 +187,9 @@ export const CERAMIC_GUIDE = {
   faqs: [
     { q: "What does a ceramic coating actually do?", a: "It bonds a hard, glass-like layer to the clear coat that adds gloss, makes water and dirt roll off, resists UV fading, and stops bird droppings, bug acid, brine, and sap from etching the paint. The car stays cleaner and washes in minutes. It does not stop rock chips or deep scratches." },
     { q: "Does a ceramic coating stop rock chips?", a: "No. A coating is a few microns thick and a stone goes straight through it. Rock chip protection is paint protection film, which is several times thicker than clear coat and absorbs the impact. For a car on I-66 or Route 28, the right setup is full front film with a coating over everything." },
-    { q: "How long does a ceramic coating last?", a: "Gtechniq Crystal Serum Light is warrantied for five years and Crystal Serum Ultra for seven, both registered to your car. A hand-washed, garaged car reaches those numbers and usually passes them; a street-parked car run through brush washes will not." },
+    { q: "How long does a ceramic coating last?", a: "System X Pro+ is warrantied for six years and Max G+ for ten, both registered to your car. A hand-washed, garaged car reaches those numbers and usually passes them; a street-parked car run through brush washes will not." },
     { q: "Do I need paint correction before a ceramic coating?", a: "Yes, on almost every car including new ones. A coating is clear and hides nothing, so swirls, water spots, and dealer wash marks under it are sealed in for years. Our packages include a Stage 1 or Stage 2 correction, and we inspect the paint under lights at drop-off." },
-    { q: "Can I put a ceramic coating over PPF?", a: "Yes, and it is the combination we recommend most. Film goes on first, then the coating goes over the film and the bare paint together. Gtechniq bonds well to the PURE PPF Crystal Series top coat. Never coat first and film later; a coated panel is too slick for film adhesive to hold." },
+    { q: "Can I put a ceramic coating over PPF?", a: "Yes, and it is the combination we recommend most. Film goes on first, then the coating goes over the film and the bare paint together. System X bonds well to the PURE PPF Crystal Series top coat. Never coat first and film later; a coated panel is too slick for film adhesive to hold." },
     { q: "How long does a ceramic coating install take?", a: "One day at our Chantilly shop, with the car staying indoors overnight to cure and a walk-around under the lights before you pay the balance. A Stage 2 correction adds a day, and a coating over a full front film install is usually two days. Keep the car dry for seven days after pickup." },
     { q: "How do I wash a ceramic coated car?", a: "Two buckets, a pH-neutral soap, a clean microfiber mitt, and a microfiber drying towel, every two weeks or so. Touchless washes are fine; automatic brush washes grind grit into the surface. Do not put wax on top, and rinse the car after a salty winter drive." },
     { q: "Is a ceramic coating worth it on a new car?", a: "A new car is the ideal time, because the paint needs only a light correction and the coating protects it from the first season of pollen, brine, and sun. Most new cars still have transport and dealer wash swirls that we polish out first. If you are also getting film, we do both in one visit." },

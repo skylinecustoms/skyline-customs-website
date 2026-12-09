@@ -62,7 +62,7 @@ const FAQS = [
   { q: "Does it fix existing swirls or scratches?", a: "No. A ceramic coating locks in whatever is under it, and paint correction is not part of the $495 special. We inspect the paint when you drop off; if the car needs correction we quote it separately, and you decide before anything is applied." },
   { q: "What exactly is included for $495?", a: "The System X ceramic coating on every painted panel, with a full wash and decontamination before it goes on, and the registered 10-year warranty. Wheel coating, glass coating, paint correction, and other add-ons are not included. They can be quoted on top if you want them." },
   { q: "Why is it $495 when the same coating is normally $1,495?", a: "It is the same System X coating, the same prep, and the same registered warranty we install at the regular price. The special is limited to a set number of install slots this month, and the price goes back to $1,495 when they are gone." },
-  { q: "What does the 10-year warranty cover?", a: "Chemical staining, UV fading, and water spotting on the coated paint for ten years. It is a registered System X warranty and it is transferable, so it stays with the car if you sell." },
+  { q: "What does the 10-year warranty cover?", a: "Chemical staining, UV fading, and water spotting on the coated paint for ten years. It is a registered System X warranty tied to your VIN; a quick yearly inspection at our shop keeps it valid." },
   { q: "How do I keep it going?", a: "Hand wash with a pH-neutral soap, or a touchless wash. Avoid automatic brush washes, which grind grit into any finish. A quick rinse after a salty winter drive and the coating does the rest." },
   { q: "Can I pay over time?", a: "Yes. We take Klarna, Afterpay, and Affirm, so you can split the total into payments instead of paying it all at pickup. Nothing is due until you approve the price and the date." },
 ];
@@ -91,7 +91,7 @@ export default function CeramicPromo() {
     <div className="min-h-screen bg-[#0A0A0A] text-white">
       <SEO
         title={`${PRICE_TXT} Ceramic Coating Special in Chantilly, VA | Was ${WAS_TXT}, ${WARRANTY} Warranty`}
-        description={`System X ceramic coating on the paint for ${PRICE_TXT}, regular ${WAS_TXT}. 9H hardness, SGS lab certified, ${WARRANTY} transferable warranty. Limited install slots this month at Skyline Customs, Chantilly, VA.`}
+        description={`System X ceramic coating on the paint for ${PRICE_TXT}, regular ${WAS_TXT}. 9H hardness, SGS lab certified, ${WARRANTY} registered warranty. Limited install slots this month at Skyline Customs, Chantilly, VA.`}
         canonical={canonical}
         ogImage={HERO}
         jsonLd={[
@@ -99,7 +99,7 @@ export default function CeramicPromo() {
             "@context": "https://schema.org",
             "@type": "Product",
             "name": "System X Ceramic Coating Special",
-            "description": `System X ceramic coating on the paint, ${WARRANTY} transferable warranty, installed at Skyline Customs in Chantilly, VA. Regular price ${WAS_TXT}.`,
+            "description": `System X ceramic coating on the paint, ${WARRANTY} registered warranty, installed at Skyline Customs in Chantilly, VA. Regular price ${WAS_TXT}.`,
             "image": [`${BASE_URL}${HERO}`],
             "brand": { "@type": "Brand", "name": "System X" },
             "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": String(reviewTotal()), "bestRating": "5" },
@@ -155,7 +155,7 @@ export default function CeramicPromo() {
                 <p className="text-zinc-400 text-sm mb-1">Paint only. No wheel coating, paint correction, or add-ons. Price locked through {endDate}.</p>
                 <p className="text-[#E85D04] text-sm font-semibold mb-5">Pay over time with Klarna, Afterpay, or Affirm.</p>
                 <ul className="space-y-2 text-sm text-zinc-300 mb-6">
-                  {[`${SYSTEM_X.name} on every painted panel`, `Registered ${WARRANTY} transferable warranty`, "Full wash and decontamination before the coating goes on", "Walk-and-pay: inspect every panel before you pay the balance"].map((line) => (
+                  {[`${SYSTEM_X.name} on every painted panel`, `Registered ${WARRANTY} System X warranty`, "Full wash and decontamination before the coating goes on", "Walk-and-pay: inspect every panel before you pay the balance"].map((line) => (
                     <li key={line} className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#E85D04] mt-0.5 shrink-0" />{line}</li>
                   ))}
                 </ul>
@@ -250,7 +250,7 @@ export default function CeramicPromo() {
                 <p className="text-white font-bold text-sm tracking-widest uppercase mb-4">What You&apos;re Paying For</p>
                 <div className="border-l-2 border-[#E85D04] pl-5">
                   <p className="font-display text-xl text-white mb-1">System X Ceramic Coating on the Paint</p>
-                  <p className="text-zinc-400 text-sm leading-relaxed">Every painted panel. 9H hardness, SGS lab certified, hydrophobic, UV defense. Backed by a registered, transferable {WARRANTY} warranty.</p>
+                  <p className="text-zinc-400 text-sm leading-relaxed">Every painted panel. 9H hardness, SGS lab certified, hydrophobic, UV defense. Backed by a registered {WARRANTY} System X warranty.</p>
                 </div>
               </div>
               <a href={quoteUrl} data-cta="ceramic-promo-claim" className={`${BTN_PRIMARY} w-full`}>LOCK IN YOUR SLOT <ArrowRight className="w-5 h-5" /></a>
@@ -264,7 +264,7 @@ export default function CeramicPromo() {
               <div className="space-y-5">
                 {[
                   { name: "System X ceramic on every painted panel", sub: "Hood, roof, doors, fenders, bumpers, trunk, mirrors. 9H hardness, hydrophobic, UV defense.", included: true },
-                  { name: `Registered ${WARRANTY} transferable warranty`, sub: "Registered to your VIN against chemical staining, UV fading, and water spots. Goes with the car if you sell.", included: true },
+                  { name: `Registered ${WARRANTY} System X warranty`, sub: "Registered to your VIN against chemical staining, UV fading, and water spots. A yearly inspection at our shop keeps it valid.", included: true },
                   { name: "Wash and decontamination before coating", sub: "Full wash, iron removal, and clay bar so the coating bonds to clean paint.", included: true },
                   { name: "Wheel coating, glass coating, paint correction", sub: "Not part of the special. We can quote any of them on top if you want them.", included: false },
                 ].map(({ name, sub, included }) => (
@@ -294,8 +294,8 @@ export default function CeramicPromo() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
-              { photo: PHOTOS[0].src, alt: PHOTOS[0].alt, title: SYSTEM_X.name, sub: "Every painted panel", items: ["Graphene-infused ceramic, 9H+ hardness", "Hydrophobic: water and dirt rinse off", "Less water spotting than older coatings", "UV and chemical resistance, stops etching", "Installed by a certified System X dealer"] },
-              { photo: PHOTOS[1].src, alt: PHOTOS[1].alt, title: `${WARRANTY} Warranty`, sub: "Registered + transferable", items: ["Registered to your VIN with System X", "Chemical staining covered", "UV fading covered", "Water spotting covered", "Transfers to the next owner if you sell"] },
+              { photo: PHOTOS[0].src, alt: PHOTOS[0].alt, title: SYSTEM_X.name, sub: "Every painted panel", items: ["9H hardness, SGS lab tested, 9 micron MAX resin", "Hydrophobic: water and dirt rinse off", "Less water spotting than older coatings", "UV and chemical resistance, stops etching", "Installed by a certified System X dealer"] },
+              { photo: PHOTOS[1].src, alt: PHOTOS[1].alt, title: `${WARRANTY} Warranty`, sub: "Registered to your VIN", items: ["Registered to your VIN with System X", "Chemical staining covered", "UV fading covered", "Water spotting covered", "Yearly inspection at our shop keeps it valid"] },
               { photo: PHOTOS[4].src, alt: PHOTOS[4].alt, title: "Prep + Walk-and-Pay", sub: "Done right, checked with you", items: ["Full wash and iron decontamination", "Clay bar before the coating", "Panel-by-panel inspection on drop-off", "Cured in the bay, not in a parking lot", "You inspect every panel before paying the balance"] },
             ].map(({ photo, alt, title: t, sub, items }) => (
               <div key={t} className="border border-[#E85D04]/60 bg-[#0A0A0A] overflow-hidden">
@@ -434,7 +434,7 @@ export default function CeramicPromo() {
           <p className="text-[#E85D04] text-sm font-bold tracking-[0.3em] uppercase mb-3">The Coating</p>
           <h2 className="font-display text-5xl text-white mb-4">{SYSTEM_X.name}</h2>
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
-            A graphene-infused professional ceramic coating, 9H+ hard, installed by a certified System X dealer and registered to your car. Hydrophobic, UV-stable, and backed by a <strong className="text-white">{WARRANTY} transferable warranty</strong> against chemical staining, UV fading, and water spots.
+            A professional ceramic coating, true 9H hard, installed by a certified System X dealer and registered to your car. Hydrophobic, UV-stable, and backed by a <strong className="text-white">{WARRANTY} registered warranty</strong> against chemical staining, UV fading, and water spots.
           </p>
           <Link href="/services/ceramic-coating" className="text-[#E85D04] font-bold tracking-widest uppercase text-sm underline underline-offset-2 decoration-1 hover:decoration-2 inline-flex items-center gap-2">About our ceramic coatings <ArrowRight className="w-4 h-4" /></Link>
         </div>
