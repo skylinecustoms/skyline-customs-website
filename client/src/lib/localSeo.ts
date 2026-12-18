@@ -9,6 +9,9 @@
 
 export type ServiceKey = "ppf" | "ceramic" | "tint";
 
+/** Runtime facts the titles may use: whether the live PPF special bundles a free ceramic coating. */
+export interface SeoOpts { freeCeramic?: boolean }
+
 export interface City {
   /** Display name, e.g. "Falls Church" */
   name: string;
@@ -39,6 +42,8 @@ export interface City {
   /** Unique 90–130 word paragraph about driving and car ownership in this city (service-neutral). */
   localIntro: string;
 }
+
+import { TINT_OFF_TXT, TINT_SPECIAL, tintPriceTxt } from "@/lib/tintSpecial";
 
 export const SHOP_ADDRESS = "4215 Walney Rd Suite 1A & B, Chantilly, VA 20151";
 
@@ -650,8 +655,8 @@ export interface ServiceContent {
   /** Value passed to /get-a-quote?service= */
   quoteParam: string;
   badges: string[];
-  seoTitle: (c: City) => string;
-  seoDescription: (c: City) => string;
+  seoTitle: (c: City, opts?: SeoOpts) => string;
+  seoDescription: (c: City, opts?: SeoOpts) => string;
   heroLabel: string;
   heroHeading: string; // e.g. "PPF NEAR"
   heroText: (c: City) => string;
@@ -685,8 +690,10 @@ export const SERVICES: Record<ServiceKey, ServiceContent> = {
     quoteParam: "ppf",
     badges: ["5.0 ★ Google Rating", "Full Front Specialists", "12-Year Film Warranty", "PURE PPF Crystal Series Film"],
     seoTitle: (c) => `Full Front PPF ${c.name} ${c.state} | Paint Protection Film Near Me`,
-    seoDescription: (c) =>
-      `Full front PPF for ${cityLabel(c)} drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.`,
+    seoDescription: (c, opts) =>
+      opts?.freeCeramic
+        ? `Full front PPF for ${cityLabel(c)} drivers: self-healing PURE PPF Crystal Series, 12-year warranty. This month's special includes a free whole-car ceramic coating. Free quotes.`
+        : `Full front PPF for ${cityLabel(c)} drivers: hood, bumper, fenders, mirrors and headlights in self-healing PURE PPF Crystal Series, 12-year warranty. Free quotes.`,
     heroLabel: "Full Front Paint Protection Film",
     heroHeading: "FULL FRONT PPF NEAR",
     heroText: (c) => `Northern Virginia's top-rated full front PPF installer, ${c.heroDrive}. Hood, bumper, fenders, mirrors, and headlights wrapped in self-healing PURE PPF Crystal Series, so rock chips never reach your paint.`,
@@ -756,9 +763,10 @@ export const SERVICES: Record<ServiceKey, ServiceContent> = {
     serviceHref: "/services/window-tinting",
     quoteParam: "tint",
     badges: ["5.0 ★ Google Rating", "Free Quotes", "Lifetime Warranty", "Ceramic Film Available"],
-    seoTitle: (c) => `Ceramic Window Tint in ${cityLabel(c)} | Lifetime Warranty`,
+    // The tint special runs every month, so the title carries the hook that gets the click.
+    seoTitle: (c) => `Ceramic Window Tint in ${cityLabel(c)} | ${TINT_OFF_TXT} Off This Month`,
     seoDescription: (c) =>
-      `Ceramic window tint near ${cityLabel(c)}: GeoShield Pro Nano Ceramic, 99% UV and up to 83% heat rejection, ${c.state === "DC" ? "DC" : STATE_NAMES[c.state]}-legal shades and a lifetime warranty.`,
+      `Ceramic tint for ${cityLabel(c)} drivers, ${TINT_OFF_TXT} off this month: ${TINT_SPECIAL.packages[0].short} ${tintPriceTxt(TINT_SPECIAL.packages[0])} or full car ${tintPriceTxt(TINT_SPECIAL.packages[1])}. GeoShield ceramic, ${c.state === "DC" ? "DC" : STATE_NAMES[c.state]}-legal shades, lifetime warranty.`,
     heroLabel: "Window Tinting",
     heroHeading: "WINDOW TINT NEAR",
     heroText: (c) => `Northern Virginia's top-rated window tinting shop, ${c.heroDrive}. Ceramic film that blocks heat and UV without the signal interference of metallic tint.`,

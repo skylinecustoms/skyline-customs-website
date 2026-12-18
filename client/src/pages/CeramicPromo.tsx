@@ -18,6 +18,7 @@ import Testimonials from "@/components/Testimonials";
 import PromoQuoteForm from "@/components/PromoQuoteForm";
 import ExitPrompt from "@/components/ExitPrompt";
 import LeadPulse from "@/components/LeadPulse";
+import ServiceCityLinks from "@/components/ServiceCityLinks";
 import { CountdownTimer, FaqAccordion, timeLeftLabel } from "@/pages/JuneSpecial";
 import { CERAMIC_PRICE_TXT, CERAMIC_SPECIAL, CERAMIC_WAS_TXT, SYSTEM_X, endOfMonth } from "@/lib/ceramicSpecial";
 
@@ -399,6 +400,7 @@ export default function CeramicPromo() {
         </div>
       </section>
       <Testimonials title="WHAT CERAMIC CUSTOMERS SAY" focus={["ceramic"]} />
+      <ServiceCityLinks service="ceramic" />
 
       {/* ================================================================
           CLAIM YOUR SLOT (embedded form; every CTA scrolls here)

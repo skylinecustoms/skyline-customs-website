@@ -21,6 +21,7 @@ import Testimonials from "@/components/Testimonials";
 import PromoQuoteForm from "@/components/PromoQuoteForm";
 import ExitPrompt from "@/components/ExitPrompt";
 import LeadPulse from "@/components/LeadPulse";
+import ServiceCityLinks from "@/components/ServiceCityLinks";
 import { reviewRating, reviewTotal, reviewsPlus } from "@shared/live";
 import { CountdownTimer, FaqAccordion, timeLeftLabel } from "@/pages/JuneSpecial";
 import { TINT_DEAL, TINT_OFF_TXT, TINT_SPECIAL, endOfMonth, tintPriceTxt, tintWasTxt, type TintPackage } from "@/lib/tintSpecial";
@@ -369,6 +370,7 @@ export default function TintPromo() {
         </div>
       </section>
       <Testimonials title="WHAT TINT CUSTOMERS SAY" focus={["tint"]} />
+      <ServiceCityLinks service="tint" />
 
       {/* ================================================================
           CLAIM YOUR SLOT (embedded form; every CTA scrolls here)

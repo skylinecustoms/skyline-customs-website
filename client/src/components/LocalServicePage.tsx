@@ -84,6 +84,8 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
   const path = cityPath(serviceKey, cityName);
   const canonical = `${BASE_URL}${path}`;
   const note = cityServiceNote(cityName, serviceKey);
+  // The PPF description mentions the free coating only while the live special bundles one.
+  const seoOpts = { freeCeramic: Boolean(activePromo?.title && /ceramic/i.test(activePromo.tagline ?? "")) };
   // The city-specific questions come first; of the shared service questions, each
   // city shows a different three (rotated by city) so pages do not repeat the same block.
   const shared = svc.faqs(city);
@@ -115,8 +117,8 @@ export default function LocalServicePage({ city: cityName, service: serviceKey }
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-white font-['DM_Sans',sans-serif]">
       <SEO
-        title={svc.seoTitle(city)}
-        description={svc.seoDescription(city)}
+        title={svc.seoTitle(city, seoOpts)}
+        description={svc.seoDescription(city, seoOpts)}
         canonical={canonical}
         jsonLd={[
           {

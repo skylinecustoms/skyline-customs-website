@@ -63,9 +63,40 @@ const QUOTE_CTA: BlogSection = {
 
 const CLUSTER_LINKS = "The rest of the series: [is 5% tint legal in Virginia](/blog/is-5-percent-tint-legal-in-virginia), [is 20% legal](/blog/is-20-percent-tint-legal-in-virginia), [is 35% legal](/blog/is-35-percent-tint-legal-in-virginia), [is 50% legal](/blog/is-50-percent-tint-legal-in-virginia), and the full [Virginia tint law guide](/blog/virginia-window-tint-laws-2026).";
 
+const ES_TABLE: BlogSection = {
+  type: "table",
+  content: {
+    caption: "Ley de polarizado de Virginia 2026: el tono más oscuro permitido por ventana",
+    headers: ["Ventana", "Sedanes", "SUV, camionetas, vans"],
+    rows: [
+      ["Parabrisas", "Solo una franja no reflectante sobre la línea AS-1", "Igual"],
+      ["Ventanas laterales delanteras", "50% VLT o más claro", "50% VLT o más claro"],
+      ["Ventanas laterales traseras", "35% VLT o más claro", "Cualquier oscuridad"],
+      ["Vidrio trasero", "35% VLT o más claro", "Cualquier oscuridad"],
+      ["Reflectividad", "20% o menos", "20% o menos"],
+      ["Exención médica", "Certificado del DMV; permite ventanas delanteras más oscuras", "Igual"],
+    ],
+  },
+};
+const ES_CHART: BlogSection = {
+  type: "image",
+  content: { src: "/images/virginia-legal-tint-by-window-2026.webp", alt: "Tabla del polarizado más oscuro permitido en Virginia en 2026: 50% VLT en las ventanas delanteras, 35% en las traseras de un sedán, cualquier oscuridad detrás de las puertas delanteras en SUV y camionetas, franja AS-1 en el parabrisas, límite de 20% de reflectividad", caption: "El polarizado más oscuro permitido en Virginia, por ventana.", width: 1200, height: 675 },
+};
+const ES_QUOTE: BlogSection = {
+  type: "cta",
+  content: { eyebrow: "¿Lo quiere oscuro y legal?", heading: "Nosotros elegimos el tono legal para su carro", body: "Envíenos el año, la marca y el modelo. Le respondemos en español con el tono más oscuro que pasa la inspección de Virginia en cada ventana y el precio exacto, normalmente en menos de una hora.", href: "/es/polarizado#cotizar", label: "Pedir cotización gratis" },
+};
+const ES_SPECIAL: BlogSection = {
+  type: "cta",
+  content: { eyebrow: "Especial de polarizado de este mes", heading: "Tono legal, medido antes de entregar", body: "Cuatro ventanas y el vidrio trasero, o el carro completo con película cerámica clara en el parabrisas, en GeoShield Pro Nano Ceramic. Cupos limitados este mes en nuestro taller de Chantilly.", href: "/promo-tint", label: "Ver el especial" },
+};
+const ES_LINKS = "Más respuestas por tono: [¿es legal el 5%?](/blog/es-legal-polarizado-5-por-ciento-virginia), [¿el 20%?](/blog/es-legal-polarizado-20-por-ciento-virginia), [¿el 35%?](/blog/es-legal-polarizado-35-por-ciento-virginia), [¿el 50%?](/blog/es-legal-polarizado-50-por-ciento-virginia), y la [guía completa de la ley de polarizado en Virginia](/blog/ley-de-polarizado-en-virginia-2026).";
+const ES_BASE = { date: "December 18, 2026", readTime: "4 min de lectura", category: "Window Tinting", lang: "es" as const };
+
 export const TINT_LAW_POSTS: BlogPost[] = [
   {
     slug: "is-5-percent-tint-legal-in-virginia",
+    alternateSlug: "es-legal-polarizado-5-por-ciento-virginia",
     title: "Is 5% Tint Legal in Virginia? Where Limo Tint Is Allowed (2026)",
     excerpt: "5% limo tint is legal in Virginia only on the rear side windows and back glass of an SUV, truck, or van. It is illegal on every sedan window and on all front windows.",
     date: "December 9, 2026",
@@ -106,6 +137,7 @@ export const TINT_LAW_POSTS: BlogPost[] = [
   },
   {
     slug: "is-20-percent-tint-legal-in-virginia",
+    alternateSlug: "es-legal-polarizado-20-por-ciento-virginia",
     title: "Is 20% Tint Legal in Virginia? Sedans vs SUVs (2026)",
     excerpt: "20% tint is legal in Virginia on the rear windows of an SUV, truck, or van, and illegal on a sedan's rear windows (35% limit) and on every front side window (50% limit).",
     date: "December 9, 2026",
@@ -144,6 +176,7 @@ export const TINT_LAW_POSTS: BlogPost[] = [
   },
   {
     slug: "is-35-percent-tint-legal-in-virginia",
+    alternateSlug: "es-legal-polarizado-35-por-ciento-virginia",
     title: "Is 35% Tint Legal in Virginia? The Sedan Limit Explained (2026)",
     excerpt: "35% tint is legal in Virginia on the rear side windows and back glass of every vehicle, and it is the darkest legal shade on a sedan's rear. It is illegal on front side windows, which must be 50% or lighter.",
     date: "December 9, 2026",
@@ -182,6 +215,7 @@ export const TINT_LAW_POSTS: BlogPost[] = [
   },
   {
     slug: "is-50-percent-tint-legal-in-virginia",
+    alternateSlug: "es-legal-polarizado-50-por-ciento-virginia",
     title: "Is 50% Tint Legal in Virginia? Front Window Rules (2026)",
     excerpt: "50% tint is legal in Virginia on every window of every vehicle, and it is the darkest legal shade for front side windows. Here is what 50% looks like and why ceramic makes it worth doing.",
     date: "December 9, 2026",
@@ -265,6 +299,7 @@ export const TINT_LAW_POSTS: BlogPost[] = [
       { type: "p", content: "Normalmente una multa con plazo para corregir: tiene cierto número de días para quitar la película y hacer firmar la corrección. Las multas varían según la jurisdicción y suben si se repite. El costo mayor es la inspección anual de seguridad, que el vehículo no pasa con polarizado ilegal, más el precio de quitar la película y pagar una segunda instalación." },
       { type: "h2", content: "¿Maryland y Washington, DC Son Iguales?" },
       { type: "p", content: "No. Maryland permite 35% en todas las ventanas de un carro de pasajeros, incluidas las delanteras. En el Distrito de Columbia los sedanes deben respetar 70% adelante y 50% atrás. Instalamos según la ley del estado donde está registrado el vehículo." },
+      { type: "p", content: "Respuestas rápidas por tono: [¿es legal el 5%?](/blog/es-legal-polarizado-5-por-ciento-virginia), [¿el 20%?](/blog/es-legal-polarizado-20-por-ciento-virginia), [¿el 35%?](/blog/es-legal-polarizado-35-por-ciento-virginia) y [¿el 50%?](/blog/es-legal-polarizado-50-por-ciento-virginia)." },
       { type: "h2", content: "Por Qué el Cerámico Es la Mejor Opción Bajo la Ley de Virginia" },
       { type: "p", content: "Los límites legales hablan de oscuridad, no de rechazo de calor. Por eso recomendamos la película cerámica: un GeoShield Pro Nano Ceramic legal al 50% en las ventanas delanteras rechaza mucho más calor que una película teñida ilegal al 20%, y bloquea el 99% de los rayos UV. Usted tiene la comodidad sin la multa. Nuestra [página de polarizado en español](/es/polarizado) explica las películas y los paquetes." },
       { type: "cta", content: {
@@ -289,4 +324,140 @@ export const TINT_LAW_POSTS: BlogPost[] = [
       { type: "p", content: "Un instalador serio mide el VLT combinado antes y después de la instalación. En Skyline Customs medimos cada ventana y confirmamos que es legal antes de que usted se vaya. Pida su [cotización gratis en español](/es/polarizado#cotizar)." },
     ],
   },
+  ...ES_PERCENT_POSTS(),
 ];
+
+/** Spanish twins of the four percentage articles. */
+function ES_PERCENT_POSTS(): BlogPost[] {
+  return [
+    {
+      ...ES_BASE,
+      slug: "es-legal-polarizado-5-por-ciento-virginia",
+      alternateSlug: "is-5-percent-tint-legal-in-virginia",
+      title: "¿Es Legal el Polarizado al 5% en Virginia? Dónde Se Permite (2026)",
+      excerpt: "El polarizado limo al 5% es legal en Virginia solo en las ventanas traseras y el vidrio trasero de una SUV, camioneta o van. Es ilegal en todo sedán y en todas las ventanas delanteras.",
+      heroImage: "/images/tint-full_9d855a15.webp",
+      heroImageAlt: "Polarizado oscuro en las ventanas traseras de una SUV en Skyline Custom Shop, Chantilly, VA",
+      content: [
+        { type: "h2", content: "La Respuesta Rápida" },
+        { type: "p", content: "Sí, con una condición. El polarizado al 5% (tipo limosina) es legal en Virginia únicamente en las ventanas laterales traseras y el vidrio trasero de una SUV, camioneta o van, donde la ley permite cualquier oscuridad detrás de las puertas delanteras. Es ilegal en las ventanas traseras de un sedán, que deben quedar en 35% VLT o más claro, y es ilegal en las ventanas delanteras y el parabrisas de todo vehículo, con o sin exención médica." },
+        { type: "blockquote", content: "SUV, camioneta o van: 5% atrás es legal y es la configuración más popular que instalamos en SUV familiares y pickups. Sedán: el 5% es ilegal en todas las ventanas." },
+        ES_CHART,
+        { type: "h2", content: "Por Qué Depende del Tipo de Vehículo" },
+        { type: "p", content: "La ley de polarizado de Virginia (Código de Virginia 46.2-1052) fija un mínimo de transmisión de luz visible, o VLT, para cada ventana, y trata distinto a los vehículos multipropósito y a los carros de pasajeros. Detrás de las puertas delanteras de una SUV, camioneta o van no hay mínimo, así que el 5%, el 15% y el 20% son legales ahí. Las ventanas traseras de un sedán deben dejar pasar más del 35% de la luz, así que el 5% falla por mucho. Las ventanas delanteras deben dejar pasar más del 50% en todo vehículo, así que el 5% nunca es legal adelante." },
+        ES_TABLE,
+        { type: "h2", content: "Lo Que Instalamos Más" },
+        { type: "p", content: "En una SUV o camioneta: GeoShield Pro Nano Ceramic al 5% en las ventanas laterales traseras y el vidrio trasero, 50% en las puertas delanteras, y una película cerámica clara o la franja legal AS-1 en el parabrisas. Medimos cada ventana con la película puesta antes de entregar el carro, para que pase la inspección de Virginia a la primera. Si ya tiene 5% en un sedán, espere una multa con plazo para corregir y una inspección reprobada; quitamos la película vieja e instalamos un tono legal en la misma visita." },
+        ES_SPECIAL,
+        { type: "p", content: ES_LINKS },
+        ES_QUOTE,
+        { type: "h2", content: "Preguntas Frecuentes" },
+        { type: "h3", content: "¿Es legal el 5% en el vidrio trasero de una camioneta en Virginia?" },
+        { type: "p", content: "Sí. Las pickups cuentan como vehículos multipropósito, así que el vidrio trasero y las ventanas laterales traseras pueden ser de cualquier oscuridad, incluido el 5%. Las ventanas delanteras siguen limitadas a 50% o más claro." },
+        { type: "h3", content: "¿Puedo poner 5% adelante con una exención médica?" },
+        { type: "p", content: "No. La exención médica del DMV de Virginia permite ventanas delanteras más oscuras que el 50% estándar, pero no permite polarizado limo. Traiga el certificado a su cita y lo instalamos según el límite que indique." },
+        { type: "h3", content: "¿El 5% cerámico bloquea más calor que el 5% teñido?" },
+        { type: "p", content: "Sí, mucho más. La oscuridad y el rechazo de calor son cosas distintas. GeoShield Pro Nano Ceramic al 5% bloquea hasta el 83% del calor infrarrojo y el 99% de los rayos UV, y nunca se pone morado ni hace burbujas." },
+        { type: "h3", content: "¿El 5% atrás reprueba la inspección de Virginia?" },
+        { type: "p", content: "No en una SUV, camioneta o van, donde cualquier oscuridad es legal detrás de las puertas delanteras. En un sedán sí reprueba. Medimos cada ventana antes de la entrega para que no haya sorpresas." },
+      ],
+    },
+    {
+      ...ES_BASE,
+      slug: "es-legal-polarizado-20-por-ciento-virginia",
+      alternateSlug: "is-20-percent-tint-legal-in-virginia",
+      title: "¿Es Legal el Polarizado al 20% en Virginia? Sedanes vs SUV (2026)",
+      excerpt: "El 20% es legal en Virginia en las ventanas traseras de una SUV, camioneta o van, e ilegal en las traseras de un sedán (límite 35%) y en toda ventana delantera (límite 50%).",
+      heroImage: "/images/tint_3_c25f4b4e.webp",
+      heroImageAlt: "Polarizado cerámico al 20% en las ventanas traseras de una SUV en Skyline Custom Shop, Chantilly, VA",
+      content: [
+        { type: "h2", content: "La Respuesta Rápida" },
+        { type: "p", content: "El 20% es legal en Virginia solo detrás de las puertas delanteras de una SUV, camioneta o van. En un sedán, el 20% es ilegal en las ventanas laterales traseras y el vidrio trasero, donde el límite es 35% VLT, y en todo vehículo es ilegal en las ventanas delanteras, que deben ser 50% o más claro. Por eso el 20% es el tono legal más común en las ventanas traseras de una SUV y el tono ilegal que más quitamos de los sedanes." },
+        { type: "blockquote", content: "SUV o camioneta: 20% atrás es legal y se ve como el vidrio de privacidad de fábrica. Sedán: 20% en cualquier ventana es una multa." },
+        ES_CHART,
+        { type: "h2", content: "Por Qué el 20% Es el Favorito de las SUV" },
+        { type: "p", content: "La mayoría de las SUV salen de fábrica con vidrio de privacidad atrás que ya marca cerca de 20% VLT. Igualar ese tono con película en las puertas delanteras es ilegal, porque las ventanas delanteras deben quedar por encima del 50% en todo vehículo en Virginia. Lo legal, y lo que más instalamos, es 20% cerámico sobre el vidrio trasero para rechazar calor y dar un aspecto uniforme, con 50% cerámico en las puertas delanteras." },
+        ES_TABLE,
+        { type: "h2", content: "20% en un Sedán: Qué Pasa" },
+        { type: "p", content: "Las ventanas traseras de un carro de pasajeros deben dejar pasar más del 35% de la luz, así que el 20% reprueba la inspección de seguridad de Virginia y genera una multa con plazo para corregir. La solución es quitar la película y reemplazarla por 35% o más claro, lo cual hacemos en una sola visita. Si quiere el aspecto legal más oscuro en un sedán, es 35% cerámico en todo el trasero con 50% en las puertas delanteras." },
+        ES_SPECIAL,
+        { type: "p", content: ES_LINKS },
+        ES_QUOTE,
+        { type: "h2", content: "Preguntas Frecuentes" },
+        { type: "h3", content: "¿Es legal el 20% en las ventanas delanteras en Virginia?" },
+        { type: "p", content: "No. Las ventanas delanteras deben ser 50% VLT o más claro en todo carro, SUV, camioneta y van de Virginia. El 20% adelante es ilegal sin una exención médica del DMV, y aun con exención rara vez se permite un tono tan oscuro." },
+        { type: "h3", content: "¿Es legal el 20% en una camioneta en Virginia?" },
+        { type: "p", content: "Sí, en las ventanas laterales traseras y el vidrio trasero. Las pickups son vehículos multipropósito, así que no hay VLT mínimo detrás de las puertas delanteras. Las puertas delanteras siguen en 50% o más claro." },
+        { type: "h3", content: "¿Puedo poner película al 20% sobre vidrio de privacidad de fábrica?" },
+        { type: "p", content: "En una SUV, camioneta o van, sí: el resultado combinado es más oscuro que 20% y sigue siendo legal atrás. En un sedán, no: el vidrio de privacidad más la película dejan las ventanas traseras muy por debajo del límite de 35%." },
+        { type: "h3", content: "¿Es legal el 20% en Maryland o DC?" },
+        { type: "p", content: "Las reglas cambian por estado. Maryland permite 35% en todas las ventanas de un carro de pasajeros, así que el 20% es ilegal ahí en un sedán. DC es más estricto: 70% adelante y 50% atrás en un sedán. Instalamos según la ley del estado donde está registrado el carro." },
+      ],
+    },
+    {
+      ...ES_BASE,
+      slug: "es-legal-polarizado-35-por-ciento-virginia",
+      alternateSlug: "is-35-percent-tint-legal-in-virginia",
+      title: "¿Es Legal el Polarizado al 35% en Virginia? El Límite del Sedán (2026)",
+      excerpt: "El 35% es legal en Virginia en las ventanas traseras y el vidrio trasero de todo vehículo, y es el tono legal más oscuro para la parte trasera de un sedán. Es ilegal en las ventanas delanteras, que deben ser 50% o más claro.",
+      heroImage: "/images/tint_2_9df4da50.webp",
+      heroImageAlt: "Polarizado cerámico al 35% en un sedán en Skyline Custom Shop, Chantilly, VA, el tono trasero legal más oscuro para un sedán en Virginia",
+      content: [
+        { type: "h2", content: "La Respuesta Rápida" },
+        { type: "p", content: "Sí, en las ventanas traseras. El 35% es legal en Virginia en las ventanas laterales traseras y el vidrio trasero de todo vehículo, y es el tono legal más oscuro para la parte trasera de un sedán, donde la ley exige más del 35% de transmisión de luz visible. No es legal en las ventanas delanteras de ningún vehículo; esas deben ser 50% VLT o más claro. El parabrisas solo admite una franja no reflectante sobre la línea AS-1." },
+        { type: "blockquote", content: "35% detrás de las puertas delanteras y 50% en las puertas delanteras es la configuración de sedán totalmente legal más oscura en Virginia, y es la que instalamos en la mayoría de los sedanes." },
+        ES_CHART,
+        { type: "h2", content: "Por Qué el 35% Es el Número del Sedán" },
+        { type: "p", content: "La ley de polarizado de Virginia separa los carros de pasajeros de los vehículos multipropósito. En un sedán, cupé o station wagon, las ventanas laterales traseras y el vidrio trasero deben dejar pasar más del 35% de la luz visible. Las SUV, camionetas y vans no tienen mínimo atrás, por eso se ven 5% y 20% en ellas legalmente. El 35% es la línea divisoria: legal en el vidrio trasero de todo vehículo, y lo máximo que puede hacer el dueño de un sedán." },
+        ES_TABLE,
+        { type: "h2", content: "¿Puede Ir el 35% en las Puertas Delanteras?" },
+        { type: "p", content: "Legalmente no. Todo vehículo en Virginia debe mantener las ventanas delanteras en 50% VLT o más claro, así que una película al 35% adelante reprueba la inspección y genera una multa. Una película cerámica al 50% es la opción legal más oscura para las puertas delanteras, y como el rechazo de calor viene de la capa cerámica y no de la oscuridad, un 50% cerámico bloquea mucho más calor que un 35% teñido." },
+        ES_SPECIAL,
+        { type: "p", content: ES_LINKS },
+        ES_QUOTE,
+        { type: "h2", content: "Preguntas Frecuentes" },
+        { type: "h3", content: "¿Es legal el 35% en el vidrio trasero de un sedán en Virginia?" },
+        { type: "p", content: "Sí. El vidrio trasero y las ventanas laterales traseras de un sedán deben ser 35% o más claro, así que el 35% es exactamente el límite y pasa la inspección cuando la película se instala sobre vidrio de fábrica transparente." },
+        { type: "h3", content: "¿El vidrio en sí cuenta para el 35%?" },
+        { type: "p", content: "Sí. Virginia mide el vidrio y la película juntos. El vidrio de fábrica transparente deja pasar casi toda la luz, así que una película al 35% marca cerca de 35% en el medidor. El vidrio de privacidad en las ventanas traseras de un sedán es raro, pero si existe, la película encima marcará más oscuro de lo legal." },
+        { type: "h3", content: "¿Es legal el 35% en Maryland?" },
+        { type: "p", content: "Sí, y Maryland permite 35% en todas las ventanas de un carro de pasajeros, incluidas las puertas delanteras, lo cual Virginia no permite. Instalamos según la ley del estado donde está registrado el carro." },
+        { type: "h3", content: "¿Qué tono eligen la mayoría de los dueños de sedán en Virginia?" },
+        { type: "p", content: "35% cerámico en las ventanas laterales traseras y el vidrio trasero con 50% cerámico en las puertas delanteras. Es la combinación legal más oscura, pasa la inspección siempre, y la película cerámica maneja el calor sin necesidad de ir más oscuro." },
+      ],
+    },
+    {
+      ...ES_BASE,
+      slug: "es-legal-polarizado-50-por-ciento-virginia",
+      alternateSlug: "is-50-percent-tint-legal-in-virginia",
+      title: "¿Es Legal el Polarizado al 50% en Virginia? Ventanas Delanteras (2026)",
+      excerpt: "El 50% es legal en Virginia en todas las ventanas de todo vehículo, y es el tono legal más oscuro para las ventanas delanteras. Qué se ve con 50% y por qué el cerámico vale la pena.",
+      heroImage: "/images/tint_1_fa203376.webp",
+      heroImageAlt: "Polarizado cerámico al 50% en las ventanas delanteras de un carro en Skyline Custom Shop, Chantilly, VA, el tono delantero legal más oscuro en Virginia",
+      content: [
+        { type: "h2", content: "La Respuesta Rápida" },
+        { type: "p", content: "Sí. El 50% es legal en Virginia en todas las ventanas excepto el parabrisas, en todo tipo de vehículo, y es el tono legal más oscuro para las ventanas laterales delanteras. Virginia exige que las ventanas del conductor y del pasajero dejen pasar más del 50% de la luz visible, medido con el vidrio y la película juntos, así que una película al 50% sobre vidrio transparente queda justo en el límite. Detrás de las puertas delanteras puede ir más oscuro: 35% en un sedán, cualquier oscuridad en una SUV, camioneta o van." },
+        { type: "blockquote", content: "50% en las puertas delanteras es el tono que todo conductor de Virginia puede llevar legalmente, y en película cerámica hace la mayor parte del trabajo de bloquear el calor." },
+        ES_CHART,
+        { type: "h2", content: "Por Qué el 50% Es el Límite Delantero" },
+        { type: "p", content: "La ley de polarizado de Virginia (Código de Virginia 46.2-1052) exige que las ventanas laterales delanteras de todo vehículo tengan una transmisión de luz visible superior al 50%. La regla protege la visión lateral del conductor de noche y permite que un oficial vea los asientos delanteros. Ninguna película estándar va más oscura adelante sin una exención médica del DMV, y la inspección estatal mide esas dos ventanas cada año." },
+        ES_TABLE,
+        { type: "h2", content: "¿Vale la Pena Polarizar al 50%?" },
+        { type: "p", content: "En película teñida, apenas: un 50% teñido reduce algo de brillo y poco calor. En película cerámica, sí. GeoShield Pro Nano Ceramic al 50% bloquea hasta el 83% del calor infrarrojo y el 99% de los rayos UV, porque el rechazo de calor viene de la capa nanocerámica, no de la oscuridad. El frente del carro es donde el sol pega en su brazo y en el tablero, así que un 50% cerámico en las puertas delanteras es la mejora de comodidad más notoria de un trabajo de polarizado, y lo mantiene legal." },
+        ES_SPECIAL,
+        { type: "p", content: ES_LINKS },
+        ES_QUOTE,
+        { type: "h2", content: "Preguntas Frecuentes" },
+        { type: "h3", content: "¿Es legal el 50% en el parabrisas en Virginia?" },
+        { type: "p", content: "No. El parabrisas solo puede llevar una franja no reflectante sobre la línea AS-1, unas cinco pulgadas en la parte superior. Una película cerámica clara que bloquea calor y UV sin oscurecer el vidrio es la forma legal de tratar todo el parabrisas, y la instalamos con la mayoría de los trabajos de carro completo." },
+        { type: "h3", content: "¿Una película al 50% pasa la inspección de Virginia en las puertas delanteras?" },
+        { type: "p", content: "Sobre vidrio de fábrica transparente, sí. Medimos el vidrio y la película juntos en cada ventana antes de la entrega, así que usted conoce el número antes que la estación de inspección." },
+        { type: "h3", content: "¿Puedo ir más oscuro que 50% adelante con una exención médica?" },
+        { type: "p", content: "Sí. Una exención médica del DMV de Virginia, emitida con autorización de un médico para condiciones como el lupus o la fotosensibilidad severa, permite ventanas delanteras más oscuras. Lleve el certificado en el carro y tráigalo a su cita." },
+        { type: "h3", content: "¿Es legal el 50% en Washington, DC?" },
+        { type: "p", content: "No en las puertas delanteras. DC exige 70% en las ventanas delanteras de un sedán y 50% atrás, con 35% permitido detrás de las puertas delanteras en vans y SUV. Instalamos según la ley del estado donde está registrado el carro." },
+      ],
+    },
+  ];
+}
+

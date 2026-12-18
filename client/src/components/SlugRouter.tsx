@@ -26,8 +26,9 @@ function cityRoute(slug: string): { city: string; service: ServiceKey } | null {
     const prefix = `${SERVICES[key].slugPrefix}-`;
     if (!slug.startsWith(prefix)) continue;
     const citySlug = slug.slice(prefix.length);
-    const city = Object.values(CITIES).find((c) => c.slug === citySlug && !c.isHome);
-    if (city && cityServices(city).includes(key)) return { city: city.name, service: key };
+    // LocalServicePage takes the CITIES key, which is not always the display name ("Washington DC" vs "Washington").
+    const entry = Object.entries(CITIES).find(([, c]) => c.slug === citySlug && !c.isHome);
+    if (entry && cityServices(entry[1]).includes(key)) return { city: entry[0], service: key };
   }
   return null;
 }

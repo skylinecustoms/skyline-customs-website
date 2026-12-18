@@ -609,6 +609,18 @@ async function resolveRawMeta(urlPath: string): Promise<PageMeta> {
     } catch { /* fall back to the static entry */ }
   }
 
+  // PPF city pages: while the live special bundles a free ceramic coating, the description says so.
+  const ppfCity = Object.keys(CITIES).find((n) => !CITIES[n].isHome && cityPath("ppf", n) === cleanPath);
+  if (ppfCity && STATIC_META[cleanPath]) {
+    try {
+      const promo = await getActivePromoByActive();
+      if (promo?.title && /ceramic/i.test(promo.tagline ?? "")) {
+        const c = CITIES[ppfCity];
+        return { ...STATIC_META[cleanPath], title: SERVICES.ppf.seoTitle(c, { freeCeramic: true }), description: SERVICES.ppf.seoDescription(c, { freeCeramic: true }) };
+      }
+    } catch { /* fall back to the static entry */ }
+  }
+
   // Past specials (/june-special, /september-special ...): their own title and description, not the
   // home page's, so Google doesn't see them as copies of it.
   const pastSpecial = cleanPath.match(/^\/([a-z]+-special|[a-z]+-\d{4})$/);
