@@ -103,6 +103,15 @@ function serviceTagFor(service: string | undefined): ServiceLeadTag | null {
  * Coating selected). Tags come from both, so the lead is never filed under
  * the wrong service only. Returns the tags and whether the two disagree.
  */
+/**
+ * True when GHL sends this lead its first texts, so the website must not text it too.
+ * Mirrors the GHL "Website Contact Tag" workflow: the "Service is PPF" branch sends every lead
+ * to "FT | PPF Coating | first text", except fleet and gift leads (they skip it there).
+ */
+export function getsGhlFirstTexts(form: string, service: string | undefined): boolean {
+  return (service ?? "").trim() === "PPF" && form !== "fleet" && form !== "gift";
+}
+
 function serviceTagsFor(service: string | undefined, message: string | undefined): { tags: ServiceLeadTag[]; mentioned: ServiceLeadTag[]; conflict: boolean } {
   const picked = serviceTagFor(service);
   const text = (message ?? "").toLowerCase();
@@ -557,7 +566,9 @@ Guidelines:
         // Fixed wording only: the customer's free-text note never goes into this message (it is in
         // the GHL note and the Telegram alert), so the line cannot be used to send arbitrary text
         // to an arbitrary number. Name, service, special and vehicle are reduced to plain words.
-        if (contactId && contactPhone) {
+        // PPF leads from the quote, contact and promo forms get the coating first texts from GHL
+        // ("Website Contact Tag" → "FT | PPF Coating | first text"), so this text is skipped for them.
+        if (contactId && contactPhone && !getsGhlFirstTexts(form, input.service)) {
           const plain = (v: string | undefined, max: number) => (v ?? "").replace(/[^A-Za-z0-9 .'&-]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
           const firstName = plain(input.firstName, 30) || "there";
           const vehicle = form === "fleet" ? plain(input.company, 40) : plain([input.year, input.make, input.model].filter(Boolean).join(" "), 40);
